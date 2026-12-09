@@ -112,9 +112,18 @@ function latestContentDate(articles) { return articles.reduce((max, a) => (a.mod
 function articleLastmod(article) { return article.modifiedDate || article.publishDate; }
 function urlBlock({ loc, lastmod, changefreq, priority }) { return ["  <url>", `    <loc>${escapeXml(loc)}</loc>`, ...(lastmod ? [`    <lastmod>${escapeXml(lastmod)}</lastmod>`] : []), `    <changefreq>${changefreq}</changefreq>`, `    <priority>${priority}</priority>`, "  </url>"].join("\n"); }
 
+export function canonicalRoutePath(routePath) {
+  const segments = String(routePath).split("/").filter(Boolean);
+  return segments.length ? `/${segments.join("/")}/` : "/";
+}
+
+export function canonicalPageUrl(siteUrl, routePath) {
+  return `${siteUrl}${canonicalRoutePath(routePath)}`;
+}
+
 export function buildSitemapXml(articles, siteUrl = readSiteUrl()) {
   const contentDate = latestContentDate(articles);
-  const blocks = [...STATIC_INDEXABLE.map((s) => urlBlock({ loc: s.path === "/" ? `${siteUrl}/` : `${siteUrl}${s.path}`, lastmod: s.lastmod === "content" ? contentDate : false, changefreq: s.changefreq, priority: s.priority })), ...articles.map((a) => urlBlock({ loc: `${siteUrl}/articles/${a.slug}`, lastmod: articleLastmod(a), changefreq: "monthly", priority: "0.7" }))];
+  const blocks = [...STATIC_INDEXABLE.map((s) => urlBlock({ loc: canonicalPageUrl(siteUrl, s.path), lastmod: s.lastmod === "content" ? contentDate : false, changefreq: s.changefreq, priority: s.priority })), ...articles.map((a) => urlBlock({ loc: canonicalPageUrl(siteUrl, `/articles/${a.slug}`), lastmod: articleLastmod(a), changefreq: "monthly", priority: "0.7" }))];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${blocks.join("\n")}\n</urlset>\n`;
 }
 
