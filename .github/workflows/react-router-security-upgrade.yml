@@ -1,0 +1,46 @@
+name: React Router security upgrade
+
+on:
+  push:
+    branches:
+      - chore/react-router-security-fix
+
+permissions:
+  contents: write
+
+jobs:
+  upgrade-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: true
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Upgrade React Router and regenerate lockfile
+        run: npm install --save-exact react-router-dom@7.18.7
+      - name: Commit package manifest and lockfile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json
+          if ! git diff --cached --quiet; then
+            git commit -m "fix(security): upgrade React Router to patched v7"
+            git push
+          fi
+      - name: Production dependency audit
+        run: npm audit --omit=dev --audit-level=high
+      - name: Typecheck
+        run: npm run typecheck
+      - name: SEO validation
+        run: npm run seo:validate
+      - name: Indexing audit
+        run: npm run seo:audit
+      - name: SSR verification
+        run: npm run seo:ssr
+      - name: Production build
+        run: npm run build
