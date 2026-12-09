@@ -164,6 +164,26 @@ export function App() {
         </div>}
       </header>
 
+      <div className="w-full px-4 pt-5 pb-2" dir="rtl">
+        <a
+          href={WHATSAPP_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="استشارة طبية عبر واتساب مع دكتور هيثم الخطيب"
+          className="block w-full max-w-[500px] mx-auto"
+        >
+          <img
+            src="/images/whatsapp-consultation.webp"
+            alt="استشارة طبية عبر واتساب مع دكتور هيثم الخطيب"
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-auto rounded-2xl shadow-xl"
+          />
+        </a>
+      </div>
+
       <main id="main-content" className="flex-grow">
         <Suspense fallback={<div className="min-h-[40vh] flex items-center justify-center text-slate-600" role="status">جارٍ تحميل الصفحة…</div>}>
         <Routes>
