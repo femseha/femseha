@@ -17,6 +17,11 @@ export interface SeoProps {
 
 const cleanBrand = (value?: string) => value || "";
 
+function canonicalUrlForPath(path: string) {
+  const segments = path.split("/").filter(Boolean);
+  return `${SITE.url}${segments.length ? `/${segments.join("/")}/` : "/"}`;
+}
+
 function upsertMeta(attr: "name" | "property", key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
   if (!el) {
@@ -41,7 +46,7 @@ export function useSeo(props: SeoProps = {}) {
   const { title, description, canonicalPath, canonicalUrl, jsonLd, keywords, image, type, robots, noCanonical } = props;
 
   useEffect(() => {
-    const url = canonicalUrl || (canonicalPath ? `${SITE.url}${canonicalPath}` : SITE.url);
+    const url = canonicalUrl || (canonicalPath ? canonicalUrlForPath(canonicalPath) : `${SITE.url}/`);
     const safeTitle = cleanBrand(title || SITE.title);
     const safeDescription = cleanBrand(description || SITE.description);
     const ogImage = image || `${SITE.url}/banner.webp`;
@@ -89,7 +94,7 @@ export function websiteJsonLd() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: SITE.name,
-    url: SITE.url,
+    url: `${SITE.url}/`,
     description: SITE.description,
     inLanguage: "ar"
   };
@@ -100,7 +105,7 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "MedicalOrganization",
     name: SITE.name,
-    url: SITE.url,
+    url: `${SITE.url}/`,
     description: SITE.description,
     telephone: SITE.phone,
     inLanguage: "ar"
@@ -113,7 +118,7 @@ export function doctorJsonLd() {
     "@type": "Physician",
     name: DOCTOR.name,
     medicalSpecialty: "Obstetrics and Gynecology",
-    url: `${SITE.url}/doctor`,
+    url: `${SITE.url}/doctor/`,
     telephone: DOCTOR.phone
   };
 }
@@ -126,7 +131,7 @@ export function breadcrumbJsonLd(crumbs: { name: string; href: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      item: `${SITE.url}${c.href}`
+      item: canonicalUrlForPath(c.href)
     }))
   };
 }
@@ -162,7 +167,7 @@ export function articleJsonLd(article?: {
 }) {
   if (!article) return {};
 
-  const articleUrl = `${SITE.url}/articles/${article.slug || ""}`;
+  const articleUrl = canonicalUrlForPath(`/articles/${article.slug || ""}`);
   const keyword = cleanBrand(article.primaryKeyword);
   const image = articleSeoImage(article);
   const keywords = [article.primaryKeyword, ...(article.secondaryKeywords || [])].filter(Boolean).join(", ");

@@ -26,7 +26,7 @@ const escapeXml = (value) => String(value)
 const entries = imageMappings
   .filter(([, image]) => fs.existsSync(path.join(ROOT, "public", "images", "seo", image)))
   .map(([pagePath, image, title, caption]) => `  <url>
-    <loc>${SITE}${pagePath}</loc>
+    <loc>${SITE}${pagePath === "/" ? "/" : `/${pagePath.split("/").filter(Boolean).join("/")}/`}</loc>
     <image:image>
       <image:loc>${SITE}/images/seo/${image}</image:loc>
       <image:title>${escapeXml(title)}</image:title>

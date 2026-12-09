@@ -85,14 +85,16 @@ try {
 
 if (sitemap?.body) {
   for (const path of CRITICAL_PATHS) {
-    if (!sitemap.body.includes(`<loc>${SITE}${path === "/" ? "/" : path}</loc>`)) {
+    const canonicalPath = path === "/" ? "/" : `/${path.split("/").filter(Boolean).join("/")}/`;
+    if (!sitemap.body.includes(`<loc>${SITE}${canonicalPath}</loc>`)) {
       error(`critical URL missing from sitemap: ${path}`);
     }
   }
 }
 
 for (const path of CRITICAL_PATHS) {
-  const url = `${SITE}${path}`;
+  const canonicalPath = path === "/" ? "/" : `/${path.split("/").filter(Boolean).join("/")}/`;
+  const url = `${SITE}${canonicalPath}`;
   try {
     const { response, body } = await fetchText(url);
     if (!response.ok) {
@@ -100,7 +102,7 @@ for (const path of CRITICAL_PATHS) {
       continue;
     }
     if (response.url !== url) error(`${path}: unexpected redirect to ${response.url}`);
-    const expectedCanonical = `${SITE}${path === "/" ? "/" : path}`;
+    const expectedCanonical = `${SITE}${canonicalPath}`;
     const canonical = canonicalFrom(body);
     if (canonical !== expectedCanonical) error(`${path}: canonical is ${canonical || "missing"}`);
     if (hasNoindex(body)) error(`${path}: production HTML contains noindex`);
