@@ -1,4 +1,34 @@
 # FemSeha legacy indexed URLs -> current canonical destinations
+# High-confidence legacy article slug matches (canonical host + trailing slash)
+/articles/first-early-pregnancy-symptoms https://femseha.com/articles/early-pregnancy-symptoms-guide/ 301
+/articles/فقر-الدم-للحامل-الأسباب-والوقاية https://femseha.com/articles/anemia-in-pregnancy-guide/ 301
+/articles/pregnancy-test-accuracy https://femseha.com/articles/home-pregnancy-test-accuracy/ 301
+/articles/delayed-period-causes https://femseha.com/articles/delayed-period-causes-besides-pregnancy/ 301
+/articles/سكري-الحمل-لدى-النساء-في-السعودية-الدليل-الشامل-للأعراض-والتشخيص-والتغذية-العلاجية https://femseha.com/articles/gestational-diabetes-guide/ 301
+/articles/الأدوية-المستخدمة-طبياً-للإجهاض-في-السعودية https://femseha.com/articles/adwiyat-ijhad-alhaml-fi-al-saudia/ 301
+/articles/القيء-الحملي-المفرط-أسباب-أعراض https://femseha.com/articles/morning-sickness-vs-hyperemesis/ 301
+/articles/الحبل-السري-حول-رقبة-الجنين https://femseha.com/articles/nuchal-cord-pregnancy-safety-guide/ 301
+/articles/ضعف-مخزون-المبيض-وهرمون-amh-الدليل-الطبي-الشامل-للتشخيص-وسُبل-تعزيز-الخصوبة-للنساء-في-تبوك https://femseha.com/articles/ovarian-reserve-amh-guide/ 301
+/articles/مسحة-عنق-الرحم-pap-smear-ولقاح-الفيروس-الحليمي-البشري-hpv-الدليل-الوقائي-الشامل-للنساء-في-الدمام https://femseha.com/articles/pap-smear-guide/ 301
+/articles/post-miscarriage-medical-care-and-recovery https://femseha.com/articles/post-miscarriage-care-recovery/ 301
+/articles/pregnancy-emergency-warning-signs https://femseha.com/articles/pregnancy-danger-signs-emergency/ 301
+/articles/counterfeit-cytotec-dangers-in-gulf https://femseha.com/articles/counterfeit-medicines-dangers/ 301
+/articles/reasons-for-delayed-period-other-than-pregnancy https://femseha.com/articles/delayed-period-causes-besides-pregnancy/ 301
+/articles/early-pregnancy-bleeding-causes https://femseha.com/articles/pregnancy-bleeding-first-trimester/ 301
+/articles/when-does-pregnancy-show-in-test https://femseha.com/articles/home-pregnancy-test-accuracy/ 301
+/articles/does-delayed-period-always-mean-pregnancy https://femseha.com/articles/delayed-period-causes-besides-pregnancy/ 301
+/articles/difference-between-pregnancy-and-period-symptoms https://femseha.com/articles/pregnancy-symptoms-vs-pms/ 301
+/articles/rh-factor-in-pregnancy-and-miscarriage https://femseha.com/articles/rh-factor-anti-d-injection/ 301
+/articles/amenorrhea-causes-and-medical-evaluation https://femseha.com/articles/delayed-period-causes-besides-pregnancy/ 301
+/articles/pcos-and-menstrual-irregularity-in-saudi https://femseha.com/articles/pcos-symptoms-fertility-treatment/ 301
+/articles/pregnancy-symptoms-before-missed-period https://femseha.com/articles/early-pregnancy-symptoms-guide/ 301
+/articles/endometriosis-symptoms-and-reproductive-health https://femseha.com/articles/endometriosis-symptoms-guide/ 301
+/articles/ectopic-pregnancy-warning-signs https://femseha.com/articles/ectopic-pregnancy-abortion-medicines-saudi/ 301
+/articles/medication-abortion-what-you-need-to-know https://femseha.com/articles/ijhad-dawai-fi-al-saudia/ 301
+/articles/misoprostol-uses-safety https://femseha.com/articles/cytotec-misoprostol-saudi-riyadh-guide/ 301
+/articles/abortion-medications-overview https://femseha.com/articles/adwiyat-ijhad-alhaml-fi-al-saudia/ 301
+
+# Existing legacy routes
 /contact /consultation 301
 /about /doctor 301
 /womens-health https://femseha.com/articles 301
