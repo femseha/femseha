@@ -27,7 +27,9 @@ export function render(url: string): RenderResult {
 
   let title = SITE.title;
   let description = SITE.description;
-  let canonical = url === '/' ? SITE.url : `${SITE.url}${url.replace(/\/$/, '')}`;
+  const routeSegments = url.split('/').filter(Boolean);
+  const canonicalPath = routeSegments.length ? `/${routeSegments.join('/')}/` : '/';
+  let canonical = `${SITE.url}${canonicalPath}`;
   let type = 'website';
   let image: string | undefined;
   let jsonLd: object[] = [websiteJsonLd()];
