@@ -24,11 +24,6 @@ const isGenericImage = (value) => {
   return /^banner\./i.test(filename) || /^dr-haitham-hero(?:-|\.)/i.test(filename);
 };
 
-const isPromotionalContactGraphic = (value) => {
-  const pathname = String(value || "").split("?")[0];
-  return /(?:ijhad-dawai-fi-al-saudia|adwiyat-ijhad-alhaml-fi-al-saudia|image-mtm[\w-]*)/i.test(pathname);
-};
-
 const overrideSource = fs.readFileSync(path.join(DATA_DIR, "image-seo-overrides.ts"), "utf8");
 const overrides = new Map();
 for (const match of overrideSource.matchAll(/"([^"]+)"\s*:\s*\{\s*image:\s*"([^"]+)"\s*,\s*imageAlt:\s*"([^"]+)"/g)) {
@@ -96,7 +91,7 @@ for (const article of allArticles.filter((item) => !excluded(item))) {
   // Preserve uploaded article images and their established URLs. Curated SEO assets are
   // fallbacks only when the record has no dedicated image or points to the generic banner.
   const selectedImage = currentImage || override?.image;
-  if (isGenericImage(selectedImage) || isPromotionalContactGraphic(selectedImage)) continue;
+  if (isGenericImage(selectedImage)) continue;
   const valid = publicImage(selectedImage);
   if (!valid) continue;
 
