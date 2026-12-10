@@ -20,6 +20,12 @@ if (!fs.existsSync(sitemapPath)) {
   process.exit(0);
 }
 
+const keyResponse = await fetch(KEY_LOCATION, { headers: { "User-Agent": "IndexNow" }, cache: "no-store" });
+if (!keyResponse.ok || (await keyResponse.text()).trim() !== KEY) {
+  console.warn("IndexNow skipped: public key file could not be verified (HTTP " + keyResponse.status + ").");
+  process.exit(0);
+}
+
 const urls = [...fs.readFileSync(sitemapPath, "utf8").matchAll(/<loc>(.*?)<\/loc>/g)]
   .map((match) => match[1].replaceAll("&amp;", "&"))
   .filter((url) => {
