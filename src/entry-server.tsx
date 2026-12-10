@@ -20,14 +20,26 @@ export type RenderResult = {
 const cleanBrand = (value: string) => value;
 
 export function render(url: string): RenderResult {
-  const articleMatch = url.match(/^\/articles\/([^/]+)\/?$/);
+  const normalizedUrl = url === '/' ? '/' : url.replace(/\/+$/, '');
+  const articleMatch = normalizedUrl.match(/^\/articles\/([^/]+)$/);
   const article = articleMatch ? getArticleBySlug(articleMatch[1]) : undefined;
-  const normalizedUrl = url === '/' ? '/' : url.replace(/\/$/, '');
-  const clusterPage = CLUSTER_PAGES[normalizedUrl];
+  // Mirror ClusterPage's fallback for legacy routes during server prerendering.
+  const clusterRoutes = [
+    '/cytotec-saudi-arabia', '/abortion-pills-saudi-arabia', '/misoprostol',
+    '/products', '/order', '/delivery', '/pharmacies', '/cytotec-uae',
+    '/cytotec-kuwait', '/cytotec-bahrain', '/cytotec-riyadh', '/cytotec-jeddah',
+    '/cytotec-makkah', '/cytotec-madinah', '/cytotec-dammam', '/cytotec-khobar',
+    '/cytotec-taif', '/cytotec-tabuk', '/cytotec-abha', '/cytotec-jazan',
+    '/cytotec-buraydah', '/cytotec-ahsa', '/cytotec-khamis-mushait',
+    '/cytotec-qatif', '/cytotec-hail', '/cytotec-najran', '/cytotec-al-baha',
+    '/cytotec-sakaka', '/cytotec-arar', '/privacy', '/terms', '/sales-policy',
+    '/delivery-policy'
+  ];
+  const clusterPage = CLUSTER_PAGES[normalizedUrl] || (clusterRoutes.includes(normalizedUrl) ? CLUSTER_PAGES['/cytotec-saudi-arabia'] : undefined);
 
   let title = SITE.title;
-  let description = SITE.description;
-  const routeSegments = url.split('/').filter(Boolean);
+  let description = 'منصة تثقيف صحي لصحة المرأة والحمل والصحة الإنجابية، تقدم أدلة طبية مبسطة ومراجعة ومعلومات موثوقة للنساء في السعودية والخليج.';
+  const routeSegments = normalizedUrl.split('/').filter(Boolean);
   const canonicalPath = routeSegments.length ? `/${routeSegments.join('/')}/` : '/';
   let canonical = `${SITE.url}${canonicalPath}`;
   let type = 'website';
@@ -79,7 +91,7 @@ export function render(url: string): RenderResult {
         }))
       }
     ];
-  } else if (url === '/طريقة-حساب-عمر-الحمل') {
+  } else if (normalizedUrl === '/طريقة-حساب-عمر-الحمل') {
     title = 'طريقة حساب عمر الحمل | حاسبة الحمل الدقيقة | د. هيثم الخطيب';
     description = 'حاسبة الحمل الدقيقة لحساب عمر الحمل وموعد الولادة المتوقع بالأسابيع والأشهر، مع التاريخ الميلادي والهجري وجدول مبسط لمراحل الحمل.';
     image = 'https://femseha.com/saudi-cytotec-logo.webp';
@@ -100,24 +112,24 @@ export function render(url: string): RenderResult {
         description: 'أداة تثقيفية لحساب عمر الحمل وموعد الولادة المتوقع بالتاريخ الميلادي والهجري.'
       }
     ];
-  } else if (url === '/articles') {
+  } else if (normalizedUrl === '/articles') {
     title = 'الأدلة الطبية وصحة المرأة | سايتوتيك - السعودية';
     description = 'مكتبة سايتوتيك - السعودية للأدلة التثقيفية في صحة المرأة والحمل والخصوبة والدورة والصحة الإنجابية.';
-  } else if (url === '/doctor') {
+  } else if (normalizedUrl === '/doctor') {
     title = `عن الطبيب | ${DOCTOR.name} | سايتوتيك - السعودية`;
     description = `${DOCTOR.name} — ${DOCTOR.title}. ${DOCTOR.experience}. استشارات طبية تخصصية في صحة المرأة والتوليد والعقم.`;
     jsonLd = [websiteJsonLd(), organizationJsonLd(), doctorJsonLd(), breadcrumbJsonLd([
       { name: 'الرئيسية', href: '/' },
       { name: 'عن الطبيب', href: '/doctor' }
     ])];
-  } else if (url === '/consultation') {
+  } else if (normalizedUrl === '/consultation') {
     title = `الاستشارة الطبية | ${DOCTOR.name} | سايتوتيك - السعودية`;
     description = `احجزي استشارتك الطبية مع ${DOCTOR.name} في صحة المرأة والتوليد والعقم.`;
     jsonLd = [websiteJsonLd(), doctorJsonLd(), breadcrumbJsonLd([
       { name: 'الرئيسية', href: '/' },
       { name: 'الاستشارة الطبية', href: '/consultation' }
     ])];
-  } else if (url === '/medical-disclaimer') {
+  } else if (normalizedUrl === '/medical-disclaimer') {
     title = 'إخلاء المسؤولية الطبية | سايتوتيك - السعودية';
     description = 'إخلاء المسؤولية الطبية لموقع سايتوتيك - السعودية: المحتوى تثقيفي عام بإشراف طبي ولا يغني عن التقييم الطبي المباشر.';
     jsonLd = [websiteJsonLd(), breadcrumbJsonLd([
