@@ -15,7 +15,17 @@ if (!fs.existsSync(sitemapPath)) {
   process.exit(0);
 }
 
-const keyResponse = await fetch(KEY_LOCATION, { headers: { "User-Agent": "IndexNow" }, cache: "no-store" });
+let keyResponse;
+try {
+  keyResponse = await fetch(KEY_LOCATION, {
+    headers: { "User-Agent": "IndexNow" },
+    cache: "no-store",
+    signal: AbortSignal.timeout(5000)
+  });
+} catch (error) {
+  console.warn("IndexNow skipped: public key check failed:", error instanceof Error ? error.message : String(error));
+  process.exit(0);
+}
 if (!keyResponse.ok || (await keyResponse.text()).trim() !== KEY) {
   console.warn("IndexNow skipped: public key file could not be verified (HTTP " + keyResponse.status + ").");
   process.exit(0);
@@ -47,7 +57,8 @@ try {
       key: KEY,
       keyLocation: KEY_LOCATION,
       urlList: [...new Set(urls)].slice(0, 10000)
-    })
+    }),
+    signal: AbortSignal.timeout(8000)
   });
   if (response.ok) {
     console.log("IndexNow accepted " + new Set(urls).size + " FemSeha URLs (HTTP " + response.status + ").");
