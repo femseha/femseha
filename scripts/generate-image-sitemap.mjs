@@ -65,24 +65,41 @@ function publicImage(value) {
 }
 
 const urlEntries = [];
-const homeImages = [
-  ["/images/dr-haitham-hero-1408w.webp", "البانر الرئيسي لموقع سايتوتيك - السعودية", "دليل صحة المرأة والمعلومات الطبية بإشراف طبي."],
-  ["/images/whatsapp-consultation.webp", "بانر الاستشارة الطبية عبر واتساب", "التواصل للاستفسار الطبي مع د. هيثم الخطيب."],
-  ["/banner.webp", "الصورة الرئيسية التعريفية لموقع سايتوتيك - السعودية", "معلومات طبية وتثقيف صحي لصحة المرأة."]
-];
-const homeValid = homeImages.map(([image, title, caption]) => {
-  const valid = publicImage(image);
-  return valid ? { image: valid.url, title, caption } : null;
-}).filter(Boolean);
 
-if (homeValid.length) {
-  urlEntries.push("  <url>\n    <loc>" + SITE + "/</loc>\n"
-    + homeValid.map((item) => "    <image:image><image:loc>" + escapeXml(item.image)
+function addPageImages(pagePath, images) {
+  const validImages = images.map(([image, title, caption]) => {
+    const valid = publicImage(image);
+    return valid ? { image: valid.url, title, caption } : null;
+  }).filter(Boolean);
+
+  if (!validImages.length) return 0;
+  const pageUrl = new URL(pagePath, SITE).href;
+  urlEntries.push("  <url>\\n    <loc>" + escapeXml(pageUrl) + "</loc>\\n"
+    + validImages.map((item) => "    <image:image><image:loc>" + escapeXml(item.image)
       + "</image:loc><image:title>" + escapeXml(item.title)
       + "</image:title><image:caption>" + escapeXml(item.caption)
-      + "</image:caption></image:image>").join("\n")
-    + "\n  </url>");
+      + "</image:caption></image:image>").join("\\n")
+    + "\\n  </url>");
+  return validImages.length;
 }
+
+const homepageImageCount = addPageImages("/", [
+  ["/images/dr-haitham-hero-1408w.webp", "البانر الرئيسي لموقع فيم صحة", "البانر الرئيسي الظاهر في الصفحة الرئيسية لموقع FemSeha."],
+  ["/images/whatsapp-consultation.webp", "صورة الاستشارة الطبية عبر واتساب", "صورة التواصل والاستشارة الطبية عبر واتساب الظاهرة في الموقع."],
+  ["/images/uploads/ادوية اجهاض الحمل.png", "بانر واتساب في الصفحة الرئيسية", "الصورة التعريفية الظاهرة في قسم التواصل عبر واتساب بالصفحة الرئيسية."]
+]);
+
+addPageImages("/articles/", [
+  ["/images/uploads/ماهي-ادوية-اجهاض-الحمل.png", "صورة مكتبة المقالات الطبية", "الصورة الظاهرة أعلى صفحة المقالات والأدلة الطبية."]
+]);
+
+addPageImages("/cytotec-saudi-arabia/", [
+  ["/images/seo/saudi-cytotec-medical-guide.webp", "الدليل الطبي حول سايتوتك في السعودية", "الصورة الرئيسية الظاهرة في صفحة الدليل الطبي عن سايتوتك في السعودية."]
+]);
+
+addPageImages("/consultation/", [
+  ["/images/seo/saudi-cytotec-doctor-consultation.webp", "صورة الاستشارة الطبية", "الصورة الرئيسية الظاهرة في صفحة الاستشارات الطبية."]
+]);
 
 let articleImageCount = 0;
 for (const article of allArticles.filter((item) => !excluded(item))) {
@@ -109,4 +126,4 @@ fs.writeFileSync(OUTPUT, '<?xml version="1.0" encoding="UTF-8"?>\n'
   + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
   + urlEntries.join("\n") + '\n</urlset>\n', "utf8");
 
-console.log("Image sitemap generated: " + articleImageCount + " indexed article images plus " + homeValid.length + " homepage images.");
+console.log("Image sitemap generated: " + articleImageCount + " article images plus " + homepageImageCount + " homepage images and visible static-page images.");
