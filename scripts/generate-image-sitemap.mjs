@@ -21,7 +21,7 @@ const escapeXml = (value) => String(value ?? "")
 
 const isGenericImage = (value) => {
   const filename = String(value || "").split("?")[0].split("/").pop() || "";
-  return /^banner\./i.test(filename) || /^dr-haitham-hero\./i.test(filename);
+  return /^banner\./i.test(filename) || /^dr-haitham-hero(?:-|\.)/i.test(filename);
 };
 
 const overrideSource = fs.readFileSync(path.join(DATA_DIR, "image-seo-overrides.ts"), "utf8");
