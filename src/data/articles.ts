@@ -50,7 +50,13 @@ export const articles: ArticleRecord[] = uniqueArticles.map((article) => {
   const withContent = contentOverride ? { ...withLegacy, ...(contentOverride.contentReplace ? { content: contentOverride.contentReplace } : {}), ...(contentOverride.sources ? { sources: contentOverride.sources } : {}) } : withLegacy;
   const withGulf = gulfOverride ? { ...withContent, title: gulfOverride.title, summary: gulfOverride.summary, primaryKeyword: gulfOverride.primaryKeyword, secondaryKeywords: gulfOverride.secondaryKeywords, content: `${seoGulfTrustSections[article.slug] || ""}\n\n${gulfOverride.content}`, faq: gulfOverride.faq, sources: gulfOverride.sources, related: gulfOverride.related } : withContent;
   const imageSeo = imageSeoForArticle(article.slug);
-  const withImageSeo = imageSeo ? { ...withGulf, image: imageSeo.image, imageAlt: imageSeo.imageAlt } : withGulf;
+  const currentImage = String(withGulf.image || "").split("?")[0].split("/").pop() || "";
+  const hasSpecificArticleImage = Boolean(withGulf.image) && !/^banner\./i.test(currentImage) && !/^dr-haitham-hero\./i.test(currentImage);
+  // Preserve an uploaded article image and its established URL. Use the curated SEO image
+  // only when the record has no dedicated image or still points to the generic site banner.
+  const withImageSeo = imageSeo && !hasSpecificArticleImage
+    ? { ...withGulf, image: imageSeo.image, imageAlt: imageSeo.imageAlt }
+    : withGulf;
   const gulfLinks = seoGulfInternalLinks[article.slug] || [];
   const withNetworkLinks = gulfLinks.length
     ? { ...withImageSeo, related: [...gulfLinks, ...(withImageSeo.related || [])].filter((slug, index, list) => list.indexOf(slug) === index && slug !== article.slug) }
