@@ -37,8 +37,8 @@ export function render(url: string): RenderResult {
   ];
   const clusterPage = CLUSTER_PAGES[normalizedUrl] || (clusterRoutes.includes(normalizedUrl) ? CLUSTER_PAGES['/cytotec-saudi-arabia'] : undefined);
 
-  let title = SITE.title;
-  let description = 'منصة تثقيف صحي لصحة المرأة والحمل والصحة الإنجابية، تقدم أدلة طبية مبسطة ومراجعة ومعلومات موثوقة للنساء في السعودية والخليج.';
+  let title = 'سايتوتيك - السعودية';
+  let description = 'دليل سايتوتيك لصحة المرأة في السعودية: معلومات موثوقة عن سايتوتك وميزوبروستول، مخاطر الاستخدام، علامات الخطر، ومتى تطلبين التقييم الطبي.';
   const routeSegments = normalizedUrl.split('/').filter(Boolean);
   const canonicalPath = routeSegments.length ? `/${routeSegments.join('/')}/` : '/';
   let canonical = `${SITE.url}${canonicalPath}`;
@@ -73,6 +73,7 @@ export function render(url: string): RenderResult {
     }
   } else if (clusterPage) {
     title = clusterPage.title;
+    canonical = `${SITE.url}${clusterPage.path.endsWith('/') ? clusterPage.path : clusterPage.path + '/'}`;
     description = clusterPage.description;
     image = clusterPage.image ? new URL(clusterPage.image, SITE.url).href : undefined;
     jsonLd = [
