@@ -91,6 +91,7 @@ for (const article of allArticles.filter((item) => !excluded(item))) {
   // Preserve uploaded article images and their established URLs. Curated SEO assets are
   // fallbacks only when the record has no dedicated image or points to the generic banner.
   const selectedImage = currentImage || override?.image;
+  if (isGenericImage(selectedImage)) continue;
   const valid = publicImage(selectedImage);
   if (!valid) continue;
 
