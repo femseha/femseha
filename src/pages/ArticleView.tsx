@@ -137,7 +137,7 @@ export function ContentBlocks({ content }: { content: string }) {
 function isHomepageBanner(url: string): boolean {
   const clean = url.split('?')[0];
   const base = clean.split('/').pop() || clean;
-  return /^banner\./i.test(base) || /^dr-haitham-hero\./i.test(base);
+  return /^banner\./i.test(base) || /^dr-haitham-hero(?:-|\.)/i.test(base);
 }
 
 function displayArticleImageUrl(value?: string): string | null {

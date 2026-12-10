@@ -147,7 +147,7 @@ export function articleSeoImage(article?: { image?: string; slug?: string }) {
     const normalized = article.image ? normalizeArticleImageUrl(article.image) : null;
     if (!normalized) return null;
     const filename = normalized.split("?")[0].split("/").pop() || "";
-    if (/^banner\./i.test(filename) || /^dr-haitham-hero\./i.test(filename)) return null;
+    if (/^banner\./i.test(filename) || /^dr-haitham-hero(?:-|\.)/i.test(filename)) return null;
     return preferredWebpImageUrl(normalized);
   } catch {
     return null;
