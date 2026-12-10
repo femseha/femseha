@@ -20,7 +20,7 @@ if (!fs.existsSync(sitemapPath)) {
   process.exit(0);
 }
 
-const urls = [...fs.readFileSync(sitemapPath, "utf8").matchAll(/<loc>(.*?)<\\/loc>/g)]
+const urls = [...fs.readFileSync(sitemapPath, "utf8").matchAll(/<loc>(.*?)<\/loc>/g)]
   .map((match) => match[1].replaceAll("&amp;", "&"))
   .filter((url) => {
     try { return new URL(url).hostname === "femseha.com"; }
