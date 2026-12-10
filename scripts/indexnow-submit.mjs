@@ -60,10 +60,11 @@ try {
     }),
     signal: AbortSignal.timeout(8000)
   });
+  const responseBody = await response.text();
   if (response.ok) {
     console.log("IndexNow accepted " + new Set(urls).size + " FemSeha URLs (HTTP " + response.status + ").");
   } else {
-    console.warn("IndexNow submission returned HTTP " + response.status + "; build continues.");
+    console.warn("IndexNow submission returned HTTP " + response.status + ": " + responseBody.slice(0, 500) + "; build continues.");
   }
 } catch (error) {
   console.warn("IndexNow submission failed; build continues:", error instanceof Error ? error.message : String(error));
