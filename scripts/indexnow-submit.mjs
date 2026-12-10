@@ -9,11 +9,6 @@ const KEY = "ea98bf4f853d406fe2ac706aa53202c5";
 const KEY_LOCATION = "https://femseha.com/" + KEY + ".txt";
 const isProduction = process.env.VERCEL_ENV === "production" || process.env.CF_PAGES_BRANCH === "main";
 
-if (!isProduction) {
-  console.log("IndexNow submission skipped for preview/non-production build.");
-  process.exit(0);
-}
-
 const sitemapPath = path.join(PUBLIC_DIR, "sitemap.xml");
 if (!fs.existsSync(sitemapPath)) {
   console.warn("IndexNow skipped: sitemap.xml was not generated.");
@@ -23,6 +18,11 @@ if (!fs.existsSync(sitemapPath)) {
 const keyResponse = await fetch(KEY_LOCATION, { headers: { "User-Agent": "IndexNow" }, cache: "no-store" });
 if (!keyResponse.ok || (await keyResponse.text()).trim() !== KEY) {
   console.warn("IndexNow skipped: public key file could not be verified (HTTP " + keyResponse.status + ").");
+  process.exit(0);
+}
+
+if (!isProduction) {
+  console.log("IndexNow key verified; sitemap submission skipped for preview/non-production build.");
   process.exit(0);
 }
 
