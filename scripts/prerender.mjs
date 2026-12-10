@@ -54,6 +54,9 @@ for (const url of [...new Set(urls)]) {
   const html = template
     .replace(/<title>[\s\S]*?<\/title>/i, '')
     .replace(/<link rel="canonical"[^>]*>/i, '')
+    .replace(/<meta\s+property="og:[^"]*"[^>]*>/gi, '')
+    .replace(/<meta\s+name="twitter:[^"]*"[^>]*>/gi, '')
+    .replace(/<meta\s+name="robots"[^>]*>/gi, '')
     .replace(/<div id="root"><\/div>/i, `<div id="root">${result.html}</div>`)
     .replace('</head>', `${head}\n</head>`);
 
