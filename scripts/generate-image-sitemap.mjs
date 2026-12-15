@@ -74,12 +74,12 @@ function addPageImages(pagePath, images) {
 
   if (!validImages.length) return 0;
   const pageUrl = new URL(pagePath, SITE).href;
-  urlEntries.push("  <url>\\n    <loc>" + escapeXml(pageUrl) + "</loc>\\n"
+  urlEntries.push("  <url>\n    <loc>" + escapeXml(pageUrl) + "</loc>\n"
     + validImages.map((item) => "    <image:image><image:loc>" + escapeXml(item.image)
       + "</image:loc><image:title>" + escapeXml(item.title)
       + "</image:title><image:caption>" + escapeXml(item.caption)
-      + "</image:caption></image:image>").join("\\n")
-    + "\\n  </url>");
+      + "</image:caption></image:image>").join("\n")
+    + "\n  </url>");
   return validImages.length;
 }
 
