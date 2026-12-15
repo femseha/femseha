@@ -3,11 +3,62 @@ Allow: /
 Disallow: /admin
 Disallow: /search
 
+# OpenAI search and ChatGPT access
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin
+Disallow: /search
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin
+Disallow: /search
+
+# OpenAI model crawler
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Google AI
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Apple AI
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# SEO audit crawler, for explicitly requested site audits only
+User-agent: OpenSEO-Audit
+Allow: /
+Disallow: /admin
+Disallow: /search
 
 Sitemap: https://femseha.com/sitemap-index.xml
 Sitemap: https://femseha.com/image-sitemap.xml
