@@ -44,7 +44,8 @@ for (const u of locs) {
   for (const bad of FORBIDDEN_PATHS) if (p === bad || p.startsWith(`${bad}/`)) err(`sitemap: مسار محجوب: ${u}`);
   if (/(^|\/)(?:test|staging|stag|demo|tmp|dead|copy)(?:\/|$)/i.test(p)) err(`sitemap: مسار اختباري/ميت: ${u}`);
   if (url.search || url.hash) err(`sitemap: URL يحتوي query/hash: ${u}`);
-  if (!STATIC_PATHS.includes(p === "/" ? "/" : p.replace(/\/$/, "")) && !p.startsWith("/articles/")) err(`sitemap: مسار خارج جدول الفهرسة: ${u}`);
+  const normalizedPath = p.normalize("NFC");
+  if (!STATIC_PATHS.some((route) => route.normalize("NFC") === (normalizedPath === "/" ? "/" : normalizedPath.replace(/\/$/, ""))) && !normalizedPath.startsWith("/articles/")) err(`sitemap: مسار خارج جدول الفهرسة: ${u}`);
 }
 for (const a of articles) {
   const expected = a.modifiedDate || a.publishDate;
