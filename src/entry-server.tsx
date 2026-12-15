@@ -25,8 +25,7 @@ export function render(url: string): RenderResult {
   const article = articleMatch ? getArticleBySlug(articleMatch[1]) : undefined;
   // Mirror ClusterPage's fallback for legacy routes during server prerendering.
   const clusterRoutes = [
-    '/cytotec-saudi-arabia', '/abortion-pills-saudi-arabia', '/misoprostol',
-    '/products', '/order', '/delivery', '/pharmacies', '/cytotec-uae',
+    '/cytotec-saudi-arabia', '/abortion-pills-saudi-arabia', '/cytotec-uae',
     '/cytotec-kuwait', '/cytotec-bahrain', '/cytotec-riyadh', '/cytotec-jeddah',
     '/cytotec-makkah', '/cytotec-madinah', '/cytotec-dammam', '/cytotec-khobar',
     '/cytotec-taif', '/cytotec-tabuk', '/cytotec-abha', '/cytotec-jazan',
