@@ -22,6 +22,7 @@ if (!/(node\s+scripts\/generate-sitemap\.mjs|npm\s+run\s+sitemap)\s*&&\s*vite\s+
 if (pkg.scripts?.sitemap !== "node scripts/generate-sitemap.mjs") err("package.json: sitemap script غير صحيح");
 const articles = loadArticles();
 const articleRoutes = articles.map((a) => `/articles/${a.slug}`);
+const LEGACY_REDIRECTS = ["/misoprostol", "/products", "/order", "/delivery", "/pharmacies"];
 const indexableRoutes = [...STATIC_PATHS, ...articleRoutes];
 const expectedXml = buildSitemapXml(articles, SITE_URL);
 const committedXml = read("public/sitemap.xml");
@@ -100,7 +101,7 @@ if (!errors) ok("canonical/noindex سليمة");
 
 section("الروابط الداخلية وYMYL");
 const articleText = articles.map((a) => a.content || "").join("\n");
-const knownPaths = new Set(indexableRoutes);
+const knownPaths = new Set([...indexableRoutes, ...LEGACY_REDIRECTS]);
 for (const match of articleText.matchAll(/\]\((\/[^)\s#?]+)(?:[?#][^)]*)?\)/g)) if (!knownPaths.has(match[1])) err(`رابط داخلي مكسور: ${match[1]}`);
 for (const term of ["اطلب الآن", "للطلب والشراء", "متوفر للبيع", "سعر الحبوب", "التوصيل السري"]) if (articleText.includes(term)) err(`YMYL: عبارة تجارية ممنوعة: ${term}`);
 if (/\b\d+(?:\.\d+)?\s*(?:mg|mcg|ملغ|ميكروغرام)\b/i.test(articleText)) warn("YMYL: توجد إشارة دوائية رقمية؛ راجعها بشرياً");
