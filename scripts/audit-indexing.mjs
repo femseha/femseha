@@ -22,6 +22,7 @@ if (!/(node\s+scripts\/generate-sitemap\.mjs|npm\s+run\s+sitemap)\s*&&\s*vite\s+
 if (pkg.scripts?.sitemap !== "node scripts/generate-sitemap.mjs") err("package.json: sitemap script غير صحيح");
 const articles = loadArticles();
 const articleRoutes = articles.map((a) => `/articles/${a.slug}`);
+const LEGACY_REDIRECTS = ["/misoprostol", "/products", "/order", "/delivery", "/pharmacies"];
 const indexableRoutes = [...STATIC_PATHS, ...articleRoutes];
 const expectedXml = buildSitemapXml(articles, SITE_URL);
 const committedXml = read("public/sitemap.xml");
@@ -44,7 +45,8 @@ for (const u of locs) {
   for (const bad of FORBIDDEN_PATHS) if (p === bad || p.startsWith(`${bad}/`)) err(`sitemap: مسار محجوب: ${u}`);
   if (/(^|\/)(?:test|staging|stag|demo|tmp|dead|copy)(?:\/|$)/i.test(p)) err(`sitemap: مسار اختباري/ميت: ${u}`);
   if (url.search || url.hash) err(`sitemap: URL يحتوي query/hash: ${u}`);
-  if (!STATIC_PATHS.includes(p === "/" ? "/" : p.replace(/\/$/, "")) && !p.startsWith("/articles/")) err(`sitemap: مسار خارج جدول الفهرسة: ${u}`);
+  const normalizedPath = p.normalize("NFC");
+  if (!STATIC_PATHS.some((route) => route.normalize("NFC") === (normalizedPath === "/" ? "/" : normalizedPath.replace(/\/$/, ""))) && !normalizedPath.startsWith("/articles/")) err(`sitemap: مسار خارج جدول الفهرسة: ${u}`);
 }
 for (const a of articles) {
   const expected = a.modifiedDate || a.publishDate;
@@ -99,7 +101,7 @@ if (!errors) ok("canonical/noindex سليمة");
 
 section("الروابط الداخلية وYMYL");
 const articleText = articles.map((a) => a.content || "").join("\n");
-const knownPaths = new Set(indexableRoutes);
+const knownPaths = new Set([...indexableRoutes, ...LEGACY_REDIRECTS]);
 for (const match of articleText.matchAll(/\]\((\/[^)\s#?]+)(?:[?#][^)]*)?\)/g)) if (!knownPaths.has(match[1])) err(`رابط داخلي مكسور: ${match[1]}`);
 for (const term of ["اطلب الآن", "للطلب والشراء", "متوفر للبيع", "سعر الحبوب", "التوصيل السري"]) if (articleText.includes(term)) err(`YMYL: عبارة تجارية ممنوعة: ${term}`);
 if (/\b\d+(?:\.\d+)?\s*(?:mg|mcg|ملغ|ميكروغرام)\b/i.test(articleText)) warn("YMYL: توجد إشارة دوائية رقمية؛ راجعها بشرياً");

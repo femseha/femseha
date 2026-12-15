@@ -250,256 +250,76 @@
       "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
     },
     {
-      "keyword": "منتجات سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "سايتوتك للبيع في السعودية",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "الاستفسار عن سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "توافر سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "طلب سايتوتك",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "كيفية طلب سايتوتك",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "شراء سايتوتك في السعودية",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "سايتوتك واتساب",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "طلب ميسوبروستول",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "توصيل سايتوتك في السعودية",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك الرياض",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك جدة",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك مكة",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك الدمام",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل ميسوبروستول",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "صيدليات سايتوتك",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك من الصيدلية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك النهدي",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك السعودية صيدلية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "ميسوبروستول صيدلية السعودية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
       "keyword": "ميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "معلومات ميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "Misoprostol",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "Cytotec Misoprostol",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "سايتوتك وميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "ميفيبريستون وميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "الآثار الجانبية لميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "ما هو ميسوبروستول",
       "searchIntent": "معلوماتي",
       "country": "GLOBAL",
-      "currentUrl": "/misoprostol",
-      "targetUrl": "/misoprostol",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "محور ميسوبروستول"
+      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
     },
     {
       "keyword": "سايتوتك في السعودية",

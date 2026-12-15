@@ -58,3 +58,15 @@
 /articles/subchorionic-hematoma-and-early-pregnancy-care /articles/subchorionic-hematoma-pregnancy-guide 301
 /articles/انسداد-قنوات-فالوب-الأسباب-والتشخيص /articles/infertility-evaluation-steps 301
 /articles/قرحة-عنق-الرحم-الأسباب-والعلاج /articles/pap-smear-guide 301
+
+# Consolidate legacy duplicate landing routes to the single canonical Saudi guide
+/misoprostol /cytotec-saudi-arabia 301
+/misoprostol/ /cytotec-saudi-arabia/ 301
+/products /cytotec-saudi-arabia 301
+/products/ /cytotec-saudi-arabia/ 301
+/order /cytotec-saudi-arabia 301
+/order/ /cytotec-saudi-arabia/ 301
+/delivery /cytotec-saudi-arabia 301
+/delivery/ /cytotec-saudi-arabia/ 301
+/pharmacies /cytotec-saudi-arabia 301
+/pharmacies/ /cytotec-saudi-arabia/ 301
