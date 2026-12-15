@@ -26,13 +26,13 @@ const DATA_FILES = [
   ...Array.from({ length: 11 }, (_, i) => `src/data/seo-content-batch-${String(i + 1).padStart(2, "0")}.json`),
 ];
 const STATIC_INDEXABLE = [
-  "/", "/articles", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia", "/misoprostol", "/products", "/order", "/delivery", "/pharmacies",
+  "/", "/articles", "/طريقة-حساب-عمر-الحمل", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia",
   "/cytotec-uae", "/cytotec-kuwait", "/cytotec-bahrain",
   "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam", "/cytotec-khobar",
   "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
   "/doctor", "/consultation", "/privacy", "/terms", "/sales-policy", "/delivery-policy", "/medical-disclaimer"
 ];
-const NON_INDEXABLE = ["/admin"];
+const NON_INDEXABLE = ["/admin", "/misoprostol", "/products", "/order", "/delivery", "/pharmacies"];
 
 section("تحميل مصدر الحقيقة");
 for (const file of [...DATA_FILES, "src/data/seo-supporting-faq.json", "src/data/seo-cluster-links.json", "src/data/seo-pillar-overrides.json", "src/data/seo-legacy-overrides.json", "src/data/seo-content-overrides.json", "src/data/keyword-map.json", "public/sitemap.xml", "public/robots.txt", "index.html"]) {
