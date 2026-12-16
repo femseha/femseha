@@ -190,8 +190,8 @@ export default function ClusterPage() {
         ) : null}
         {page.externalLinks?.length ? (
           <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-9 shadow-sm">
-            <h2 className="text-2xl font-extrabold text-slate-900">مصادر رسمية وموثوقة</h2>
-            <p className="mt-3 text-slate-700 font-medium leading-7">روابط خارجية مختارة للتوسع والتحقق من المعلومات الطبية والتنظيمية. عند تعارض أي معلومة منشورة على الإنترنت مع مصدر رسمي حديث، تكون الأولوية للمصدر الرسمي الساري.</p>
+            <h2 className="text-2xl font-extrabold text-slate-900">{page.path === '/our-sites' ? 'مواقعنا ومشاريعنا الأخرى' : 'مصادر رسمية وموثوقة'}</h2>
+            <p className="mt-3 text-slate-700 font-medium leading-7">{page.path === '/our-sites' ? 'روابط مباشرة إلى مواقع مستقلة ضمن شبكة مشاريعنا، مع تعريف موجز بنطاق كل موقع.' : 'روابط خارجية مختارة للتوسع والتحقق من المعلومات الطبية والتنظيمية. عند تعارض أي معلومة منشورة على الإنترنت مع مصدر رسمي حديث، تكون الأولوية للمصدر الرسمي الساري.'}</p>
             <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-3">
               {page.externalLinks.map((x) => (
                 <a key={x.href} href={x.href} target="_blank" rel="noopener noreferrer" className="rounded-xl border border-slate-200 bg-slate-50 p-4 font-bold text-slate-700 hover:border-sky-400">{x.label}</a>
@@ -200,24 +200,15 @@ export default function ClusterPage() {
           </section>
         ) : null}
 
-        <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8">
-          <h2 className="text-xl font-extrabold text-slate-900">مصادر ومواقع مرتبطة بالموضوع</h2>
-          <p className="mt-2 text-sm leading-7 text-slate-700">روابط سياقية لمواقع ضمن شبكة المحتوى، تظهر بحسب موضوع الصفحة ولا تُستخدم كحشو روابط.</p>
-          <div className="mt-5 flex flex-wrap gap-3">
-            {pathname.includes('misoprostol') || pathname.includes('cytotec') ? (
-              <a href="https://cytotecom.com/" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-700 hover:border-sky-400">Cytotecom — أدلة سايتوتك وميسوبروستول</a>
-            ) : null}
-            {pathname.includes('cytotec') || pathname.includes('saudi') ? (
-              <a href="https://saudiersaa.com/" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-700 hover:border-sky-400">Saudiersaa — محتوى السعودية</a>
-            ) : null}
-            {pathname === '/misoprostol' || pathname === '/consultation' ? (
-              <a href="https://sehaher.com/" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-700 hover:border-sky-400">SehaHer — صحة المرأة</a>
-            ) : null}
-            {page.commercial && (pathname === '/order' || pathname === '/delivery') ? (
-              <a href="https://taxiporteu.com/" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-bold text-slate-700 hover:border-sky-400">TaxiPortEU — المحتوى والخدمات المرتبطة</a>
-            ) : null}
-          </div>
-        </section>
+        {page.path !== '/our-sites' ? (
+          <section className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8">
+            <h2 className="text-xl font-extrabold text-slate-900">شبكة مواقعنا ومشاريعنا</h2>
+            <p className="mt-2 text-sm leading-7 text-slate-700">للاطلاع على المنصات الأخرى ضمن شبكة المحتوى الصحي، مع تعريف مستقل وروابط مباشرة لكل موقع، انتقلي إلى دليل مواقعنا.</p>
+            <div className="mt-5">
+              <Link to="/our-sites" className="inline-flex rounded-lg border border-sky-200 bg-sky-50 px-4 py-3 text-sm font-bold text-sky-900 hover:border-sky-400">استكشفي شبكة مواقعنا</Link>
+            </div>
+          </section>
+        ) : null}
 
         <section className="text-center text-xs text-slate-700 leading-7">
           <p>المحتوى الطبي للتثقيف العام ولا يحل محل تقييم الطبيب. المعلومات التجارية تخضع للتوفر الفعلي والأنظمة والاشتراطات المعمول بها.</p>
