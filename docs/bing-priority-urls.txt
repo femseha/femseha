@@ -1,0 +1,32 @@
+# FemSeha — Priority URLs for Bing Webmaster Tools
+# Submit the sitemap first. IndexNow submission is already integrated into production builds.
+https://femseha.com/sitemap.xml
+https://femseha.com/sitemap-index.xml
+https://femseha.com/image-sitemap.xml
+https://femseha.com/
+https://femseha.com/articles/
+https://femseha.com/طريقة-حساب-عمر-الحمل/
+https://femseha.com/cytotec-saudi-arabia/
+https://femseha.com/abortion-pills-saudi-arabia/
+https://femseha.com/cytotec-uae/
+https://femseha.com/cytotec-kuwait/
+https://femseha.com/cytotec-bahrain/
+https://femseha.com/cytotec-riyadh/
+https://femseha.com/cytotec-jeddah/
+https://femseha.com/cytotec-makkah/
+https://femseha.com/cytotec-madinah/
+https://femseha.com/cytotec-eastern-region/
+https://femseha.com/cytotec-taif/
+https://femseha.com/cytotec-tabuk/
+https://femseha.com/cytotec-aseer-region/
+https://femseha.com/cytotec-jazan/
+https://femseha.com/cytotec-buraydah/
+https://femseha.com/cytotec-ahsa/
+https://femseha.com/cytotec-hail/
+https://femseha.com/cytotec-najran/
+https://femseha.com/cytotec-al-baha/
+https://femseha.com/cytotec-sakaka/
+https://femseha.com/cytotec-arar/
+https://femseha.com/our-sites/
+https://femseha.com/doctor/
+https://femseha.com/consultation/
