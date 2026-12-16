@@ -28,8 +28,8 @@ const DATA_FILES = [
 const STATIC_INDEXABLE = [
   "/", "/articles", "/طريقة-حساب-عمر-الحمل", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia",
   "/cytotec-uae", "/cytotec-kuwait", "/cytotec-bahrain",
-  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam", "/cytotec-khobar",
-  "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
+  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-taif", "/cytotec-tabuk", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
+  "/cytotec-eastern-region", "/cytotec-aseer-region", "/our-sites",
   "/doctor", "/consultation", "/privacy", "/terms", "/sales-policy", "/delivery-policy", "/medical-disclaimer"
 ];
 const NON_INDEXABLE = ["/admin", "/misoprostol", "/products", "/order", "/delivery", "/pharmacies"];
@@ -83,10 +83,20 @@ const sitemapXml = read("public/sitemap.xml");
 const robotsTxt = read("public/robots.txt");
 const routeSet = new Set([...STATIC_INDEXABLE, ...effectiveArticles.map((a) => `/articles/${a.slug}`), ...NON_INDEXABLE]);
 const cityRoutes = [
-  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam",
-  "/cytotec-khobar", "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan",
-  "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif",
-  "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar"
+  "/cytotec-riyadh",
+  "/cytotec-jeddah",
+  "/cytotec-makkah",
+  "/cytotec-madinah",
+  "/cytotec-taif",
+  "/cytotec-tabuk",
+  "/cytotec-jazan",
+  "/cytotec-buraydah",
+  "/cytotec-ahsa",
+  "/cytotec-hail",
+  "/cytotec-najran",
+  "/cytotec-al-baha",
+  "/cytotec-sakaka",
+  "/cytotec-arar"
 ];
 const appRoutesSource = read("src/App.tsx");
 const clusterSource = read("src/data/cluster-pages.ts");
@@ -99,6 +109,12 @@ for (const route of cityRoutes) {
   if (!clusterSource.includes(`['${slug}'`)) err(`city route missing from cluster pages: ${route}`);
 }
 ok(`city routes cross-check=${cityRoutes.length}`);
+for (const route of ["/cytotec-eastern-region", "/cytotec-aseer-region", "/our-sites"]) {
+  if (!STATIC_INDEXABLE.includes(route)) err(`regional/site route missing from STATIC_INDEXABLE: ${route}`);
+  if (!appRoutesSource.includes(`path="${route}"`)) err(`regional/site route missing from React Router: ${route}`);
+  if (!sitemapGeneratorSource.includes(`path: "${route}"`)) err(`regional/site route missing from sitemap generator: ${route}`);
+}
+
 
 ok(`articles=${effectiveArticles.length}, keywordMap=${keywordEntries.length}, sourceFiles=${DATA_FILES.length}`);
 
