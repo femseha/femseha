@@ -289,7 +289,7 @@ function buildRegionPage(data: {
     ],
     links: [
       { label: 'الدليل الطبي العام للسعودية', href: '/cytotec-saudi-arabia' },
-      { label: 'دليل الرعاية الصحية في المدن السعودية', href: '/cytotec-riyadh' },
+      { label: 'علامات الخطر أثناء الحمل', href: '/articles/pregnancy-danger-signs-emergency' },
       { label: 'شبكة مواقعنا الطبية', href: '/our-sites' }
     ],
     externalLinks: [
@@ -301,7 +301,10 @@ function buildRegionPage(data: {
 }
 
 const cityPages: Record<string, ClusterPageData> = {};
-for (const profile of profiles) cityPages['/cytotec-' + profile.slug] = buildCityPage(profile);
+const consolidatedCitySlugs = new Set(['dammam', 'khobar', 'qatif', 'abha', 'khamis-mushait']);
+for (const profile of profiles) {
+  if (!consolidatedCitySlugs.has(profile.slug)) cityPages['/cytotec-' + profile.slug] = buildCityPage(profile);
+}
 
 const regionPages: Record<string, ClusterPageData> = {
   '/cytotec-eastern-region': buildRegionPage({
