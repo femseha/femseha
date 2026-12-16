@@ -1,0 +1,51 @@
+name: FemSeha Indexing Bot
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: femseha-indexing-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  indexing-monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for production deployment
+        run: |
+          sleep 90
+          for attempt in $(seq 1 18); do
+            status=$(curl -L -sS -o /tmp/femseha-sitemap.xml -w "%{http_code}" --max-time 15 https://femseha.com/sitemap.xml || true)
+            if [ "$status" = "200" ] && grep -q "<urlset" /tmp/femseha-sitemap.xml; then
+              echo "Production sitemap is available (HTTP 200)."
+              exit 0
+            fi
+            echo "Production sitemap not ready (attempt $attempt/18, HTTP $status). Waiting 20 seconds..."
+            sleep 20
+          done
+          echo "::error::Production sitemap did not become available after the main-branch update."
+          exit 1
+      - name: Audit live pages and submit Google sitemap
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: node scripts/indexing-monitor.mjs
+      - name: Publish indexing report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: femseha-indexing-report-${{ github.run_number }}
+          path: reports/indexing-report.md
+          if-no-files-found: ignore
+          retention-days: 30
