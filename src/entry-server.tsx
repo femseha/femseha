@@ -5,7 +5,7 @@ import App from './App';
 import { SITE, DOCTOR } from './data/site';
 import { CLUSTER_PAGES } from './data/cluster-pages';
 import { getArticleBySlug } from './data/articles';
-import { articleJsonLd, articleSeoImage, breadcrumbJsonLd, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
+import { articleJsonLd, articleSeoImage, articleSeoTitle, breadcrumbJsonLd, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
 
 export type RenderResult = {
   html: string;
@@ -46,7 +46,7 @@ export function render(url: string): RenderResult {
   let jsonLd: object[] = [websiteJsonLd()];
 
   if (article) {
-    title = `${article.title} | سايتوتيك - السعودية`;
+    title = articleSeoTitle(article) || `${article.title} | سايتوتيك - السعودية`;
     description = article.summary.slice(0, 160);
     type = 'article';
     image = articleSeoImage(article) || undefined;
