@@ -25,6 +25,7 @@ jobs:
           node-version: 22
       - name: Wait for production deployment
         run: |
+          sleep 90
           for attempt in $(seq 1 18); do
             status=$(curl -L -sS -o /tmp/femseha-sitemap.xml -w "%{http_code}" --max-time 15 https://femseha.com/sitemap.xml || true)
             if [ "$status" = "200" ] && grep -q "<urlset" /tmp/femseha-sitemap.xml; then
