@@ -32,6 +32,10 @@ jobs:
               echo "Production sitemap is available (HTTP 200)."
               exit 0
             fi
+            if grep -Eqi "cf-chl-|challenge-platform|Just a moment" /tmp/femseha-sitemap.xml; then
+              echo "GitHub runner received a Cloudflare challenge. Continue with repository sitemap fallback and mark challenged page checks inconclusive."
+              exit 0
+            fi
             echo "Production sitemap not ready (attempt $attempt/18, HTTP $status). Waiting 20 seconds..."
             sleep 20
           done
