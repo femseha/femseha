@@ -24,13 +24,6 @@ export type ClusterPageData = {
   externalLinks?: { label: string; href: string }[];
 };
 
-const baseLinks = [
-  { label: 'سايتوتك في السعودية', href: '/cytotec-saudi-arabia' },
-  { label: 'الدليل الطبي عن سايتوتك والميزوبروستول', href: '/articles/cytotec-misoprostol-saudi-riyadh-guide' },
-  { label: 'الحمل والخصوبة', href: '/articles' },
-  { label: 'الاستشارات الطبية', href: '/consultation' },
-];
-
 const pages: Record<string, ClusterPageData> = {
   '/cytotec-saudi-arabia': {
     path: '/cytotec-saudi-arabia',
