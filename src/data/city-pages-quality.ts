@@ -350,9 +350,9 @@ export const SITE_NETWORK_PAGE: ClusterPageData = {
     { label: 'مكتبة المقالات الطبية', href: '/articles' }
   ],
   externalLinks: [
-    { label: 'SehaHer.com — دليل صحة المرأة والمعلومات الصحية والدوائية', href: 'https://sehaher.com/' },
-    { label: 'SaudiErSaa.com — محتوى توعوي ودوائي للسياق السعودي', href: 'https://saudiersaa.com/' },
-    { label: 'Cytotecom.com — موسوعة صحة المرأة ومراجع الأدوية والسلامة', href: 'https://cytotecom.com/' },
-    { label: 'TaxiPortEU.com — دليل طبي للرعاية المحلية وصحة المرأة في المدن السعودية', href: 'https://taxiporteu.com/' }
+    { label: 'SehaHer.com — دليل صحة المرأة والمعلومات الصحية والدوائية', href: 'https://sehaher.com/?utm_source=femseha&utm_medium=referral&utm_campaign=site_network' },
+    { label: 'SaudiErSaa.com — محتوى توعوي ودوائي للسياق السعودي', href: 'https://saudiersaa.com/?utm_source=femseha&utm_medium=referral&utm_campaign=site_network' },
+    { label: 'Cytotecom.com — موسوعة صحة المرأة ومراجع الأدوية والسلامة', href: 'https://cytotecom.com/?utm_source=femseha&utm_medium=referral&utm_campaign=site_network' },
+    { label: 'TaxiPortEU.com — دليل طبي للرعاية المحلية وصحة المرأة في المدن السعودية', href: 'https://taxiporteu.com/?utm_source=femseha&utm_medium=referral&utm_campaign=site_network' }
   ]
 };
