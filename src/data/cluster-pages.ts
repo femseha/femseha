@@ -1,4 +1,5 @@
 import abortionPillsSaudiPage from './abortion-pills-saudi-page';
+import { CITY_PAGE_OVERRIDES, SITE_NETWORK_PAGE } from './city-pages-quality';
 
 export type ClusterSection = {
   heading: string;
@@ -451,9 +452,13 @@ for (const [slug, name, spelling] of [
   ['buraydah','بريدة','Buraydah'],['ahsa','الأحساء','Al Ahsa'],['khamis-mushait','خميس مشيط','Khamis Mushait'],['qatif','القطيف','Qatif'],
   ['hail','حائل','Hail'],['najran','نجران','Najran'],['al-baha','الباحة','Al Baha'],['sakaka','سكاكا','Sakaka'],['arar','عرعر','Arar']
 ] as const) {
-  pages['/cytotec-' + slug] = cityPage(slug, name, spelling);
+  if (!['khobar', 'khamis-mushait', 'qatif'].includes(slug)) {
+    pages['/cytotec-' + slug] = cityPage(slug, name, spelling);
+  }
 }
 
 pages[abortionPillsSaudiPage.path] = abortionPillsSaudiPage;
+Object.assign(pages, CITY_PAGE_OVERRIDES);
+pages[SITE_NETWORK_PAGE.path] = SITE_NETWORK_PAGE;
 
 export const CLUSTER_PAGES = pages;
