@@ -1,45 +1,38 @@
 /**
- * شبكة الربط الداخلي لعنقود سايتوتك/الميزوبروستول.
- * الهدف: جعل صفحة السعودية هي المرجع المحوري، وربط صفحات الخليج ببعضها
- * وبصفحات السلامة ذات الصلة دون إنشاء صفحات متنافسة لنفس نية البحث.
+ * شبكة الربط الداخلي لعنقود المعلومات الطبية والتنظيمية.
+ * المقال المقارن الخليجي يربط الأدلة الوطنية؛ أما كل دليل وطني فيرتبط
+ * بمقالاته الطبية/التنظيمية المحلية فقط، ولا يعمم نظام دولة على أخرى.
  */
 export const seoGulfInternalLinks: Record<string, string[]> = {
   "cytotec-misoprostol-saudi-riyadh-guide": [
-    "abortion-medicines-kuwait-medical-guide",
-    "abortion-regulations-bahrain-medical-guide",
-    "abortion-regulations-uae-medical-guide",
-    "abortion-regulations-qatar-medical-guide",
+    "adwiyat-ijhad-alhaml-fi-al-saudia",
     "danger-signs-after-medical-abortion-saudi",
     "bleeding-after-medical-abortion-saudi",
+    "ectopic-pregnancy-abortion-medicines-saudi",
   ],
   "abortion-regulations-bahrain-medical-guide": [
-    "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-medicines-kuwait-medical-guide",
-    "abortion-regulations-uae-medical-guide",
-    "abortion-regulations-qatar-medical-guide",
     "abortion-medicines-bahrain-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
   ],
   "abortion-medicines-kuwait-medical-guide": [
-    "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-regulations-bahrain-medical-guide",
-    "abortion-regulations-uae-medical-guide",
-    "abortion-regulations-qatar-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
+    "danger-signs-after-medical-abortion-saudi",
+    "ectopic-pregnancy-abortion-medicines-saudi",
   ],
   "abortion-regulations-uae-medical-guide": [
-    "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-medicines-kuwait-medical-guide",
-    "abortion-regulations-bahrain-medical-guide",
-    "abortion-regulations-qatar-medical-guide",
+    "abortion-medicines-uae-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
   ],
   "abortion-regulations-qatar-medical-guide": [
-    "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-medicines-kuwait-medical-guide",
-    "abortion-regulations-bahrain-medical-guide",
-    "abortion-regulations-uae-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
+    "danger-signs-after-medical-abortion-saudi",
+  ],
+  "cytotec-in-oman-medical-guide": [
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
+    "danger-signs-after-medical-abortion-saudi",
   ],
 
-  // صفحات سعودية قائمة تتلقى ظهورًا على نوايا سايتوتك/الإجهاض؛
-  // نعيد توجيه القوة الداخلية إلى الركيزة بدل إنشاء صفحات جديدة.
+  // صفحات سعودية قائمة تُحافظ على مسارها الداخلي نحو المرجع الطبي السعودي.
   "misoprostol-in-saudi-arabia": ["cytotec-misoprostol-saudi-riyadh-guide"],
   "misoprostol": ["cytotec-misoprostol-saudi-riyadh-guide"],
   "cytotec-200-medical-uses-risks-unauthorized-websites": ["cytotec-misoprostol-saudi-riyadh-guide"],
