@@ -39,5 +39,21 @@
     "cytotec-gulf-kuwait-bahrain-uae-protocols",
     "cytotec-misoprostol-saudi-riyadh-guide",
     "abortion-medicines-bahrain-medical-guide"
+  ],
+  "delayed-period-causes-besides-pregnancy": [
+    "early-pregnancy-symptoms-guide",
+    "home-pregnancy-test-accuracy",
+    "pcos-symptoms-fertility-treatment",
+    "how-stress-affects-physical-health"
+  ],
+  "early-pregnancy-symptoms-guide": [
+    "home-pregnancy-test-accuracy",
+    "delayed-period-causes-besides-pregnancy",
+    "ectopic-pregnancy-abortion-medicines-saudi"
+  ],
+  "home-pregnancy-test-accuracy": [
+    "early-pregnancy-symptoms-guide",
+    "delayed-period-causes-besides-pregnancy",
+    "ectopic-pregnancy-abortion-medicines-saudi"
   ]
 }
