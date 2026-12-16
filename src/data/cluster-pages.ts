@@ -452,7 +452,7 @@ for (const [slug, name, spelling] of [
   ['buraydah','بريدة','Buraydah'],['ahsa','الأحساء','Al Ahsa'],['khamis-mushait','خميس مشيط','Khamis Mushait'],['qatif','القطيف','Qatif'],
   ['hail','حائل','Hail'],['najran','نجران','Najran'],['al-baha','الباحة','Al Baha'],['sakaka','سكاكا','Sakaka'],['arar','عرعر','Arar']
 ] as const) {
-  if (!['khobar', 'khamis-mushait', 'qatif'].includes(slug)) {
+  if (!['dammam', 'khobar', 'khamis-mushait', 'qatif', 'abha'].includes(slug)) {
     pages['/cytotec-' + slug] = cityPage(slug, name, spelling);
   }
 }
