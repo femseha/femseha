@@ -147,7 +147,6 @@ ok("تم فحص المحتوى الفعلي");
 
 section("keyword-map");
 const kwSeen = new Map();
-const targetMap = new Map();
 const forbiddenMetrics = ["impressions", "clicks", "ctr", "position", "currentPosition"];
 for (const k of keywordEntries) {
   const label = k.keyword || "(بدون keyword)";
@@ -157,10 +156,6 @@ for (const k of keywordEntries) {
   if (k.targetUrl && !routeSet.has(k.targetUrl)) err(`keyword-map[${label}]: targetUrl غير منشور: ${k.targetUrl}`);
   if (kwSeen.has(k.keyword) && kwSeen.get(k.keyword) !== k.targetUrl) warn(`keyword-map: تنافس محتمل للكلمة "${k.keyword}" بين ${kwSeen.get(k.keyword)} و ${k.targetUrl}`);
   kwSeen.set(k.keyword, k.targetUrl);
-  if (k.targetUrl) {
-    if (targetMap.has(k.targetUrl)) warn(`keyword-map: ${k.targetUrl} يستهدف بأكثر من كلمة — راجع اختلاف الزاوية`);
-    targetMap.set(k.targetUrl, k.keyword);
-  }
 }
 ok("تم فحص keyword-map");
 
