@@ -308,8 +308,7 @@
       "priority": "HIGH",
       "action": "الصفحة الرئيسية تملك استعلام العلامة؛ لا تنافسها صفحات السياسات",
       "intentDimensions": [
-        "navigational",
-        "brand"
+        "navigational"
       ],
       "gscEvidence": {
         "clicks": 77,
