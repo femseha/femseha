@@ -1,44 +1,68 @@
 {
   "cytotec-misoprostol-saudi-riyadh-guide": [
+    "adwiyat-ijhad-alhaml-fi-al-saudia",
     "danger-signs-after-medical-abortion-saudi",
     "bleeding-after-medical-abortion-saudi",
     "ectopic-pregnancy-abortion-medicines-saudi",
-    "ijhad-dawai-fi-al-saudia",
-    "cytotec-gulf-kuwait-bahrain-uae-protocols",
+    "pregnancy-danger-signs-emergency"
+  ],
+  "adwiyat-ijhad-alhaml-fi-al-saudia": [
+    "cytotec-misoprostol-saudi-riyadh-guide",
+    "gulf-misoprostol-faq",
+    "ectopic-pregnancy-abortion-medicines-saudi",
+    "danger-signs-after-medical-abortion-saudi"
+  ],
+  "ijhad-dawai-fi-al-saudia": [
+    "miscarriage-types-and-symptoms",
+    "post-miscarriage-care-recovery",
+    "pregnancy-bleeding-first-trimester",
+    "ectopic-pregnancy-abortion-medicines-saudi",
+    "danger-signs-after-medical-abortion-saudi"
+  ],
+  "cytotec-gulf-kuwait-bahrain-uae-protocols": [
+    "abortion-medicines-kuwait-medical-guide",
     "abortion-medicines-uae-medical-guide",
+    "abortion-regulations-uae-medical-guide",
     "abortion-medicines-bahrain-medical-guide",
+    "abortion-regulations-bahrain-medical-guide",
     "abortion-regulations-qatar-medical-guide",
     "cytotec-in-oman-medical-guide"
   ],
-  "cytotec-gulf-kuwait-bahrain-uae-protocols": [
-    "abortion-medicines-uae-medical-guide",
-    "abortion-medicines-bahrain-medical-guide",
-    "abortion-regulations-qatar-medical-guide",
-    "cytotec-in-oman-medical-guide",
-    "cytotec-misoprostol-saudi-riyadh-guide"
-  ],
-  "ijhad-dawai-fi-al-saudia": [
-    "cytotec-misoprostol-saudi-riyadh-guide",
+  "abortion-medicines-uae-medical-guide": [
+    "abortion-regulations-uae-medical-guide",
     "danger-signs-after-medical-abortion-saudi",
     "ectopic-pregnancy-abortion-medicines-saudi"
   ],
-  "abortion-medicines-uae-medical-guide": [
+  "abortion-regulations-uae-medical-guide": [
+    "abortion-medicines-uae-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols"
+  ],
+  "abortion-medicines-kuwait-medical-guide": [
     "cytotec-gulf-kuwait-bahrain-uae-protocols",
-    "cytotec-misoprostol-saudi-riyadh-guide"
+    "danger-signs-after-medical-abortion-saudi",
+    "ectopic-pregnancy-abortion-medicines-saudi"
   ],
   "abortion-medicines-bahrain-medical-guide": [
-    "cytotec-gulf-kuwait-bahrain-uae-protocols",
-    "cytotec-misoprostol-saudi-riyadh-guide"
+    "abortion-regulations-bahrain-medical-guide",
+    "danger-signs-after-medical-abortion-saudi",
+    "ectopic-pregnancy-abortion-medicines-saudi"
+  ],
+  "abortion-regulations-bahrain-medical-guide": [
+    "abortion-medicines-bahrain-medical-guide",
+    "cytotec-gulf-kuwait-bahrain-uae-protocols"
   ],
   "abortion-regulations-qatar-medical-guide": [
     "cytotec-gulf-kuwait-bahrain-uae-protocols",
-    "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-medicines-uae-medical-guide"
+    "danger-signs-after-medical-abortion-saudi"
   ],
   "cytotec-in-oman-medical-guide": [
     "cytotec-gulf-kuwait-bahrain-uae-protocols",
+    "danger-signs-after-medical-abortion-saudi"
+  ],
+  "gulf-misoprostol-faq": [
+    "cytotec-gulf-kuwait-bahrain-uae-protocols",
     "cytotec-misoprostol-saudi-riyadh-guide",
-    "abortion-medicines-bahrain-medical-guide"
+    "danger-signs-after-medical-abortion-saudi"
   ],
   "delayed-period-causes-besides-pregnancy": [
     "early-pregnancy-symptoms-guide",
