@@ -117,7 +117,7 @@ export function render(url: string): RenderResult {
     description = 'مكتبة سايتوتيك - السعودية للأدلة التثقيفية في صحة المرأة والحمل والخصوبة والدورة والصحة الإنجابية.';
   } else if (normalizedUrl === '/doctor') {
     title = `عن الطبيب | ${DOCTOR.name} | سايتوتيك - السعودية`;
-    description = `${DOCTOR.name} — ${DOCTOR.title}. ${DOCTOR.experience}. استشارات طبية تخصصية في صحة المرأة والتوليد والعقم.`;
+    description = `${DOCTOR.name}، اختصاصي النساء والتوليد والعقم. تعرّفي على خبرته ومجالات الاستشارة الطبية وصحة المرأة.`;
     jsonLd = [websiteJsonLd(), organizationJsonLd(), doctorJsonLd(), breadcrumbJsonLd([
       { name: 'الرئيسية', href: '/' },
       { name: 'عن الطبيب', href: '/doctor' }
