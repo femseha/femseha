@@ -1,874 +1,742 @@
 {
   "meta": {
-    "version": 4,
-    "updatedAt": "2026-11-24",
-    "purpose": "خريطة نوايا البحث والـURL canonical للموقع. لا ندّعي أحجام بحث دون بيانات GSC أو أداة كلمات مفتاحية؛ الأولوية مبنية على النية، الصلة، والقيمة التجارية/المعلوماتية الظاهرة في نتائج البحث.",
-    "rule": "كل نية رئيسية لها URL واحد. الكلمات العربية والإنجليزية والأخطاء الإملائية تُخدم داخل الصفحة المناسبة دون إنشاء صفحات مكررة.",
-    "changeNote": "فصل نية البحث المعلوماتية العامة عن حبوب الإجهاض في السعودية في صفحة مستقلة، مع إبقاء صفحة سايتوتك السعودية الحالية كما هي."
+    "version": 5,
+    "updatedAt": "2026-12-16",
+    "purpose": "خريطة نوايا متعددة الأبعاد مبنية على استعلامات وصفحات Search Console الفعلية. تميز بين المقصود الطبي والمعلوماتي والتنظيمي والمحلي والتنقلي، ولا تفترض أن كل صياغة لكلمة دواء لها نية واحدة.",
+    "rule": "الصفحة تملك سؤالاً رئيسياً واحداً، ويمكنها تغطية أسئلة ثانوية مترابطة. لا ننشئ URL جديداً لكل مرادف. نحدد نية العبارة من صياغتها ونتائج البحث وبيانات query-page في GSC، ثم نراجعها عند تغير البيانات.",
+    "changeNote": "إعادة توزيع النوايا وفق GSC للفترة 2026-09-13 إلى 2026-12-13. تم فصل استعلامات العلامة والتنقل عن أسئلة الدواء، والتمييز بين المعلومات الطبية والتنظيمية، واستبعاد النية التجارية الخاصة بالحصول على أدوية مقيدة من استهداف SEO.",
+    "gscSource": {
+      "property": "sc-domain:femseha.com",
+      "type": "web",
+      "dataState": "final",
+      "startDate": "2026-09-13",
+      "endDate": "2026-12-13",
+      "dimensions": [
+        "query",
+        "page"
+      ],
+      "note": "البيانات تخص ظهور الموقع فقط ولا تمثل حجم البحث الكلي في السوق."
+    }
+  },
+  "intentModel": {
+    "principle": "نية البحث متعددة المعاني؛ لا تُستنتج من كلمة مفتاحية منفردة. اقرأ العبارة كاملة، والموقع/الدولة، والمعدلات مثل هل/كيف/أين/سعر/شراء، والصفحات التي ظهرت فعلياً في GSC.",
+    "dimensions": [
+      {
+        "id": "navigational",
+        "label": "تنقلية/علامة",
+        "signals": [
+          "اسم الموقع أو العلامة بصيغته المعروفة"
+        ],
+        "answer": "الصفحة الرئيسية أو صفحة العلامة"
+      },
+      {
+        "id": "informational",
+        "label": "معلوماتية/تعريفية",
+        "signals": [
+          "ما هو",
+          "الفرق بين",
+          "المادة الفعالة",
+          "الاستخدامات الطبية العامة"
+        ],
+        "answer": "دليل المادة أو الدواء"
+      },
+      {
+        "id": "medical",
+        "label": "طبية/سلامة",
+        "signals": [
+          "الأعراض",
+          "المخاطر",
+          "النزيف",
+          "الحمل خارج الرحم",
+          "متى أراجع الطبيب"
+        ],
+        "answer": "المقال الطبي المتخصص أو الطوارئ"
+      },
+      {
+        "id": "regulatory",
+        "label": "تنظيمية/قانونية",
+        "signals": [
+          "النظام",
+          "الضوابط",
+          "الوصفة",
+          "تصنيف الدواء",
+          "الجهة الرسمية"
+        ],
+        "answer": "صفحة الدولة ومصدرها التنظيمي الرسمي"
+      },
+      {
+        "id": "localCare",
+        "label": "محلية/الوصول إلى الرعاية",
+        "signals": [
+          "اسم مدينة مع مستشفى أو طوارئ أو خدمة صحية موثقة"
+        ],
+        "answer": "دليل رعاية محلي فقط إذا توفرت بيانات محلية أصلية ومحدثة"
+      },
+      {
+        "id": "transactional",
+        "label": "تجارية/الحصول على الدواء",
+        "signals": [
+          "شراء",
+          "بيع",
+          "سعر",
+          "متوفر",
+          "توصيل",
+          "طلب",
+          "وين أحصل",
+          "صيدلية تبيع"
+        ],
+        "answer": "مستبعدة من استهداف SEO أو ادعاءات التوفر للأدوية المقيدة"
+      }
+    ],
+    "ambiguityRule": "عبارات مثل «سايتوتك في [الدولة/المدينة]» مختلطة: قد تعني تعريف الدواء أو الأنظمة أو التوفر. نجيب عن المعلومة الطبية والتنظيمية القابلة للتحقق، ونوضح أن نتيجة البحث لا تثبت مخزوناً أو توفر خدمة. لا نحول هذا الغموض إلى صفحة بيع.",
+    "pageRule": "إذا اجتمعت عدة أسئلة داخل نية واحدة، تُغطى كأقسام داخل الصفحة. إذا تغيرت المهمة الفعلية (تعريف دواء مقابل قانون دولة مقابل أعراض طارئة)، تكون صفحة مستقلة فقط إذا قدمت إجابة مختلفة وقيمة كافية."
   },
   "clusters": {
-    "saudi_pillar": {
+    "brand": {
+      "url": "/",
+      "priority": "P0",
+      "intent": "navigational",
+      "keywords": [
+        "سايتوتيك في السعودية"
+      ],
+      "gscEvidence": {
+        "clicks": 77,
+        "impressions": 127,
+        "period": "2026-09-13/2026-12-13"
+      }
+    },
+    "saudi_drug_pillar": {
       "url": "/cytotec-saudi-arabia",
       "priority": "P0",
+      "primaryIntent": "informational",
+      "secondaryIntents": [
+        "medical",
+        "regulatory"
+      ],
       "keywords": [
         "سايتوتك في السعودية",
         "سايتوتك السعودية",
         "Cytotec in Saudi Arabia",
-        "Cytotec Saudi Arabia",
-        "حبوب سايتوتك في السعودية",
-        "حبوب اجهاض سايتوتك",
-        "ميسوبروستول في السعودية",
-        "Misoprostol Saudi Arabia"
-      ]
-    },
-    "commercial": {
-      "products": {
-        "url": "/products",
-        "keywords": [
-          "منتجات سايتوتك",
-          "سايتوتك للبيع في السعودية",
-          "الاستفسار عن سايتوتك",
-          "توافر سايتوتك"
-        ]
-      },
-      "order": {
-        "url": "/order",
-        "keywords": [
-          "طلب سايتوتك",
-          "كيفية طلب سايتوتك",
-          "شراء سايتوتك في السعودية",
-          "سايتوتك واتساب",
-          "طلب ميسوبروستول"
-        ]
-      },
-      "delivery": {
-        "url": "/delivery",
-        "keywords": [
-          "توصيل سايتوتك في السعودية",
-          "توصيل سايتوتك الرياض",
-          "توصيل سايتوتك جدة",
-          "توصيل سايتوتك مكة",
-          "توصيل سايتوتك الدمام",
-          "توصيل ميسوبروستول"
-        ]
-      },
-      "pharmacies": {
-        "url": "/pharmacies",
-        "keywords": [
-          "صيدليات سايتوتك",
-          "سايتوتك من الصيدلية",
-          "سايتوتك النهدي",
-          "سايتوتك السعودية صيدلية",
-          "ميسوبروستول صيدلية السعودية"
-        ]
+        "ما هو سايتوتك",
+        "ما هو ميزوبروستول",
+        "الفرق بين سايتوتك وميزوبروستول",
+        "الآثار الجانبية لميسوبروستول"
+      ],
+      "gscEvidence": {
+        "query": "سايتوتك في السعودية",
+        "clicks": 7,
+        "impressions": 12,
+        "position": 50.6,
+        "period": "2026-09-13/2026-12-13"
       }
     },
-    "misoprostol": {
-      "url": "/misoprostol",
+    "saudi_regulatory_hub": {
+      "url": "/abortion-pills-saudi-arabia",
       "priority": "P0",
+      "primaryIntent": "regulatory",
+      "secondaryIntents": [
+        "informational",
+        "medical"
+      ],
       "keywords": [
-        "ميسوبروستول",
-        "معلومات ميسوبروستول",
-        "Misoprostol",
-        "Cytotec Misoprostol",
-        "سايتوتك وميسوبروستول",
-        "ميفيبريستون وميسوبروستول",
-        "الآثار الجانبية لميسوبروستول",
-        "ما هو ميسوبروستول"
-      ]
+        "حبوب الإجهاض في السعودية",
+        "حبوب اجهاض في السعودية",
+        "أدوية إجهاض الحمل في السعودية",
+        "الضوابط الطبية والنظامية في السعودية"
+      ],
+      "notes": "لا يستهدف الشراء أو التوفر أو الصرف خارج القنوات المرخصة."
     },
-    "pregnancy_fertility": {
-      "url": "/articles",
-      "priority": "P1",
-      "keywords": [
-        "أعراض الحمل المبكر",
-        "اختبار الحمل",
-        "تأخر الدورة",
-        "الحمل خارج الرحم",
-        "الخصوبة",
-        "تكيس المبايض",
-        "الإجهاض",
-        "النزيف أثناء الحمل",
-        "علامات الخطر بعد الإجهاض"
-      ]
+    "saudi_supporting_articles": {
+      "drug_information": {
+        "url": "/articles/adwiyat-ijhad-alhaml-fi-al-saudia",
+        "intent": "drug-information-and-official-verification",
+        "role": "مقال داعم يشرح أسماء المواد والمستحضرات وكيفية التحقق من بيانات الدواء رسمياً؛ لا ينافس المحور الوطني على الاستعلام العام."
+      },
+      "clinical_care": {
+        "url": "/articles/ijhad-dawai-fi-al-saudia",
+        "intent": "clinical-assessment-and-pregnancy-loss-care",
+        "role": "مقال داعم يشرح اختلاف حالات فقدان الحمل وأهمية التقييم السريري؛ لا يقدم تعليمات استخدام ذاتي."
+      },
+      "safety": {
+        "url": "/articles/danger-signs-after-medical-abortion-saudi",
+        "intent": "danger-signs-and-urgent-care"
+      },
+      "bleeding": {
+        "url": "/articles/bleeding-after-medical-abortion-saudi",
+        "intent": "bleeding-and-follow-up"
+      },
+      "ectopic": {
+        "url": "/articles/ectopic-pregnancy-abortion-medicines-saudi",
+        "intent": "ectopic-pregnancy-differential-and-emergency"
+      }
+    },
+    "gcc_overview": {
+      "url": "/articles/cytotec-gulf-kuwait-bahrain-uae-protocols",
+      "primaryIntent": "cross-country-regulatory-comparison",
+      "secondaryIntents": [
+        "informational"
+      ],
+      "notes": "المقارنة العامة فقط؛ لا يملك الاستعلامات المحلية لكل دولة ولا يستبدل المصادر الوطنية."
     },
     "countries": {
-      "saudi": {
-        "url": "/cytotec-saudi-arabia",
-        "keywords": [
-          "سايتوتك في السعودية",
-          "سايتوتك الرياض",
-          "سايتوتك جدة",
-          "سايتوتك مكة",
-          "سايتوتك المدينة",
-          "سايتوتك الدمام",
-          "سايتوتك الخبر",
-          "سايتوتك تبوك"
-        ]
-      },
       "uae": {
         "url": "/cytotec-uae",
-        "keywords": [
-          "سايتوتك في الإمارات",
-          "سايتوتك الإمارات",
-          "Cytotec in UAE",
-          "Misoprostol UAE",
-          "سايتوتك دبي",
-          "سايتوتك أبوظبي",
-          "حبوب إجهاض الحمل في الإمارات",
-          "أدوية إجهاض الحمل في الإمارات"
-        ]
+        "primaryIntent": "country-specific-drug-information",
+        "secondaryIntents": [
+          "medical",
+          "regulatory"
+        ],
+        "supporting": [
+          "/articles/abortion-medicines-uae-medical-guide",
+          "/articles/abortion-regulations-uae-medical-guide"
+        ],
+        "gscEvidence": {
+          "query": "سايتوتك في الامارات",
+          "clicks": 14,
+          "impressions": 104,
+          "position": 10.9,
+          "period": "2026-09-13/2026-12-13"
+        }
       },
       "kuwait": {
         "url": "/cytotec-kuwait",
-        "keywords": [
-          "سايتوتك في الكويت",
-          "سايتوتك الكويت",
-          "Cytotec in Kuwait",
-          "Misoprostol Kuwait",
-          "سايتوتك الكويت صيدلية",
-          "حبوب إجهاض الحمل في الكويت",
-          "أدوية إجهاض الحمل في الكويت"
-        ]
+        "primaryIntent": "country-specific-drug-information",
+        "secondaryIntents": [
+          "medical",
+          "regulatory"
+        ],
+        "supporting": [
+          "/articles/abortion-medicines-kuwait-medical-guide"
+        ],
+        "gscEvidence": {
+          "query": "حبوب اجهاض الكويت",
+          "clicks": 4,
+          "impressions": 28,
+          "position": 6.2,
+          "landingPage": "/articles/abortion-medicines-kuwait-medical-guide",
+          "period": "2026-09-13/2026-12-13"
+        }
       },
       "bahrain": {
         "url": "/cytotec-bahrain",
-        "keywords": [
-          "سايتوتك في البحرين",
-          "سايتوتك البحرين",
-          "Cytotec in Bahrain",
-          "Misoprostol Bahrain",
-          "سايتوتك المنامة",
-          "حبوب إجهاض الحمل في البحرين",
-          "أدوية إجهاض الحمل في البحرين"
+        "primaryIntent": "country-specific-drug-information",
+        "secondaryIntents": [
+          "medical",
+          "regulatory"
+        ],
+        "supporting": [
+          "/articles/abortion-regulations-bahrain-medical-guide",
+          "/articles/abortion-medicines-bahrain-medical-guide"
+        ],
+        "gscEvidence": {
+          "query": "حبوب اجهاض في البحرين",
+          "clicks": 2,
+          "impressions": 7,
+          "position": 3.3,
+          "landingPage": "/articles/abortion-regulations-bahrain-medical-guide",
+          "period": "2026-09-13/2026-12-13"
+        }
+      },
+      "qatar": {
+        "url": "/articles/abortion-regulations-qatar-medical-guide",
+        "primaryIntent": "country-specific-regulatory-information",
+        "secondaryIntents": [
+          "medical"
+        ]
+      },
+      "oman": {
+        "url": "/articles/cytotec-in-oman-medical-guide",
+        "primaryIntent": "country-specific-medical-and-regulatory-information",
+        "secondaryIntents": [
+          "informational"
         ]
       }
     },
-    "city_rule": "صفحات المدن تستهدف النية المحلية مع محتوى محلي فعلي. لا ننشئ صفحات لكل حي أو نسخة مكررة من صفحة السعودية.",
-    "saudi_abortion_pills": {
-      "url": "/abortion-pills-saudi-arabia",
-      "priority": "P1",
-      "keywords": [
-        "حبوب إجهاض في السعودية",
-        "حبوب الإجهاض في السعودية",
-        "حبوب اجهاض في السعودية",
-        "أدوية الإجهاض في السعودية",
-        "الإجهاض الدوائي في السعودية",
-        "مخاطر الإجهاض الدوائي"
-      ]
+    "city_policy": {
+      "existingRoutes": [
+        "/cytotec-riyadh",
+        "/cytotec-jeddah",
+        "/cytotec-makkah",
+        "/cytotec-madinah",
+        "/cytotec-dammam",
+        "/cytotec-khobar",
+        "/cytotec-taif",
+        "/cytotec-tabuk",
+        "/cytotec-abha",
+        "/cytotec-jazan",
+        "/cytotec-buraydah",
+        "/cytotec-ahsa",
+        "/cytotec-khamis-mushait",
+        "/cytotec-qatif",
+        "/cytotec-hail",
+        "/cytotec-najran",
+        "/cytotec-al-baha",
+        "/cytotec-sakaka",
+        "/cytotec-arar"
+      ],
+      "primaryIntent": "local-care-information-only",
+      "rule": "لا تُنشأ صفحات إضافية ولا تُحسن صفحات المدن لاستعلامات شراء/توافر دواء. الصفحة المستقلة تحتاج معلومات رعاية محلية رسمية ومميزة؛ وإلا تراجع ضمن محور المنطقة أو السعودية قبل أي قرار تقني."
     }
+  },
+  "excludedFromSeoTargeting": {
+    "reason": "هذه العبارات تعكس نية الحصول على أدوية مقيدة أو ادعاء توفرها. لا ننشئ صفحات أو عناوين أو روابط أو محتوى يحولها إلى مسار شراء، ولا ننشر توفرًا غير موثق.",
+    "patterns": [
+      "شراء",
+      "بيع",
+      "سعر",
+      "متوفر",
+      "توصيل",
+      "طلب",
+      "وين أحصل",
+      "صيدلية تبيع",
+      "بدون وصفة",
+      "الدفع عند الاستلام",
+      "Cytotec near me",
+      "سايتوتك للبيع",
+      "حبوب سايتوتك للبيع",
+      "سايتوتك النهدي"
+    ],
+    "handling": "إذا ورد سؤال عن الصرف أو التوفر، يُشرح فقط أن التحقق يكون من الجهات الصحية والدوائية الرسمية والقنوات المرخصة، دون تسمية صيدلية أو تأكيد مخزون."
   },
   "keywords": [
     {
+      "keyword": "سايتوتيك في السعودية",
+      "searchIntent": "بحث عن العلامة/الموقع — نية تنقلية",
+      "country": "SA",
+      "currentUrl": "/",
+      "targetUrl": "/",
+      "priority": "HIGH",
+      "action": "الصفحة الرئيسية تملك استعلام العلامة؛ لا تنافسها صفحات السياسات",
+      "intentDimensions": [
+        "navigational",
+        "brand"
+      ],
+      "gscEvidence": {
+        "clicks": 77,
+        "impressions": 127,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
+    },
+    {
       "keyword": "سايتوتك في السعودية",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "تعريف الدواء والمادة الفعالة والسياق الطبي",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "action": "محور الدواء السعودي؛ شرح معلوماتي وسلامة ومصادر رسمية",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 7,
+        "impressions": 12,
+        "position": 50.6,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
     },
     {
       "keyword": "سايتوتك السعودية",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "تعريف الدواء والسياق المحلي",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
       "keyword": "Cytotec in Saudi Arabia",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
-    },
-    {
-      "keyword": "Cytotec Saudi Arabia",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
-    },
-    {
-      "keyword": "حبوب سايتوتك في السعودية",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
-    },
-    {
-      "keyword": "حبوب اجهاض سايتوتك",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "تعريف الدواء والسياق الطبي السعودي",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "MEDIUM",
-      "action": "الصفحة المحورية السعودية"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "ميسوبروستول في السعودية",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
+      "keyword": "ما هو سايتوتك",
+      "searchIntent": "تعريف الاسم التجاري",
+      "country": "GLOBAL",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "MEDIUM",
-      "action": "الصفحة المحورية السعودية"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "Misoprostol Saudi Arabia",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
+      "keyword": "ما هو ميزوبروستول",
+      "searchIntent": "تعريف المادة الفعالة واستخداماتها الطبية العامة",
+      "country": "GLOBAL",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "MEDIUM",
-      "action": "الصفحة المحورية السعودية"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "أدوية إجهاض الحمل في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
+      "keyword": "الفرق بين سايتوتك وميزوبروستول",
+      "searchIntent": "تمييز الاسم التجاري عن المادة الفعالة",
+      "country": "GLOBAL",
+      "currentUrl": "/articles/cytotec-misoprostol-saudi-riyadh-guide",
+      "targetUrl": "/articles/cytotec-misoprostol-saudi-riyadh-guide",
       "priority": "MEDIUM",
-      "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
-    },
-    {
-      "keyword": "حبوب الإجهاض في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
-      "priority": "MEDIUM",
-      "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
-    },
-    {
-      "keyword": "ميسوبروستول",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
-    },
-    {
-      "keyword": "معلومات ميسوبروستول",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
-    },
-    {
-      "keyword": "Misoprostol",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
-    },
-    {
-      "keyword": "Cytotec Misoprostol",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
-    },
-    {
-      "keyword": "سايتوتك وميسوبروستول",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
-    },
-    {
-      "keyword": "ميفيبريستون وميسوبروستول",
-      "searchIntent": "معلوماتي",
-      "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
       "keyword": "الآثار الجانبية لميسوبروستول",
-      "searchIntent": "معلوماتي",
+      "searchIntent": "معلومات السلامة والآثار الجانبية العامة",
       "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
+      "currentUrl": "/articles/cytotec-misoprostol-saudi-riyadh-guide",
+      "targetUrl": "/articles/cytotec-misoprostol-saudi-riyadh-guide",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "ما هو ميسوبروستول",
-      "searchIntent": "معلوماتي",
+      "keyword": "حبوب الإجهاض في السعودية",
+      "searchIntent": "المعلومات الطبية والضوابط النظامية في السعودية",
+      "country": "SA",
+      "currentUrl": "/abortion-pills-saudi-arabia",
+      "targetUrl": "/abortion-pills-saudi-arabia",
+      "priority": "HIGH",
+      "action": "الصفحة المحورية للأسئلة الطبية والتنظيمية؛ لا معلومات شراء أو توافر",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 1,
+        "impressions": 2,
+        "position": 11,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
+    },
+    {
+      "keyword": "حبوب اجهاض في السعودية",
+      "searchIntent": "المعلومات الطبية والضوابط النظامية في السعودية",
+      "country": "SA",
+      "currentUrl": "/abortion-pills-saudi-arabia",
+      "targetUrl": "/abortion-pills-saudi-arabia",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في السعودية",
+      "searchIntent": "تمييز الأدوية والمعلومات الطبية والتنظيمية",
+      "country": "SA",
+      "currentUrl": "/articles/adwiyat-ijhad-alhaml-fi-al-saudia",
+      "targetUrl": "/articles/adwiyat-ijhad-alhaml-fi-al-saudia",
+      "priority": "MEDIUM",
+      "action": "مقال داعم يشرح المفاهيم والتحقق من المصادر؛ يربط بالمحور الوطني",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 2,
+        "impressions": 2,
+        "position": 60.5,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
+    },
+    {
+      "keyword": "الإجهاض الدوائي في السعودية",
+      "searchIntent": "الفهم السريري لفقدان الحمل وخيارات الرعاية التي يحددها الطبيب",
+      "country": "SA",
+      "currentUrl": "/articles/ijhad-dawai-fi-al-saudia",
+      "targetUrl": "/articles/ijhad-dawai-fi-al-saudia",
+      "priority": "MEDIUM",
+      "action": "مقال طبي داعم؛ لا جرعات أو إرشادات استخدام ذاتي",
+      "intentDimensions": [
+        "medical",
+        "informational"
+      ]
+    },
+    {
+      "keyword": "مخاطر أدوية الإجهاض",
+      "searchIntent": "المخاطر وعلامات الخطر ومتى تلزم الرعاية العاجلة",
       "country": "GLOBAL",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
+      "currentUrl": "/articles/danger-signs-after-medical-abortion-saudi",
+      "targetUrl": "/articles/danger-signs-after-medical-abortion-saudi",
       "priority": "HIGH",
-      "action": "دمج المصطلح ضمن الدليل الطبي الأساسي"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "سايتوتك في السعودية",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
+      "keyword": "النزيف بعد فقدان الحمل",
+      "searchIntent": "تمييز أسباب النزيف وعلامات الخطر",
+      "country": "SA",
+      "currentUrl": "/articles/bleeding-after-medical-abortion-saudi",
+      "targetUrl": "/articles/bleeding-after-medical-abortion-saudi",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "سايتوتك الرياض",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-riyadh",
-      "targetUrl": "/cytotec-riyadh",
+      "keyword": "الحمل خارج الرحم وأعراضه",
+      "searchIntent": "تمييز حالة طارئة عن أسباب النزيف الأخرى",
+      "country": "GLOBAL",
+      "currentUrl": "/articles/ectopic-pregnancy-abortion-medicines-saudi",
+      "targetUrl": "/articles/ectopic-pregnancy-abortion-medicines-saudi",
       "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك جدة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-jeddah",
-      "targetUrl": "/cytotec-jeddah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك مكة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-makkah",
-      "targetUrl": "/cytotec-makkah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك المدينة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-madinah",
-      "targetUrl": "/cytotec-madinah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك الدمام",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-dammam",
-      "targetUrl": "/cytotec-dammam",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك الخبر",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-khobar",
-      "targetUrl": "/cytotec-khobar",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
-    },
-    {
-      "keyword": "سايتوتك تبوك",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-tabuk",
-      "targetUrl": "/cytotec-tabuk",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
       "keyword": "سايتوتك في الإمارات",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات الدواء والسياق الصحي والتنظيمي الإماراتي",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك الإمارات",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة للمعلومة العامة؛ مقالات منفصلة للأسئلة الطبية والتنظيمية التفصيلية",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 14,
+        "impressions": 104,
+        "position": 10.9,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
     },
     {
       "keyword": "Cytotec in UAE",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات الدواء والسياق المحلي الإماراتي",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "Misoprostol UAE",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "keyword": "حبوب اجهاض في الامارات",
+      "searchIntent": "المعلومات الطبية والتنظيمية الإماراتية",
+      "country": "AE",
+      "currentUrl": "/articles/abortion-regulations-uae-medical-guide",
+      "targetUrl": "/articles/abortion-regulations-uae-medical-guide",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "سايتوتك دبي",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك أبوظبي",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "keyword": "مخاطر الأدوية المرتبطة بفقدان الحمل في الإمارات",
+      "searchIntent": "التثقيف الطبي والسلامة",
+      "country": "AE",
+      "currentUrl": "/articles/abortion-medicines-uae-medical-guide",
+      "targetUrl": "/articles/abortion-medicines-uae-medical-guide",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
       "keyword": "سايتوتك في الكويت",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات الدواء والسياق الصحي الكويتي",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك الكويت",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
-      "currentUrl": "/cytotec-kuwait",
-      "targetUrl": "/cytotec-kuwait",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
       "keyword": "Cytotec in Kuwait",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات الدواء والسياق المحلي الكويتي",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     },
     {
-      "keyword": "Misoprostol Kuwait",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
-      "currentUrl": "/cytotec-kuwait",
-      "targetUrl": "/cytotec-kuwait",
+      "keyword": "حبوب اجهاض الكويت",
+      "searchIntent": "المعلومات الطبية والتنظيمية الكويتية",
+      "country": "KW",
+      "currentUrl": "/articles/abortion-medicines-kuwait-medical-guide",
+      "targetUrl": "/articles/abortion-medicines-kuwait-medical-guide",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك الكويت صيدلية",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
-      "currentUrl": "/cytotec-kuwait",
-      "targetUrl": "/cytotec-kuwait",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "المقال الكويتي يملك الاستعلامات الطبية المحلية؛ صفحة الدولة تبقى للمعلومة العامة",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 4,
+        "impressions": 28,
+        "position": 6.2,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
     },
     {
       "keyword": "سايتوتك في البحرين",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
+      "searchIntent": "المعلومات الصحية والتنظيمية البحرينية",
+      "country": "BH",
+      "currentUrl": "/articles/abortion-regulations-bahrain-medical-guide",
+      "targetUrl": "/articles/abortion-regulations-bahrain-medical-guide",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "مقال البحرين التنظيمي يملك الاستعلام المحلي العام المرتبط بالضوابط؛ صفحة الدولة للمقدمة العامة",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 2,
+        "impressions": 8,
+        "position": 4.9,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
     },
     {
-      "keyword": "سايتوتك البحرين",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
+      "keyword": "حبوب اجهاض في البحرين",
+      "searchIntent": "المعلومات الطبية والتنظيمية البحرينية",
+      "country": "BH",
+      "currentUrl": "/articles/abortion-regulations-bahrain-medical-guide",
+      "targetUrl": "/articles/abortion-regulations-bahrain-medical-guide",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "المقال التنظيمي البحريني هو الوجهة الأساسية؛ لا ادعاء بالتوافر",
+      "intentDimensions": [
+        "informational",
+        "medical",
+        "regulatory"
+      ],
+      "gscEvidence": {
+        "clicks": 2,
+        "impressions": 7,
+        "position": 3.3,
+        "period": "2026-09-13/2026-12-13",
+        "source": "GSC query+page"
+      }
     },
     {
       "keyword": "Cytotec in Bahrain",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات الدواء والسياق البحريني",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
+    },
+    {
+      "keyword": "سايتوتك في قطر",
+      "searchIntent": "المعلومات التنظيمية والصحية القطرية",
+      "country": "QA",
+      "currentUrl": "/articles/abortion-regulations-qatar-medical-guide",
+      "targetUrl": "/articles/abortion-regulations-qatar-medical-guide",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
+    },
+    {
+      "keyword": "معلومات ميزوبروستول في عُمان",
+      "searchIntent": "مصادر طبية وتنظيمية عمانية",
+      "country": "OM",
+      "currentUrl": "/articles/cytotec-in-oman-medical-guide",
+      "targetUrl": "/articles/cytotec-in-oman-medical-guide",
+      "priority": "MEDIUM",
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
+    },
+    {
+      "keyword": "اختلاف ضوابط الأدوية بين دول الخليج",
+      "searchIntent": "مقارنة تنظيمية عامة دون تعميم نظام واحد",
+      "country": "GCC",
+      "currentUrl": "/articles/cytotec-gulf-kuwait-bahrain-uae-protocols",
+      "targetUrl": "/articles/cytotec-gulf-kuwait-bahrain-uae-protocols",
+      "priority": "MEDIUM",
+      "action": "مقال الخليج يملك المقارنة العامة فقط؛ التفاصيل لكل دولة في صفحتها ومصادرها",
+      "intentDimensions": [
+        "regulatory",
+        "informational"
+      ]
+    },
+    {
+      "keyword": "متى أطلب الرعاية العاجلة عند النزيف أثناء الحمل",
+      "searchIntent": "تحديد علامات الخطر ومسار الرعاية العاجلة",
+      "country": "GLOBAL",
+      "currentUrl": "/articles/pregnancy-danger-signs-emergency",
+      "targetUrl": "/articles/pregnancy-danger-signs-emergency",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "Misoprostol Bahrain",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك المنامة",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
-      "keyword": "سايتوتك حائل",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-hail",
-      "targetUrl": "/cytotec-hail",
-      "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
-    },
-    {
-      "keyword": "سايتوتك نجران",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-najran",
-      "targetUrl": "/cytotec-najran",
-      "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
-    },
-    {
-      "keyword": "سايتوتك الباحة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-al-baha",
-      "targetUrl": "/cytotec-al-baha",
-      "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
-    },
-    {
-      "keyword": "سايتوتك سكاكا",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-sakaka",
-      "targetUrl": "/cytotec-sakaka",
-      "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
-    },
-    {
-      "keyword": "سايتوتك عرعر",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-arar",
-      "targetUrl": "/cytotec-arar",
-      "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
-      "priority": "MEDIUM",
-      "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الإمارات",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الإمارات",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "UAE",
-      "currentUrl": "/cytotec-uae",
-      "targetUrl": "/cytotec-uae",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الكويت",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "KUWAIT",
-      "currentUrl": "/cytotec-kuwait",
-      "targetUrl": "/cytotec-kuwait",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الكويت",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "KUWAIT",
-      "currentUrl": "/cytotec-kuwait",
-      "targetUrl": "/cytotec-kuwait",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في البحرين",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في البحرين",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "BAHRAIN",
-      "currentUrl": "/cytotec-bahrain",
-      "targetUrl": "/cytotec-bahrain",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الرياض",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-riyadh",
-      "targetUrl": "/cytotec-riyadh",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الرياض",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-riyadh",
-      "targetUrl": "/cytotec-riyadh",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في جدة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-jeddah",
-      "targetUrl": "/cytotec-jeddah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في جدة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-jeddah",
-      "targetUrl": "/cytotec-jeddah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في مكة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-makkah",
-      "targetUrl": "/cytotec-makkah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في مكة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-makkah",
-      "targetUrl": "/cytotec-makkah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في المدينة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-madinah",
-      "targetUrl": "/cytotec-madinah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في المدينة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-madinah",
-      "targetUrl": "/cytotec-madinah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الدمام",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-dammam",
-      "targetUrl": "/cytotec-dammam",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الدمام",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-dammam",
-      "targetUrl": "/cytotec-dammam",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الخبر",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-khobar",
-      "targetUrl": "/cytotec-khobar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الخبر",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-khobar",
-      "targetUrl": "/cytotec-khobar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في تبوك",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-tabuk",
-      "targetUrl": "/cytotec-tabuk",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في تبوك",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-tabuk",
-      "targetUrl": "/cytotec-tabuk",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في حائل",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-hail",
-      "targetUrl": "/cytotec-hail",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في حائل",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-hail",
-      "targetUrl": "/cytotec-hail",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في نجران",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-najran",
-      "targetUrl": "/cytotec-najran",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في نجران",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-najran",
-      "targetUrl": "/cytotec-najran",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في الباحة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-al-baha",
-      "targetUrl": "/cytotec-al-baha",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في الباحة",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-al-baha",
-      "targetUrl": "/cytotec-al-baha",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في سكاكا",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-sakaka",
-      "targetUrl": "/cytotec-sakaka",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في سكاكا",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-sakaka",
-      "targetUrl": "/cytotec-sakaka",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض الحمل في عرعر",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-arar",
-      "targetUrl": "/cytotec-arar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "أدوية إجهاض الحمل في عرعر",
-      "searchIntent": "معلوماتي/صحي محلي",
-      "country": "SA",
-      "currentUrl": "/cytotec-arar",
-      "targetUrl": "/cytotec-arar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
-    },
-    {
-      "keyword": "حبوب إجهاض في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
-      "country": "SA",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة التوعوية الجديدة؛ مراجعة الأداء بعد الفهرسة"
+      "action": "تغطية معلوماتية فقط؛ لا ادعاء بالتوفر أو البيع",
+      "intentDimensions": [
+        "informational",
+        "medical"
+      ]
     }
   ]
 }
