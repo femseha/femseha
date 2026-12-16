@@ -5,7 +5,7 @@ import App from './App';
 import { SITE, DOCTOR } from './data/site';
 import { CLUSTER_PAGES } from './data/cluster-pages';
 import { getArticleBySlug } from './data/articles';
-import { articleJsonLd, articleSeoImage, breadcrumbJsonLd, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
+import { articleJsonLd, articleSeoImage, articleSeoTitle, breadcrumbJsonLd, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
 
 export type RenderResult = {
   html: string;
@@ -46,7 +46,7 @@ export function render(url: string): RenderResult {
   let jsonLd: object[] = [websiteJsonLd()];
 
   if (article) {
-    title = `${article.title} | سايتوتيك - السعودية`;
+    title = articleSeoTitle(article) || `${article.title} | سايتوتيك - السعودية`;
     description = article.summary.slice(0, 160);
     type = 'article';
     image = articleSeoImage(article) || undefined;
@@ -117,7 +117,7 @@ export function render(url: string): RenderResult {
     description = 'مكتبة سايتوتيك - السعودية للأدلة التثقيفية في صحة المرأة والحمل والخصوبة والدورة والصحة الإنجابية.';
   } else if (normalizedUrl === '/doctor') {
     title = `عن الطبيب | ${DOCTOR.name} | سايتوتيك - السعودية`;
-    description = `${DOCTOR.name} — ${DOCTOR.title}. ${DOCTOR.experience}. استشارات طبية تخصصية في صحة المرأة والتوليد والعقم.`;
+    description = `${DOCTOR.name}، اختصاصي النساء والتوليد والعقم. تعرّفي على خبرته ومجالات الاستشارة الطبية وصحة المرأة.`;
     jsonLd = [websiteJsonLd(), organizationJsonLd(), doctorJsonLd(), breadcrumbJsonLd([
       { name: 'الرئيسية', href: '/' },
       { name: 'عن الطبيب', href: '/doctor' }

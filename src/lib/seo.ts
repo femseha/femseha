@@ -17,6 +17,30 @@ export interface SeoProps {
 
 const cleanBrand = (value?: string) => value || "";
 
+const ARTICLE_SEO_TITLES: Record<string, string> = {
+  "adwiyat-ijhad-alhaml-fi-al-saudia": "أدوية الإجهاض في السعودية | معلومات طبية | سايتوتك",
+  "anemia-in-pregnancy-guide": "فقر الدم للحامل | الأسباب ومخزون الحديد | سايتوتك",
+  "cytotec-gulf-kuwait-bahrain-uae-protocols": "ميزوبروستول في الخليج | معلومات تنظيمية | سايتوتك",
+  "delayed-period-causes-besides-pregnancy": "تأخر الدورة بدون حمل | الأسباب الطبية | سايتوتك",
+  "early-pregnancy-symptoms-guide": "أعراض الحمل المبكرة | دليل طبي | سايتوتك",
+  "gestational-diabetes-guide": "سكري الحمل | الفحص والمتابعة | سايتوتك",
+  "home-pregnancy-test-accuracy": "اختبار الحمل المنزلي | التوقيت والدقة | سايتوتك",
+  "ijhad-dawai-fi-al-saudia": "الإجهاض الدوائي في السعودية | معلومات طبية | سايتوتك",
+  "miscarriage-types-and-symptoms": "الإجهاض التلقائي | الأنواع والأعراض | سايتوتك",
+  "morning-sickness-vs-hyperemesis": "غثيان الحمل أم القيء المفرط؟ | الفرق | سايتوتك",
+  "nuchal-cord-pregnancy-safety-guide": "التفاف الحبل السري حول الجنين | دليل طبي | سايتوتك",
+  "pcos-symptoms-fertility-treatment": "تكيس المبايض وتأخر الحمل | التشخيص | سايتوتك",
+  "post-miscarriage-care-recovery": "العناية بعد الإجهاض | التعافي والحمل | سايتوتك",
+  "reduced-fetal-movement": "حركة الجنين | الطبيعي وعلامات الخطر | سايتوتك",
+  "rh-factor-anti-d-injection": "فصيلة الدم السالبة والحمل | حقنة Anti-D | سايتوتك",
+  "subchorionic-hematoma-pregnancy-guide": "التجمع الدموي حول كيس الحمل | هل هو خطير؟ | سايتوتك"
+};
+
+export function articleSeoTitle(article?: { slug?: string; title?: string }) {
+  if (!article?.slug) return "";
+  return ARTICLE_SEO_TITLES[article.slug] || "";
+}
+
 function canonicalUrlForPath(path: string) {
   const segments = path.split("/").filter(Boolean);
   return `${SITE.url}${segments.length ? `/${segments.join("/")}/` : "/"}`;

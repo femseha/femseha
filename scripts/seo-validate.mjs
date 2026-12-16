@@ -28,8 +28,8 @@ const DATA_FILES = [
 const STATIC_INDEXABLE = [
   "/", "/articles", "/طريقة-حساب-عمر-الحمل", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia",
   "/cytotec-uae", "/cytotec-kuwait", "/cytotec-bahrain",
-  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam", "/cytotec-khobar",
-  "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
+  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-taif", "/cytotec-tabuk", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
+  "/cytotec-eastern-region", "/cytotec-aseer-region", "/our-sites",
   "/doctor", "/consultation", "/privacy", "/terms", "/sales-policy", "/delivery-policy", "/medical-disclaimer"
 ];
 const NON_INDEXABLE = ["/admin", "/misoprostol", "/products", "/order", "/delivery", "/pharmacies"];
@@ -67,26 +67,55 @@ const effectiveArticles = unique.map((article) => {
 
 const keywordMapRaw = json("src/data/keyword-map.json");
 const keywordEntries = Array.isArray(keywordMapRaw) ? keywordMapRaw : keywordMapRaw.keywords || [];
+const intentDimensions = new Set((keywordMapRaw.intentModel?.dimensions || []).map((x) => x.id));
+const excludedIntentPatterns = keywordMapRaw.excludedFromSeoTargeting?.patterns || [];
+if (!intentDimensions.size) err("keyword-map: intentModel.dimensions مفقود");
+if (!excludedIntentPatterns.length) err("keyword-map: excludedFromSeoTargeting.patterns مفقود");
+for (const k of keywordEntries) {
+  if (!Array.isArray(k.intentDimensions) || !k.intentDimensions.length) err(`keyword-map[${k.keyword || "?"}]: intentDimensions مفقودة`);
+  else for (const d of k.intentDimensions) if (!intentDimensions.has(d)) err(`keyword-map[${k.keyword || "?"}]: intent dimension غير معروف: ${d}`);
+  for (const term of ["شراء", "بيع", "سعر", "توصيل", "متوفر", "وين أحصل", "صيدلية تبيع", "بدون وصفة", "الدفع عند الاستلام"]) {
+    if ((k.keyword || "").includes(term)) err(`keyword-map[${k.keyword}]: استهداف نية الحصول على دواء مقيد غير مسموح`);
+  }
+  if (["/products", "/order", "/delivery", "/pharmacies"].includes(k.targetUrl)) err(`keyword-map[${k.keyword}]: لا يجوز توجيه استهداف SEO إلى مسار تجاري`);
+}
 const sitemapXml = read("public/sitemap.xml");
 const robotsTxt = read("public/robots.txt");
 const routeSet = new Set([...STATIC_INDEXABLE, ...effectiveArticles.map((a) => `/articles/${a.slug}`), ...NON_INDEXABLE]);
 const cityRoutes = [
-  "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam",
-  "/cytotec-khobar", "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan",
-  "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif",
-  "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar"
+  "/cytotec-riyadh",
+  "/cytotec-jeddah",
+  "/cytotec-makkah",
+  "/cytotec-madinah",
+  "/cytotec-taif",
+  "/cytotec-tabuk",
+  "/cytotec-jazan",
+  "/cytotec-buraydah",
+  "/cytotec-ahsa",
+  "/cytotec-hail",
+  "/cytotec-najran",
+  "/cytotec-al-baha",
+  "/cytotec-sakaka",
+  "/cytotec-arar"
 ];
 const appRoutesSource = read("src/App.tsx");
 const clusterSource = read("src/data/cluster-pages.ts");
+const cityPagesSource = read("src/data/city-pages-quality.ts");
 const sitemapGeneratorSource = read("scripts/generate-sitemap.mjs");
 for (const route of cityRoutes) {
   if (!STATIC_INDEXABLE.includes(route)) err(`city route missing from STATIC_INDEXABLE: ${route}`);
   if (!appRoutesSource.includes(`path="${route}"`)) err(`city route missing from React Router: ${route}`);
   if (!sitemapGeneratorSource.includes(`path: "${route}"`)) err(`city route missing from sitemap generator: ${route}`);
   const slug = route.replace("/cytotec-", "");
-  if (!clusterSource.includes(`['${slug}'`)) err(`city route missing from cluster pages: ${route}`);
+  if (!cityPagesSource.includes("slug: '" + slug + "'")) err("city route missing from local city profiles: " + route);
 }
 ok(`city routes cross-check=${cityRoutes.length}`);
+for (const route of ["/cytotec-eastern-region", "/cytotec-aseer-region", "/our-sites"]) {
+  if (!STATIC_INDEXABLE.includes(route)) err(`regional/site route missing from STATIC_INDEXABLE: ${route}`);
+  if (!appRoutesSource.includes(`path="${route}"`)) err(`regional/site route missing from React Router: ${route}`);
+  if (!sitemapGeneratorSource.includes(`path: "${route}"`)) err(`regional/site route missing from sitemap generator: ${route}`);
+}
+
 
 ok(`articles=${effectiveArticles.length}, keywordMap=${keywordEntries.length}, sourceFiles=${DATA_FILES.length}`);
 
@@ -135,7 +164,6 @@ ok("تم فحص المحتوى الفعلي");
 
 section("keyword-map");
 const kwSeen = new Map();
-const targetMap = new Map();
 const forbiddenMetrics = ["impressions", "clicks", "ctr", "position", "currentPosition"];
 for (const k of keywordEntries) {
   const label = k.keyword || "(بدون keyword)";
@@ -145,10 +173,6 @@ for (const k of keywordEntries) {
   if (k.targetUrl && !routeSet.has(k.targetUrl)) err(`keyword-map[${label}]: targetUrl غير منشور: ${k.targetUrl}`);
   if (kwSeen.has(k.keyword) && kwSeen.get(k.keyword) !== k.targetUrl) warn(`keyword-map: تنافس محتمل للكلمة "${k.keyword}" بين ${kwSeen.get(k.keyword)} و ${k.targetUrl}`);
   kwSeen.set(k.keyword, k.targetUrl);
-  if (k.targetUrl) {
-    if (targetMap.has(k.targetUrl)) warn(`keyword-map: ${k.targetUrl} يستهدف بأكثر من كلمة — راجع اختلاف الزاوية`);
-    targetMap.set(k.targetUrl, k.keyword);
-  }
 }
 ok("تم فحص keyword-map");
 

@@ -72,9 +72,9 @@ export const GULF_COVERAGE: GulfCoverageCountry[] = [
 ];
 
 export function coverageForPath(path: string): GulfCoverageCountry | null {
-  if (path === '/cytotec-saudi-arabia' || path.startsWith('/cytotec-') && [
-    'riyadh', 'jeddah', 'makkah', 'madinah', 'dammam', 'khobar', 'taif', 'tabuk',
-    'abha', 'jazan', 'buraydah', 'ahsa', 'khamis-mushait', 'qatif'
+  if (path === '/cytotec-saudi-arabia' || path === '/cytotec-eastern-region' || path === '/cytotec-aseer-region' || path.startsWith('/cytotec-') && [
+    'riyadh', 'jeddah', 'makkah', 'madinah', 'taif', 'tabuk',
+    'jazan', 'buraydah', 'ahsa', 'hail', 'najran', 'al-baha', 'sakaka', 'arar'
   ].some((slug) => path === `/cytotec-${slug}`)) return GULF_COVERAGE.find((x) => x.key === 'saudi') || null;
   if (path === '/cytotec-uae') return GULF_COVERAGE.find((x) => x.key === 'uae') || null;
   if (path === '/cytotec-kuwait') return GULF_COVERAGE.find((x) => x.key === 'kuwait') || null;
