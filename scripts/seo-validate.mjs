@@ -67,6 +67,18 @@ const effectiveArticles = unique.map((article) => {
 
 const keywordMapRaw = json("src/data/keyword-map.json");
 const keywordEntries = Array.isArray(keywordMapRaw) ? keywordMapRaw : keywordMapRaw.keywords || [];
+const intentDimensions = new Set((keywordMapRaw.intentModel?.dimensions || []).map((x) => x.id));
+const excludedIntentPatterns = keywordMapRaw.excludedFromSeoTargeting?.patterns || [];
+if (!intentDimensions.size) err("keyword-map: intentModel.dimensions مفقود");
+if (!excludedIntentPatterns.length) err("keyword-map: excludedFromSeoTargeting.patterns مفقود");
+for (const k of keywordEntries) {
+  if (!Array.isArray(k.intentDimensions) || !k.intentDimensions.length) err(`keyword-map[${k.keyword || "?"}]: intentDimensions مفقودة`);
+  else for (const d of k.intentDimensions) if (!intentDimensions.has(d)) err(`keyword-map[${k.keyword || "?"}]: intent dimension غير معروف: ${d}`);
+  for (const term of ["شراء", "بيع", "سعر", "توصيل", "متوفر", "وين أحصل", "صيدلية تبيع", "بدون وصفة", "الدفع عند الاستلام"]) {
+    if ((k.keyword || "").includes(term)) err(`keyword-map[${k.keyword}]: استهداف نية الحصول على دواء مقيد غير مسموح`);
+  }
+  if (["/products", "/order", "/delivery", "/pharmacies"].includes(k.targetUrl)) err(`keyword-map[${k.keyword}]: لا يجوز توجيه استهداف SEO إلى مسار تجاري`);
+}
 const sitemapXml = read("public/sitemap.xml");
 const robotsTxt = read("public/robots.txt");
 const routeSet = new Set([...STATIC_INDEXABLE, ...effectiveArticles.map((a) => `/articles/${a.slug}`), ...NON_INDEXABLE]);
