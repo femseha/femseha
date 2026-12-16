@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { articles, getArticleBySlug, relatedArticles } from '../data/articles';
 import { DOCTOR, WHATSAPP_LINK } from '../data/site';
-import { useSeo, articleJsonLd, articleSeoImage, breadcrumbJsonLd, websiteJsonLd } from '../lib/seo';
+import { useSeo, articleJsonLd, articleSeoImage, articleSeoTitle, breadcrumbJsonLd, websiteJsonLd } from '../lib/seo';
 import { normalizeArticleImageUrl, preferredWebpImageUrl } from '../lib/article-media';
 import { classifyArticleHref, tokenizeInlineMarkdown } from '../lib/article-markdown';
 import NotFoundPage from './NotFoundPage';
@@ -154,7 +154,7 @@ export default function ArticleView() {
   const article = getArticleBySlug(slug);
 
   useSeo({
-    title: article ? (article.slug === 'gulf-misoprostol-faq' ? article.title : `${article.title} | سايتوتيك - السعودية | معلومات طبية`) : 'المقال غير متوفر | سايتوتيك - السعودية | معلومات طبية',
+    title: article ? (articleSeoTitle(article) || (article.slug === 'gulf-misoprostol-faq' ? article.title : `${article.title} | سايتوتيك - السعودية | معلومات طبية`)) : 'المقال غير متوفر | سايتوتيك - السعودية | معلومات طبية',
     description: article ? article.summary.slice(0, 160) : undefined,
     image: article ? articleSeoImage(article) || undefined : undefined,
     // slug غير صحيح = soft-404: يُعرض محتوى 404 مع noindex وبلا canonical،
