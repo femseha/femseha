@@ -18,10 +18,8 @@ The previous 19 city routes were generated from one shared template with neighbo
 - Jeddah: two published health clusters; the page distinguishes their separate published figures.
 - Makkah: Makkah Health Cluster.
 - Madinah: Al-Madinah Health Cluster.
-- Dammam: Eastern Health Cluster, with regional-scope caveat.
 - Taif: Al-Taif Health Cluster.
 - Tabuk: Tabuk Health Cluster.
-- Abha: Aseer Health Cluster, with regional-scope caveat.
 - Jazan: Jazan Health Cluster.
 - Buraydah: Al-Qassim Health Cluster.
 - Al-Ahsa: Al-Ahsa Health Cluster (kept separate from Eastern Health Cluster).
@@ -34,10 +32,10 @@ The previous 19 city routes were generated from one shared template with neighbo
 Each retained city page now includes its own local cluster reference, published network figures, a distinct local question and answer, and a verified path to the Ministry of Health interactive facility map. Published cluster figures are explicitly labelled as regional/cluster-level, not city-level counts or proof of a particular service at a specific facility.
 
 ### Consolidated pages
-- Khobar and Qatif -> /cytotec-eastern-region, based on the Eastern Health Cluster as the verified shared regional reference.
-- Khamis Mushait -> /cytotec-aseer-region, based on the Aseer Health Cluster as the verified shared regional reference.
+- Dammam, Khobar, and Qatif -> /cytotec-eastern-region, based on the Eastern Health Cluster as the verified shared regional reference.
+- Abha and Khamis Mushait -> /cytotec-aseer-region, based on the Aseer Health Cluster as the verified shared regional reference.
 
-The three old paths receive 301 redirects. Their pages are not left as near-duplicate city doorway pages.
+The five old city paths receive 301 redirects. Their pages are not left as near-duplicate city doorway pages.
 
 ## Editorial and safety rules
 - City pages focus on verified healthcare access and medical information, not transactional acquisition or drug availability.
@@ -54,5 +52,5 @@ The three old paths receive 301 redirects. Their pages are not left as near-dupl
 - No images or image paths were edited.
 - No WhatsApp numbers, WhatsApp links, or contact controls were edited.
 - No existing retained city URL was changed.
-- The three consolidations are implemented as 301 redirects to regional guides.
+- The five consolidations are implemented as 301 redirects to regional guides.
 - Production remains untouched; review and approval are required before merge.
