@@ -100,13 +100,14 @@ const cityRoutes = [
 ];
 const appRoutesSource = read("src/App.tsx");
 const clusterSource = read("src/data/cluster-pages.ts");
+const cityPagesSource = read("src/data/city-pages-quality.ts");
 const sitemapGeneratorSource = read("scripts/generate-sitemap.mjs");
 for (const route of cityRoutes) {
   if (!STATIC_INDEXABLE.includes(route)) err(`city route missing from STATIC_INDEXABLE: ${route}`);
   if (!appRoutesSource.includes(`path="${route}"`)) err(`city route missing from React Router: ${route}`);
   if (!sitemapGeneratorSource.includes(`path: "${route}"`)) err(`city route missing from sitemap generator: ${route}`);
   const slug = route.replace("/cytotec-", "");
-  if (!clusterSource.includes(`['${slug}'`)) err(`city route missing from cluster pages: ${route}`);
+  if (!cityPagesSource.includes("slug: '" + slug + "'")) err("city route missing from local city profiles: " + route);
 }
 ok(`city routes cross-check=${cityRoutes.length}`);
 for (const route of ["/cytotec-eastern-region", "/cytotec-aseer-region", "/our-sites"]) {
