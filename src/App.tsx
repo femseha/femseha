@@ -100,8 +100,8 @@ const FOOTER_TOPIC_LINKS = [
 
 const CITIES = [
   ['الرياض','/cytotec-riyadh'],['جدة','/cytotec-jeddah'],['مكة المكرمة','/cytotec-makkah'],['المدينة المنورة','/cytotec-madinah'],
-  ['الدمام','/cytotec-dammam'],['المنطقة الشرقية','/cytotec-eastern-region'],['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],
-  ['أبها','/cytotec-abha'],['منطقة عسير','/cytotec-aseer-region'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],
+  ['المنطقة الشرقية','/cytotec-eastern-region'],['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],
+  ['منطقة عسير','/cytotec-aseer-region'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],
   ['حائل','/cytotec-hail'],
   ['نجران','/cytotec-najran'],['الباحة','/cytotec-al-baha'],['سكاكا','/cytotec-sakaka'],['عرعر','/cytotec-arar']
 ];
@@ -206,13 +206,11 @@ export function App() {
           <Route path="/cytotec-jeddah" element={<ClusterPage />} />
           <Route path="/cytotec-makkah" element={<ClusterPage />} />
           <Route path="/cytotec-madinah" element={<ClusterPage />} />
-          <Route path="/cytotec-dammam" element={<ClusterPage />} />
           <Route path="/cytotec-eastern-region" element={<ClusterPage />} />
           <Route path="/cytotec-aseer-region" element={<ClusterPage />} />
           <Route path="/our-sites" element={<ClusterPage />} />
           <Route path="/cytotec-taif" element={<ClusterPage />} />
           <Route path="/cytotec-tabuk" element={<ClusterPage />} />
-          <Route path="/cytotec-abha" element={<ClusterPage />} />
           <Route path="/cytotec-jazan" element={<ClusterPage />} />
           <Route path="/cytotec-buraydah" element={<ClusterPage />} />
           <Route path="/cytotec-ahsa" element={<ClusterPage />} />
