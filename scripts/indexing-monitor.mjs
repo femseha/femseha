@@ -41,12 +41,25 @@ async function getText(url) {
   return { response, text: await response.text() };
 }
 async function readSitemap() {
-  const index = await getText(BASE + "/sitemap-index.xml");
-  const refs = locs(index.text);
-  const pageSitemap = refs.find((u) => /\/sitemap\.xml(?:$|\?)/i.test(u) && !/image-sitemap/i.test(u));
-  const sitemap = pageSitemap || BASE + "/sitemap.xml";
-  const { text } = await getText(sitemap);
-  const urls = [...new Set(locs(text).filter((u) => {
+  let sitemap = BASE + "/sitemap.xml";
+  let xml;
+  try {
+    const index = await getText(BASE + "/sitemap-index.xml");
+    const refs = locs(index.text);
+    sitemap = refs.find((u) => /\\/sitemap\\.xml(?:$|\\?)/i.test(u) && !/image-sitemap/i.test(u)) || sitemap;
+    const page = await getText(sitemap);
+    xml = page.text;
+  } catch (error) {
+    const localPath = path.join(ROOT, "public", "sitemap.xml");
+    if (!fs.existsSync(localPath)) throw error;
+    xml = fs.readFileSync(localPath, "utf8");
+    findings.warnings.push({
+      url: sitemap,
+      reason: "Live sitemap could not be fetched by this runner; using the committed sitemap as a fallback. " +
+        (error instanceof Error ? error.message : String(error))
+    });
+  }
+  const urls = [...new Set(locs(xml).filter((u) => {
     try {
       const p = new URL(u);
       return p.origin === BASE && !p.pathname.startsWith("/admin") && !p.pathname.startsWith("/search");
