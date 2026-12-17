@@ -3,10 +3,79 @@ Allow: /
 Disallow: /admin
 Disallow: /search
 
+# OpenAI: ChatGPT search, user-triggered fetches, and model crawler
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin
+Disallow: /search
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Anthropic: Claude search, user-triggered fetches, and crawler
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Perplexity search and fetch
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Google generative AI controls; Googlebot remains covered by *
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+# Additional AI and assistant crawlers
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: Bytespider
+Allow: /
+Disallow: /admin
+Disallow: /search
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /admin
+Disallow: /search
 
 Sitemap: https://femseha.com/sitemap-index.xml
