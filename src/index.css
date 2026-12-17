@@ -245,3 +245,76 @@ button, a, nav, summary {
   margin-block: 6px;
   padding-block: 10px;
 }
+
+
+/* ── Mobile horizontal-overflow guard ──
+   Keep the document viewport stable while allowing genuinely wide tables/code
+   blocks to scroll inside their own containers. */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+#root {
+  overflow-x: clip;
+}
+
+img,
+svg,
+video,
+canvas,
+iframe {
+  max-width: 100%;
+}
+
+#main-content,
+#main-content > *,
+#main-content .prose,
+#main-content .prose > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#main-content :where(p, li, a, h1, h2, h3, h4, h5, h6, blockquote) {
+  overflow-wrap: anywhere;
+}
+
+#main-content :where(table) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#main-content :where(pre) {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 639px) {
+  /* Prevent fixed viewport-width utilities from exceeding the mobile layout. */
+  #root [class~="w-screen"] {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #main-content .flex > *,
+  #main-content .grid > * {
+    min-width: 0;
+  }
+}
