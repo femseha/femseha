@@ -9,7 +9,7 @@
     "sitemap:check": "node scripts/generate-sitemap.mjs --check",
     "image-seo-images": "node scripts/generate-article-seo-images.mjs",
     "image-sitemap": "node scripts/generate-image-sitemap.mjs",
-    "build": "node scripts/prepare-real-images.mjs && node scripts/generate-article-seo-images.mjs && node scripts/generate-image-sitemap.mjs && node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs",
+    "build": "npm run typecheck && npm audit --omit=dev --audit-level=high && node scripts/prepare-real-images.mjs && node scripts/generate-article-seo-images.mjs && node scripts/generate-image-sitemap.mjs && node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "seo:validate": "node scripts/seo-validate.mjs",
@@ -28,7 +28,7 @@
     "clsx": "2.1.1",
     "react": "19.2.6",
     "react-dom": "19.2.6",
-    "react-router-dom": "6.30.6",
+    "react-router-dom": "7.18.8",
     "tailwind-merge": "3.4.0"
   },
   "devDependencies": {

@@ -54,7 +54,7 @@ export default function ClusterPage() {
         { name: 'الرئيسية', href: '/' },
         ...(page.breadcrumb || []).map((x, index) => ({
           name: x,
-          href: page.path === '/abortion-pills-saudi-arabia' && x === 'الدليل الطبي' ? '/articles' : index === 0 && x === 'سايتوتك في السعودية' && page.path !== '/cytotec-saudi-arabia' ? '/cytotec-saudi-arabia' : page.path
+          href: x === 'دليل صحة المرأة الخليجية' ? '/' : page.path === '/abortion-pills-saudi-arabia' && x === 'الدليل الطبي' ? '/articles' : index === 0 && x === 'سايتوتك في السعودية' && page.path !== '/cytotec-saudi-arabia' ? '/cytotec-saudi-arabia' : page.path
         }))
       ]),
       faqJsonLd(page.faqs)
@@ -114,6 +114,24 @@ export default function ClusterPage() {
                   {section.bullets.map((b) => <li key={b} className="rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm font-semibold text-slate-800">✓ {b}</li>)}
                 </ul>
               ) : null}
+              {section.subsections?.map((subsection) => {
+                const Subheading = subsection.level === 4 ? 'h4' : 'h3';
+                return (
+                  <div key={subsection.heading} className="mt-7 border-r-2 border-sky-100 pr-5">
+                    <Subheading className={subsection.level === 4 ? "text-base font-bold text-slate-800" : "text-xl font-extrabold text-slate-900"}>
+                      {subsection.heading}
+                    </Subheading>
+                    <div className="mt-3 space-y-3 text-slate-700 font-medium leading-8">
+                      {subsection.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+                    </div>
+                    {subsection.bullets?.length ? (
+                      <ul className="mt-3 list-disc pr-6 space-y-2 text-sm text-slate-700">
+                        {subsection.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                      </ul>
+                    ) : null}
+                  </div>
+                );
+              })}
             </section>
             {index === Math.floor(page.sections.length / 2) ? (
               <section className="mt-10 overflow-hidden rounded-2xl border border-emerald-200 bg-white shadow-sm" aria-labelledby="whatsapp-midpage-title">

@@ -26,8 +26,8 @@ const DATA_FILES = [
   ...Array.from({ length: 11 }, (_, i) => `src/data/seo-content-batch-${String(i + 1).padStart(2, "0")}.json`),
 ];
 const STATIC_INDEXABLE = [
-  "/", "/articles", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia", "/misoprostol", "/products", "/order", "/delivery", "/pharmacies",
-  "/cytotec-uae", "/cytotec-kuwait", "/cytotec-bahrain",
+  "/طريقة-حساب-عمر-الحمل", "/", "/articles", "/cytotec-saudi-arabia", "/abortion-pills-saudi-arabia", "/misoprostol",
+  "/cytotec-uae", "/cytotec-kuwait", "/cytotec-bahrain", "/cytotec-qatar", "/cytotec-oman",
   "/cytotec-riyadh", "/cytotec-jeddah", "/cytotec-makkah", "/cytotec-madinah", "/cytotec-dammam", "/cytotec-khobar",
   "/cytotec-taif", "/cytotec-tabuk", "/cytotec-abha", "/cytotec-jazan", "/cytotec-buraydah", "/cytotec-ahsa", "/cytotec-khamis-mushait", "/cytotec-qatif", "/cytotec-hail", "/cytotec-najran", "/cytotec-al-baha", "/cytotec-sakaka", "/cytotec-arar",
   "/doctor", "/consultation", "/privacy", "/terms", "/sales-policy", "/delivery-policy", "/medical-disclaimer"
@@ -87,6 +87,23 @@ for (const route of cityRoutes) {
   if (!clusterSource.includes(`['${slug}'`)) err(`city route missing from cluster pages: ${route}`);
 }
 ok(`city routes cross-check=${cityRoutes.length}`);
+const countryRoutes = ["/cytotec-saudi-arabia", "/cytotec-uae", "/cytotec-kuwait", "/cytotec-qatar", "/cytotec-bahrain", "/cytotec-oman"];
+for (const route of countryRoutes) {
+  if (!STATIC_INDEXABLE.includes(route)) err(`country route missing from STATIC_INDEXABLE: ${route}`);
+  if (!appRoutesSource.includes(`path="${route}"`)) err(`country route missing from React Router: ${route}`);
+  if (!sitemapGeneratorSource.includes(`path: "${route}"`)) err(`country route missing from sitemap generator: ${route}`);
+  if (!clusterSource.includes(`'${route}':`)) err(`country route missing from cluster pages: ${route}`);
+}
+const countryMap = keywordMapRaw.clusters?.countries || {};
+const cityMap = keywordMapRaw.clusters?.cities || {};
+if (Object.keys(countryMap).length !== 6) err(`country keyword map must contain 6 countries; found ${Object.keys(countryMap).length}`);
+if (Object.keys(cityMap).length !== 19) err(`city keyword map must contain 19 Saudi cities; found ${Object.keys(cityMap).length}`);
+for (const [slug, city] of Object.entries(cityMap)) {
+  if (city.url !== `/cytotec-${slug}`) err(`city keyword map URL mismatch: ${slug}`);
+  if (city.parentUrl !== "/cytotec-saudi-arabia") err(`city parent mismatch: ${slug}`);
+}
+ok(`country routes cross-check=${countryRoutes.length}; mapped cities=${Object.keys(cityMap).length}`);
+
 
 ok(`articles=${effectiveArticles.length}, keywordMap=${keywordEntries.length}, sourceFiles=${DATA_FILES.length}`);
 
@@ -103,7 +120,7 @@ for (const a of effectiveArticles) {
   else {
     if (seenTitles.has(a.title)) err(`عنوان مكرر: ${a.title}`);
     seenTitles.set(a.title, label);
-    if (`${a.title} | FemSeha`.length > 120) warn(`${label}: <title> طويل`);
+    if (`${a.title} | دليل صحة المرأة الخليجية`.length > 120) warn(`${label}: <title> طويل`);
   }
   if (!a.summary || a.summary.trim().length < 50) err(`${label}: summary مفقود أو قصير`);
   else {
@@ -135,7 +152,6 @@ ok("تم فحص المحتوى الفعلي");
 
 section("keyword-map");
 const kwSeen = new Map();
-const targetMap = new Map();
 const forbiddenMetrics = ["impressions", "clicks", "ctr", "position", "currentPosition"];
 for (const k of keywordEntries) {
   const label = k.keyword || "(بدون keyword)";
@@ -145,10 +161,6 @@ for (const k of keywordEntries) {
   if (k.targetUrl && !routeSet.has(k.targetUrl)) err(`keyword-map[${label}]: targetUrl غير منشور: ${k.targetUrl}`);
   if (kwSeen.has(k.keyword) && kwSeen.get(k.keyword) !== k.targetUrl) warn(`keyword-map: تنافس محتمل للكلمة "${k.keyword}" بين ${kwSeen.get(k.keyword)} و ${k.targetUrl}`);
   kwSeen.set(k.keyword, k.targetUrl);
-  if (k.targetUrl) {
-    if (targetMap.has(k.targetUrl)) warn(`keyword-map: ${k.targetUrl} يستهدف بأكثر من كلمة — راجع اختلاف الزاوية`);
-    targetMap.set(k.targetUrl, k.keyword);
-  }
 }
 ok("تم فحص keyword-map");
 

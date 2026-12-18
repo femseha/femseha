@@ -29,14 +29,22 @@ const CATEGORY_LINKS = {
 
 
 const CITIES = [
-  ['الرياض','/cytotec-riyadh'],['جدة','/cytotec-jeddah'],['مكة المكرمة','/cytotec-makkah'],['المدينة المنورة','/cytotec-madinah'],['الدمام','/cytotec-dammam'],['الخبر','/cytotec-khobar'],
-  ['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],['أبها','/cytotec-abha'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],['خميس مشيط','/cytotec-khamis-mushait'],
+  ['الرياض','/cytotec-riyadh'],['جدة','/cytotec-jeddah'],['مكة المكرمة','/cytotec-makkah'],['المدينة المنورة','/cytotec-madinah'],
+  ['الدمام','/cytotec-dammam'],['الخبر','/cytotec-khobar'],['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],
+  ['أبها','/cytotec-abha'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],
+  ['خميس مشيط','/cytotec-khamis-mushait'],['القطيف','/cytotec-qatif'],['حائل','/cytotec-hail'],['نجران','/cytotec-najran'],
+  ['الباحة','/cytotec-al-baha'],['سكاكا','/cytotec-sakaka'],['عرعر','/cytotec-arar'],
+];
+
+const GULF_COUNTRIES = [
+  ['السعودية','/cytotec-saudi-arabia'],['الإمارات','/cytotec-uae'],['الكويت','/cytotec-kuwait'],
+  ['قطر','/cytotec-qatar'],['البحرين','/cytotec-bahrain'],['عُمان','/cytotec-oman'],
 ];
 
 const FAQS = [
   {
-    q: 'ما هي الخدمات التي تقدمها منصة سايتوتيك - السعودية؟',
-    a: 'سايتوتيك - السعودية هي منصة طبية متخصصة في التثقيف الصحي والاستشارات الطبية المتعلقة بصحة المرأة والصحة الإنجابية، تحت إشراف دكتور هيثم الخطيب.',
+    q: 'ما هي الخدمات التي تقدمها منصة سايتوتك في السعودية | دليل صحة المرأة الخليجية؟',
+    a: 'سايتوتك في السعودية | دليل صحة المرأة الخليجية هي منصة طبية متخصصة في التثقيف الصحي والاستشارات الطبية المتعلقة بصحة المرأة والصحة الإنجابية، تحت إشراف دكتور هيثم الخطيب.',
   },
   {
     q: 'كيف تضمنون سرية الاستشارة الطبية؟',
@@ -54,9 +62,9 @@ const FAQS = [
 
 export default function HomePage() {
   useSeo({
-    title: 'سايتوتيك - السعودية',
+    title: 'سايتوتك في السعودية | دليل صحة المرأة الخليجية',
     description:
-      'سايتوتك (Cytotec) يحتوي على المادة الفعالة ميزوبروستول (Misoprostol)، وهي مادة اصطناعية مشابهة للبروستاغلاندين. استُخدم سايتوتك أساسًا لعلاج قرحة المعدة، ويُستخدم الميزوبروستول في بعض الحالات الطبية المتعلقة بإنهاء الحمل، أحيانًا مع الميفيبريستون، ويستلزم ذلك إشرافًا طبيًا لتقييم المخاطر وتجنب الاستخدام الذاتي.',
+      'دليل توعوي عن سايتوتك (Cytotec) وميزوبروستول (Misoprostol) وصحة المرأة في السعودية ودول الخليج: الإمارات والكويت وقطر والبحرين وعُمان، مع معلومات طبية ومصادر رسمية وتحذيرات السلامة.',
     canonicalPath: '/',
     jsonLd: [websiteJsonLd(), organizationJsonLd(), doctorJsonLd()]
   });
@@ -72,12 +80,12 @@ export default function HomePage() {
             href={WHATSAPP_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="استشارة طبية نسائية متخصصة - سايتوتيك - السعودية"
+            aria-label="استشارة طبية نسائية متخصصة - سايتوتك في السعودية | دليل صحة المرأة الخليجية"
           >
             <img
               src="/images/dr-haitham-hero-1408w.webp"
               srcSet="/images/dr-haitham-hero-768w.webp 768w, /images/dr-haitham-hero-1200w.webp 1200w, /images/dr-haitham-hero-1408w.webp 1408w"
-              alt="دكتور هيثم الخطيب - استشارات طبية نسائية متخصصة - سايتوتيك - السعودية"
+              alt="دكتور هيثم الخطيب - استشارات طبية نسائية متخصصة - سايتوتك في السعودية | دليل صحة المرأة الخليجية"
               width={1408}
               height={768}
               fetchPriority="high"
@@ -97,13 +105,13 @@ export default function HomePage() {
             <div className="lg:col-span-7 space-y-6 text-right">
               <div className="inline-flex items-center gap-2 bg-sky-100 border border-sky-200 text-sky-700 text-xs font-bold px-3 py-1.5 rounded-full shadow-inner">
                 <ShieldCheckIcon className="w-4 h-4 text-emerald-400" />
-                <span>سايتوتيك - السعودية | معلومات الدواء والصرف النظامي</span>
+                <span>سايتوتك في السعودية | دليل صحة المرأة الخليجية | معلومات الدواء والصرف النظامي</span>
               </div>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 leading-tight">
-                سايتوتيك - السعودية | معلومات سايتوتك وميزوبروستول
+                سايتوتك في السعودية | دليل صحة المرأة الخليجية | معلومات سايتوتك وميزوبروستول
               </h1>
               <p className="text-lg sm:text-xl text-slate-700 font-normal leading-relaxed">
-                سايتوتك في السعودية وCytotec وMisoprostol، مع معلومات طبية موثوقة، استشارات متخصصة، ومسار واضح للطلب والتوصيل عبر القنوات المرخصة.
+                سايتوتك في السعودية وCytotec وMisoprostol، مع معلومات طبية موثوقة، وتحذيرات السلامة، ومصادر صحية وتنظيمية رسمية في السعودية ودول الخليج.
               </p>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl">
                 معلومات طبية عن سايتوتك والميزوبروستول، مع توضيح الاستخدامات والمخاطر وكيفية التحقق من قنوات الصرف المرخصة في السعودية.
@@ -162,7 +170,7 @@ export default function HomePage() {
                 </div>
                 <div className="space-y-3 text-xs leading-relaxed text-slate-600">
                   <p>
-                    يهدف موقع <strong>سايتوتيك - السعودية</strong> إلى تقديم معلومات دوائية واضحة عن سايتوتك والميزوبروستول، وإرشاد الزائر إلى التحقق من التسجيل والصرف والتوصيل عبر القنوات المرخصة وفق الأنظمة.
+                    يهدف موقع <strong>سايتوتك في السعودية | دليل صحة المرأة الخليجية</strong> إلى تقديم معلومات دوائية واضحة عن سايتوتك والميزوبروستول، ومساعدة الزائرة على فهم المصطلحات الدوائية والمخاطر والوصول إلى مصادر صحية وتنظيمية رسمية في السعودية ودول الخليج.
                   </p>
                 </div>
                 <a
@@ -184,13 +192,13 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
               <div className="inline-block text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200 px-3 py-1 rounded-full">
-                عن سايتوتيك - السعودية ودكتور هيثم الخطيب
+                عن سايتوتك في السعودية | دليل صحة المرأة الخليجية ودكتور هيثم الخطيب
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
                 رؤيتنا ورسالتنا في التوعية الصحية والاستشارات الطبية
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed">
-                منصة <strong>سايتوتيك - السعودية</strong> بإشراف <strong>دكتور هيثم الخطيب</strong> هي منصة متخصصة في التثقيف الصحي والاستشارات المتعلقة بصحة المرأة والصحة الإنجابية بالمملكة العربية السعودية والخليج العربي.
+                منصة <strong>سايتوتك في السعودية | دليل صحة المرأة الخليجية</strong> بإشراف <strong>دكتور هيثم الخطيب</strong> هي منصة متخصصة في التثقيف الصحي والاستشارات المتعلقة بصحة المرأة والصحة الإنجابية بالمملكة العربية السعودية والخليج العربي.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
                 <div className="p-3 bg-slate-50 rounded-lg border border-slate-200">
@@ -240,7 +248,7 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         <div className="text-center space-y-2">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">المحاور التوعوية والاستشارية الرئيسية</h2>
-          <p className="text-slate-500 text-sm max-w-2xl mx-auto">تغطي سايتوتيك - السعودية أهم الجوانب الصحية والإنجابية التي تهم المرأة مع توفير معلومات طبية مبسطة.</p>
+          <p className="text-slate-500 text-sm max-w-2xl mx-auto">تغطي سايتوتك في السعودية | دليل صحة المرأة الخليجية أهم الجوانب الصحية والإنجابية التي تهم المرأة مع توفير معلومات طبية مبسطة.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-md hover:border-sky-600 transition-colors space-y-4 flex flex-col justify-between">
@@ -327,6 +335,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4" aria-labelledby="gulf-country-guides">
+        <div className="bg-white border border-sky-200 rounded-2xl p-7 shadow-sm">
+          <h2 id="gulf-country-guides" className="text-2xl font-black text-slate-900">أدلة صحة المرأة في دول الخليج</h2>
+          <p className="mt-2 text-sm leading-7 text-slate-600">اختاري الدولة لقراءة معلومات صحية ودوائية مرتبطة بمصادرها المحلية. لكل دولة صفحة مستقلة؛ ولا تُنقل الأنظمة أو الإرشادات من بلد إلى آخر.</p>
+          <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            {GULF_COUNTRIES.map(([country, href]) => (
+              <Link key={href} to={href} className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-center font-bold text-sky-800 hover:border-sky-400 hover:bg-sky-50">{country}</Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-gradient-to-br from-white via-sky-50 to-white border border-sky-200 rounded-2xl p-8 shadow-xl">
           <div className="max-w-3xl space-y-4 text-right">
@@ -379,7 +399,7 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="my-8 p-6 bg-white text-slate-800 border-r-4 border-sky-500 rounded-xl shadow-md">
           <div className="flex items-center gap-2 mb-2 text-sky-700 font-bold text-base"><ShieldAlertIcon className="w-5 h-5 shrink-0" /><h3>إخلاء مسؤولية طبية</h3></div>
-          <p className="text-slate-600 text-xs md:text-sm leading-relaxed">إخلاء مسؤولية: المحتوى المنشور في سايتوتيك - السعودية مخصص للتثقيف والتوعية الصحية والاستشارات الطبية، ولا يُعد بديلاً عن التشخيص أو التقييم الطبي المباشر. تختلف الحالات الطبية من شخص لآخر، ويُنصح بمراجعة الطبيب المختص عند الحاجة. وفي الحالات الطارئة، يجب طلب الرعاية الطبية العاجلة.</p>
+          <p className="text-slate-600 text-xs md:text-sm leading-relaxed">إخلاء مسؤولية: المحتوى المنشور في سايتوتك في السعودية | دليل صحة المرأة الخليجية مخصص للتثقيف والتوعية الصحية والاستشارات الطبية، ولا يُعد بديلاً عن التشخيص أو التقييم الطبي المباشر. تختلف الحالات الطبية من شخص لآخر، ويُنصح بمراجعة الطبيب المختص عند الحاجة. وفي الحالات الطارئة، يجب طلب الرعاية الطبية العاجلة.</p>
         </div>
       </section>
     </div>
