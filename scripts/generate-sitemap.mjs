@@ -31,6 +31,8 @@ export const STATIC_INDEXABLE = [
   { path: "/cytotec-uae", priority: "0.9", changefreq: "weekly", lastmod: false },
   { path: "/cytotec-kuwait", priority: "0.9", changefreq: "weekly", lastmod: false },
   { path: "/cytotec-bahrain", priority: "0.8", changefreq: "weekly", lastmod: false },
+  { path: "/cytotec-qatar", priority: "0.8", changefreq: "weekly", lastmod: false },
+  { path: "/cytotec-oman", priority: "0.8", changefreq: "weekly", lastmod: false },
   { path: "/cytotec-riyadh", priority: "0.8", changefreq: "weekly", lastmod: false },
   { path: "/cytotec-jeddah", priority: "0.8", changefreq: "weekly", lastmod: false },
   { path: "/cytotec-makkah", priority: "0.7", changefreq: "weekly", lastmod: false },
