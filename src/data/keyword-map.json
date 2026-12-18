@@ -109,7 +109,11 @@
           "أدوية إجهاض الحمل في السعوديه",
           "حبوب إجهاض الحمل في السعوديه",
           "حبوب سايتوتك في السعوديه",
-          "Cytotec Saudi Arabia"
+          "Cytotec Saudi Arabia",
+          "سايتوتك السعودية",
+          "سايتوتيك السعودية",
+          "سايتوتك السعوديه",
+          "سايتوتيك السعوديه"
         ]
       },
       "uae": {
@@ -127,7 +131,11 @@
           "سايتوتيك في الامارات",
           "أدوية إجهاض الحمل في الامارات",
           "حبوب إجهاض الحمل في الامارات",
-          "حبوب سايتوتك في الامارات"
+          "حبوب سايتوتك في الامارات",
+          "سايتوتك الإمارات",
+          "سايتوتيك الإمارات",
+          "سايتوتك الامارات",
+          "سايتوتيك الامارات"
         ]
       },
       "kuwait": {
@@ -140,7 +148,9 @@
           "حبوب سايتوتك في الكويت",
           "ميزوبروستول في الكويت",
           "Cytotec in Kuwait",
-          "Misoprostol Kuwait"
+          "Misoprostol Kuwait",
+          "سايتوتك الكويت",
+          "سايتوتيك الكويت"
         ]
       },
       "qatar": {
@@ -153,7 +163,9 @@
           "حبوب سايتوتك في قطر",
           "ميزوبروستول في قطر",
           "Cytotec in Qatar",
-          "Misoprostol Qatar"
+          "Misoprostol Qatar",
+          "سايتوتك قطر",
+          "سايتوتيك قطر"
         ]
       },
       "bahrain": {
@@ -166,7 +178,9 @@
           "حبوب سايتوتك في البحرين",
           "ميزوبروستول في البحرين",
           "Cytotec in Bahrain",
-          "Misoprostol Bahrain"
+          "Misoprostol Bahrain",
+          "سايتوتك البحرين",
+          "سايتوتيك البحرين"
         ]
       },
       "oman": {
@@ -185,7 +199,11 @@
           "أدوية إجهاض الحمل في عمان",
           "حبوب إجهاض الحمل في عمان",
           "حبوب سايتوتك في عمان",
-          "ميزوبروستول في عمان"
+          "ميزوبروستول في عمان",
+          "سايتوتك عُمان",
+          "سايتوتيك عُمان",
+          "سايتوتك عمان",
+          "سايتوتيك عمان"
         ]
       }
     },
@@ -216,7 +234,9 @@
           "حبوب سايتوتك في الرياض",
           "ميزوبروستول في الرياض",
           "Cytotec in Riyadh",
-          "Misoprostol in Riyadh"
+          "Misoprostol in Riyadh",
+          "سايتوتك الرياض",
+          "سايتوتيك الرياض"
         ]
       },
       "jeddah": {
@@ -232,7 +252,9 @@
           "حبوب سايتوتك في جدة",
           "ميزوبروستول في جدة",
           "Cytotec in Jeddah",
-          "Misoprostol in Jeddah"
+          "Misoprostol in Jeddah",
+          "سايتوتك جدة",
+          "سايتوتيك جدة"
         ]
       },
       "makkah": {
@@ -254,7 +276,11 @@
           "أدوية إجهاض الحمل في مكة",
           "حبوب إجهاض الحمل في مكة",
           "حبوب سايتوتك في مكة",
-          "ميزوبروستول في مكة"
+          "ميزوبروستول في مكة",
+          "سايتوتك مكة المكرمة",
+          "سايتوتيك مكة المكرمة",
+          "سايتوتك مكة",
+          "سايتوتيك مكة"
         ]
       },
       "madinah": {
@@ -282,7 +308,13 @@
           "أدوية إجهاض الحمل في المدينة المنوره",
           "حبوب إجهاض الحمل في المدينة المنوره",
           "حبوب سايتوتك في المدينة المنوره",
-          "ميزوبروستول في المدينة المنوره"
+          "ميزوبروستول في المدينة المنوره",
+          "سايتوتك المدينة المنورة",
+          "سايتوتيك المدينة المنورة",
+          "سايتوتك المدينة",
+          "سايتوتيك المدينة",
+          "سايتوتك المدينة المنوره",
+          "سايتوتيك المدينة المنوره"
         ]
       },
       "dammam": {
@@ -298,7 +330,9 @@
           "حبوب سايتوتك في الدمام",
           "ميزوبروستول في الدمام",
           "Cytotec in Dammam",
-          "Misoprostol in Dammam"
+          "Misoprostol in Dammam",
+          "سايتوتك الدمام",
+          "سايتوتيك الدمام"
         ]
       },
       "khobar": {
@@ -314,7 +348,9 @@
           "حبوب سايتوتك في الخبر",
           "ميزوبروستول في الخبر",
           "Cytotec in Khobar",
-          "Misoprostol in Khobar"
+          "Misoprostol in Khobar",
+          "سايتوتك الخبر",
+          "سايتوتيك الخبر"
         ]
       },
       "taif": {
@@ -330,7 +366,9 @@
           "حبوب سايتوتك في الطائف",
           "ميزوبروستول في الطائف",
           "Cytotec in Taif",
-          "Misoprostol in Taif"
+          "Misoprostol in Taif",
+          "سايتوتك الطائف",
+          "سايتوتيك الطائف"
         ]
       },
       "tabuk": {
@@ -346,7 +384,9 @@
           "حبوب سايتوتك في تبوك",
           "ميزوبروستول في تبوك",
           "Cytotec in Tabuk",
-          "Misoprostol in Tabuk"
+          "Misoprostol in Tabuk",
+          "سايتوتك تبوك",
+          "سايتوتيك تبوك"
         ]
       },
       "abha": {
@@ -368,7 +408,11 @@
           "أدوية إجهاض الحمل في ابها",
           "حبوب إجهاض الحمل في ابها",
           "حبوب سايتوتك في ابها",
-          "ميزوبروستول في ابها"
+          "ميزوبروستول في ابها",
+          "سايتوتك أبها",
+          "سايتوتيك أبها",
+          "سايتوتك ابها",
+          "سايتوتيك ابها"
         ]
       },
       "jazan": {
@@ -384,7 +428,9 @@
           "حبوب سايتوتك في جازان",
           "ميزوبروستول في جازان",
           "Cytotec in Jazan",
-          "Misoprostol in Jazan"
+          "Misoprostol in Jazan",
+          "سايتوتك جازان",
+          "سايتوتيك جازان"
         ]
       },
       "buraydah": {
@@ -400,7 +446,9 @@
           "حبوب سايتوتك في بريدة",
           "ميزوبروستول في بريدة",
           "Cytotec in Buraydah",
-          "Misoprostol in Buraydah"
+          "Misoprostol in Buraydah",
+          "سايتوتك بريدة",
+          "سايتوتيك بريدة"
         ]
       },
       "ahsa": {
@@ -422,7 +470,11 @@
           "أدوية إجهاض الحمل في الاحساء",
           "حبوب إجهاض الحمل في الاحساء",
           "حبوب سايتوتك في الاحساء",
-          "ميزوبروستول في الاحساء"
+          "ميزوبروستول في الاحساء",
+          "سايتوتك الأحساء",
+          "سايتوتيك الأحساء",
+          "سايتوتك الاحساء",
+          "سايتوتيك الاحساء"
         ]
       },
       "khamis-mushait": {
@@ -438,7 +490,9 @@
           "حبوب سايتوتك في خميس مشيط",
           "ميزوبروستول في خميس مشيط",
           "Cytotec in Khamis Mushait",
-          "Misoprostol in Khamis Mushait"
+          "Misoprostol in Khamis Mushait",
+          "سايتوتك خميس مشيط",
+          "سايتوتيك خميس مشيط"
         ]
       },
       "qatif": {
@@ -454,7 +508,9 @@
           "حبوب سايتوتك في القطيف",
           "ميزوبروستول في القطيف",
           "Cytotec in Qatif",
-          "Misoprostol in Qatif"
+          "Misoprostol in Qatif",
+          "سايتوتك القطيف",
+          "سايتوتيك القطيف"
         ]
       },
       "hail": {
@@ -470,7 +526,9 @@
           "حبوب سايتوتك في حائل",
           "ميزوبروستول في حائل",
           "Cytotec in Hail",
-          "Misoprostol in Hail"
+          "Misoprostol in Hail",
+          "سايتوتك حائل",
+          "سايتوتيك حائل"
         ]
       },
       "najran": {
@@ -486,7 +544,9 @@
           "حبوب سايتوتك في نجران",
           "ميزوبروستول في نجران",
           "Cytotec in Najran",
-          "Misoprostol in Najran"
+          "Misoprostol in Najran",
+          "سايتوتك نجران",
+          "سايتوتيك نجران"
         ]
       },
       "al-baha": {
@@ -508,7 +568,11 @@
           "أدوية إجهاض الحمل في الباحه",
           "حبوب إجهاض الحمل في الباحه",
           "حبوب سايتوتك في الباحه",
-          "ميزوبروستول في الباحه"
+          "ميزوبروستول في الباحه",
+          "سايتوتك الباحة",
+          "سايتوتيك الباحة",
+          "سايتوتك الباحه",
+          "سايتوتيك الباحه"
         ]
       },
       "sakaka": {
@@ -524,7 +588,9 @@
           "حبوب سايتوتك في سكاكا",
           "ميزوبروستول في سكاكا",
           "Cytotec in Sakaka",
-          "Misoprostol in Sakaka"
+          "Misoprostol in Sakaka",
+          "سايتوتك سكاكا",
+          "سايتوتيك سكاكا"
         ]
       },
       "arar": {
@@ -540,7 +606,9 @@
           "حبوب سايتوتك في عرعر",
           "ميزوبروستول في عرعر",
           "Cytotec in Arar",
-          "Misoprostol in Arar"
+          "Misoprostol in Arar",
+          "سايتوتك عرعر",
+          "سايتوتيك عرعر"
         ]
       }
     },
@@ -559,12 +627,12 @@
     },
     {
       "keyword": "سايتوتك السعودية",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "Cytotec in Saudi Arabia",
@@ -892,66 +960,66 @@
     },
     {
       "keyword": "سايتوتك الرياض",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-riyadh",
       "targetUrl": "/cytotec-riyadh",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك جدة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-jeddah",
       "targetUrl": "/cytotec-jeddah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك مكة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-makkah",
       "targetUrl": "/cytotec-makkah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك المدينة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-madinah",
       "targetUrl": "/cytotec-madinah",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك الدمام",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-dammam",
       "targetUrl": "/cytotec-dammam",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك الخبر",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-khobar",
       "targetUrl": "/cytotec-khobar",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك تبوك",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-tabuk",
       "targetUrl": "/cytotec-tabuk",
-      "priority": "HIGH",
-      "action": "صفحة المدينة المطابقة لمنع تنافس الصفحات"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك في الإمارات",
@@ -964,12 +1032,12 @@
     },
     {
       "keyword": "سايتوتك الإمارات",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "Cytotec in UAE",
@@ -1018,12 +1086,12 @@
     },
     {
       "keyword": "سايتوتك الكويت",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "Cytotec in Kuwait",
@@ -1063,12 +1131,12 @@
     },
     {
       "keyword": "سايتوتك البحرين",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "Cytotec in Bahrain",
@@ -1099,48 +1167,48 @@
     },
     {
       "keyword": "سايتوتك حائل",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-hail",
       "targetUrl": "/cytotec-hail",
       "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك نجران",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-najran",
       "targetUrl": "/cytotec-najran",
       "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك الباحة",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-al-baha",
       "targetUrl": "/cytotec-al-baha",
       "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك سكاكا",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-sakaka",
       "targetUrl": "/cytotec-sakaka",
       "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "سايتوتك عرعر",
-      "searchIntent": "محلي/معلوماتي",
-      "country": "SAUDI",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
       "currentUrl": "/cytotec-arar",
       "targetUrl": "/cytotec-arar",
       "priority": "MEDIUM",
-      "action": "صفحة المدينة الجديدة — معلومات صحية محلية"
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     },
     {
       "keyword": "حبوب إجهاض الحمل في السعودية",
@@ -3292,6 +3360,474 @@
       "targetUrl": "/cytotec-al-baha",
       "priority": "MEDIUM",
       "action": "تهجئة بديلة لاسم المدينة؛ تستهدف صفحة المدينة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك السعوديه",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك السعوديه",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الإمارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك الامارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الامارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الكويت",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
+      "currentUrl": "/cytotec-kuwait",
+      "targetUrl": "/cytotec-kuwait",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك البحرين",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
+      "currentUrl": "/cytotec-bahrain",
+      "targetUrl": "/cytotec-bahrain",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك عمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك عمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الرياض",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك جدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك مكة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك المدينة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك المدينة المنوره",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك المدينة المنوره",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الدمام",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الخبر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك تبوك",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك ابها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك ابها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك الاحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الاحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك حائل",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك نجران",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الباحة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتك الباحه",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك الباحه",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك سكاكا",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
+    },
+    {
+      "keyword": "سايتوتيك عرعر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "MEDIUM",
+      "action": "مرادف لغوي أو صيغة بحث محلية؛ تُخدم في الصفحة المالكة نفسها."
     }
   ]
 }
