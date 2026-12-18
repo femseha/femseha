@@ -1,10 +1,10 @@
 {
   "meta": {
-    "version": 4,
-    "updatedAt": "2026-11-24",
-    "purpose": "خريطة نوايا البحث والـURL canonical للموقع. لا ندّعي أحجام بحث دون بيانات GSC أو أداة كلمات مفتاحية؛ الأولوية مبنية على النية، الصلة، والقيمة التجارية/المعلوماتية الظاهرة في نتائج البحث.",
-    "rule": "كل نية رئيسية لها URL واحد. الكلمات العربية والإنجليزية والأخطاء الإملائية تُخدم داخل الصفحة المناسبة دون إنشاء صفحات مكررة.",
-    "changeNote": "فصل نية البحث المعلوماتية العامة عن حبوب الإجهاض في السعودية في صفحة مستقلة، مع إبقاء صفحة سايتوتك السعودية الحالية كما هي."
+    "version": 5,
+    "updatedAt": "2026-12-18",
+    "purpose": "خريطة ملكية الكلمات والروابط الأساسية لصفحات السعودية ودول الخليج والمدن السعودية. لا تُنسب أحجام بحث دون بيانات موثقة من Search Console أو أداة كلمات مفتاحية.",
+    "rule": "لكل نية جغرافية رئيسية صفحة مالكة واحدة. المرادفات العربية والإنجليزية والتهجئات البديلة تُخدم داخل الصفحة نفسها. الصفحات معلوماتية وصحية؛ لا ادعاءات بيع أو توفر أو توصيل ولا تعليمات استخدام ذاتي.",
+    "changeNote": "فصل الصفحات الوطنية الست، وفصل 19 مدينة سعودية عن صفحة السعودية الأم. الحفاظ على جميع المسارات المنشورة الحالية وإضافة قطر وعُمان بمسارين مستقلين."
   },
   "clusters": {
     "saudi_pillar": {
@@ -97,54 +97,82 @@
         "url": "/cytotec-saudi-arabia",
         "keywords": [
           "سايتوتك في السعودية",
-          "سايتوتك الرياض",
-          "سايتوتك جدة",
-          "سايتوتك مكة",
-          "سايتوتك المدينة",
-          "سايتوتك الدمام",
-          "سايتوتك الخبر",
-          "سايتوتك تبوك"
+          "سايتوتيك في السعودية",
+          "أدوية إجهاض الحمل في السعودية",
+          "حبوب إجهاض الحمل في السعودية",
+          "حبوب سايتوتك في السعودية",
+          "ميزوبروستول في السعودية",
+          "Cytotec in Saudi Arabia",
+          "Misoprostol Saudi Arabia"
         ]
       },
       "uae": {
         "url": "/cytotec-uae",
         "keywords": [
           "سايتوتك في الإمارات",
-          "سايتوتك الإمارات",
-          "Cytotec in UAE",
-          "Misoprostol UAE",
-          "سايتوتك دبي",
-          "سايتوتك أبوظبي",
+          "سايتوتيك في الإمارات",
+          "أدوية إجهاض الحمل في الإمارات",
           "حبوب إجهاض الحمل في الإمارات",
-          "أدوية إجهاض الحمل في الإمارات"
+          "حبوب سايتوتك في الإمارات",
+          "ميزوبروستول في الإمارات",
+          "Cytotec in UAE",
+          "Misoprostol UAE"
         ]
       },
       "kuwait": {
         "url": "/cytotec-kuwait",
         "keywords": [
           "سايتوتك في الكويت",
-          "سايتوتك الكويت",
-          "Cytotec in Kuwait",
-          "Misoprostol Kuwait",
-          "سايتوتك الكويت صيدلية",
+          "سايتوتيك في الكويت",
+          "أدوية إجهاض الحمل في الكويت",
           "حبوب إجهاض الحمل في الكويت",
-          "أدوية إجهاض الحمل في الكويت"
+          "حبوب سايتوتك في الكويت",
+          "ميزوبروستول في الكويت",
+          "Cytotec in Kuwait",
+          "Misoprostol Kuwait"
+        ]
+      },
+      "qatar": {
+        "url": "/cytotec-qatar",
+        "keywords": [
+          "سايتوتك في قطر",
+          "سايتوتيك في قطر",
+          "أدوية إجهاض الحمل في قطر",
+          "حبوب إجهاض الحمل في قطر",
+          "حبوب سايتوتك في قطر",
+          "ميزوبروستول في قطر",
+          "Cytotec in Qatar",
+          "Misoprostol Qatar"
         ]
       },
       "bahrain": {
         "url": "/cytotec-bahrain",
         "keywords": [
           "سايتوتك في البحرين",
-          "سايتوتك البحرين",
-          "Cytotec in Bahrain",
-          "Misoprostol Bahrain",
-          "سايتوتك المنامة",
+          "سايتوتيك في البحرين",
+          "أدوية إجهاض الحمل في البحرين",
           "حبوب إجهاض الحمل في البحرين",
-          "أدوية إجهاض الحمل في البحرين"
+          "حبوب سايتوتك في البحرين",
+          "ميزوبروستول في البحرين",
+          "Cytotec in Bahrain",
+          "Misoprostol Bahrain"
+        ]
+      },
+      "oman": {
+        "url": "/cytotec-oman",
+        "keywords": [
+          "سايتوتك في عُمان",
+          "سايتوتيك في عُمان",
+          "أدوية إجهاض الحمل في عُمان",
+          "حبوب إجهاض الحمل في عُمان",
+          "حبوب سايتوتك في عُمان",
+          "ميزوبروستول في عُمان",
+          "Cytotec in Oman",
+          "Misoprostol Oman"
         ]
       }
     },
-    "city_rule": "صفحات المدن تستهدف النية المحلية مع محتوى محلي فعلي. لا ننشئ صفحات لكل حي أو نسخة مكررة من صفحة السعودية.",
+    "city_rule": "توجد 19 صفحة مدينة سعودية مستقلة بالروابط الحالية. كل صفحة تستهدف نية المدينة، وصفحة السعودية تستهدف النية الوطنية فقط. لا تُنشأ صفحات أحياء أو صفحات محلية إضافية إلا بوجود بيانات ومحتوى أصلي يثبت اختلاف نية البحث والقيمة.",
     "saudi_abortion_pills": {
       "url": "/abortion-pills-saudi-arabia",
       "priority": "P1",
@@ -156,17 +184,325 @@
         "الإجهاض الدوائي في السعودية",
         "مخاطر الإجهاض الدوائي"
       ]
-    }
+    },
+    "cities": {
+      "riyadh": {
+        "country": "SA",
+        "name": "الرياض",
+        "url": "/cytotec-riyadh",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الرياض",
+          "سايتوتيك في الرياض",
+          "أدوية إجهاض الحمل في الرياض",
+          "حبوب إجهاض الحمل في الرياض",
+          "حبوب سايتوتك في الرياض",
+          "ميزوبروستول في الرياض",
+          "Cytotec in Riyadh",
+          "Misoprostol in Riyadh"
+        ]
+      },
+      "jeddah": {
+        "country": "SA",
+        "name": "جدة",
+        "url": "/cytotec-jeddah",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في جدة",
+          "سايتوتيك في جدة",
+          "أدوية إجهاض الحمل في جدة",
+          "حبوب إجهاض الحمل في جدة",
+          "حبوب سايتوتك في جدة",
+          "ميزوبروستول في جدة",
+          "Cytotec in Jeddah",
+          "Misoprostol in Jeddah"
+        ]
+      },
+      "makkah": {
+        "country": "SA",
+        "name": "مكة المكرمة",
+        "url": "/cytotec-makkah",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في مكة المكرمة",
+          "سايتوتيك في مكة المكرمة",
+          "أدوية إجهاض الحمل في مكة المكرمة",
+          "حبوب إجهاض الحمل في مكة المكرمة",
+          "حبوب سايتوتك في مكة المكرمة",
+          "ميزوبروستول في مكة المكرمة",
+          "Cytotec in Makkah",
+          "Misoprostol in Makkah"
+        ]
+      },
+      "madinah": {
+        "country": "SA",
+        "name": "المدينة المنورة",
+        "url": "/cytotec-madinah",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في المدينة المنورة",
+          "سايتوتيك في المدينة المنورة",
+          "أدوية إجهاض الحمل في المدينة المنورة",
+          "حبوب إجهاض الحمل في المدينة المنورة",
+          "حبوب سايتوتك في المدينة المنورة",
+          "ميزوبروستول في المدينة المنورة",
+          "Cytotec in Madinah",
+          "Misoprostol in Madinah"
+        ]
+      },
+      "dammam": {
+        "country": "SA",
+        "name": "الدمام",
+        "url": "/cytotec-dammam",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الدمام",
+          "سايتوتيك في الدمام",
+          "أدوية إجهاض الحمل في الدمام",
+          "حبوب إجهاض الحمل في الدمام",
+          "حبوب سايتوتك في الدمام",
+          "ميزوبروستول في الدمام",
+          "Cytotec in Dammam",
+          "Misoprostol in Dammam"
+        ]
+      },
+      "khobar": {
+        "country": "SA",
+        "name": "الخبر",
+        "url": "/cytotec-khobar",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الخبر",
+          "سايتوتيك في الخبر",
+          "أدوية إجهاض الحمل في الخبر",
+          "حبوب إجهاض الحمل في الخبر",
+          "حبوب سايتوتك في الخبر",
+          "ميزوبروستول في الخبر",
+          "Cytotec in Khobar",
+          "Misoprostol in Khobar"
+        ]
+      },
+      "taif": {
+        "country": "SA",
+        "name": "الطائف",
+        "url": "/cytotec-taif",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الطائف",
+          "سايتوتيك في الطائف",
+          "أدوية إجهاض الحمل في الطائف",
+          "حبوب إجهاض الحمل في الطائف",
+          "حبوب سايتوتك في الطائف",
+          "ميزوبروستول في الطائف",
+          "Cytotec in Taif",
+          "Misoprostol in Taif"
+        ]
+      },
+      "tabuk": {
+        "country": "SA",
+        "name": "تبوك",
+        "url": "/cytotec-tabuk",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في تبوك",
+          "سايتوتيك في تبوك",
+          "أدوية إجهاض الحمل في تبوك",
+          "حبوب إجهاض الحمل في تبوك",
+          "حبوب سايتوتك في تبوك",
+          "ميزوبروستول في تبوك",
+          "Cytotec in Tabuk",
+          "Misoprostol in Tabuk"
+        ]
+      },
+      "abha": {
+        "country": "SA",
+        "name": "أبها",
+        "url": "/cytotec-abha",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في أبها",
+          "سايتوتيك في أبها",
+          "أدوية إجهاض الحمل في أبها",
+          "حبوب إجهاض الحمل في أبها",
+          "حبوب سايتوتك في أبها",
+          "ميزوبروستول في أبها",
+          "Cytotec in Abha",
+          "Misoprostol in Abha"
+        ]
+      },
+      "jazan": {
+        "country": "SA",
+        "name": "جازان",
+        "url": "/cytotec-jazan",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في جازان",
+          "سايتوتيك في جازان",
+          "أدوية إجهاض الحمل في جازان",
+          "حبوب إجهاض الحمل في جازان",
+          "حبوب سايتوتك في جازان",
+          "ميزوبروستول في جازان",
+          "Cytotec in Jazan",
+          "Misoprostol in Jazan"
+        ]
+      },
+      "buraydah": {
+        "country": "SA",
+        "name": "بريدة",
+        "url": "/cytotec-buraydah",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في بريدة",
+          "سايتوتيك في بريدة",
+          "أدوية إجهاض الحمل في بريدة",
+          "حبوب إجهاض الحمل في بريدة",
+          "حبوب سايتوتك في بريدة",
+          "ميزوبروستول في بريدة",
+          "Cytotec in Buraydah",
+          "Misoprostol in Buraydah"
+        ]
+      },
+      "ahsa": {
+        "country": "SA",
+        "name": "الأحساء",
+        "url": "/cytotec-ahsa",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الأحساء",
+          "سايتوتيك في الأحساء",
+          "أدوية إجهاض الحمل في الأحساء",
+          "حبوب إجهاض الحمل في الأحساء",
+          "حبوب سايتوتك في الأحساء",
+          "ميزوبروستول في الأحساء",
+          "Cytotec in Al Ahsa",
+          "Misoprostol in Al Ahsa"
+        ]
+      },
+      "khamis-mushait": {
+        "country": "SA",
+        "name": "خميس مشيط",
+        "url": "/cytotec-khamis-mushait",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في خميس مشيط",
+          "سايتوتيك في خميس مشيط",
+          "أدوية إجهاض الحمل في خميس مشيط",
+          "حبوب إجهاض الحمل في خميس مشيط",
+          "حبوب سايتوتك في خميس مشيط",
+          "ميزوبروستول في خميس مشيط",
+          "Cytotec in Khamis Mushait",
+          "Misoprostol in Khamis Mushait"
+        ]
+      },
+      "qatif": {
+        "country": "SA",
+        "name": "القطيف",
+        "url": "/cytotec-qatif",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في القطيف",
+          "سايتوتيك في القطيف",
+          "أدوية إجهاض الحمل في القطيف",
+          "حبوب إجهاض الحمل في القطيف",
+          "حبوب سايتوتك في القطيف",
+          "ميزوبروستول في القطيف",
+          "Cytotec in Qatif",
+          "Misoprostol in Qatif"
+        ]
+      },
+      "hail": {
+        "country": "SA",
+        "name": "حائل",
+        "url": "/cytotec-hail",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في حائل",
+          "سايتوتيك في حائل",
+          "أدوية إجهاض الحمل في حائل",
+          "حبوب إجهاض الحمل في حائل",
+          "حبوب سايتوتك في حائل",
+          "ميزوبروستول في حائل",
+          "Cytotec in Hail",
+          "Misoprostol in Hail"
+        ]
+      },
+      "najran": {
+        "country": "SA",
+        "name": "نجران",
+        "url": "/cytotec-najran",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في نجران",
+          "سايتوتيك في نجران",
+          "أدوية إجهاض الحمل في نجران",
+          "حبوب إجهاض الحمل في نجران",
+          "حبوب سايتوتك في نجران",
+          "ميزوبروستول في نجران",
+          "Cytotec in Najran",
+          "Misoprostol in Najran"
+        ]
+      },
+      "al-baha": {
+        "country": "SA",
+        "name": "الباحة",
+        "url": "/cytotec-al-baha",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في الباحة",
+          "سايتوتيك في الباحة",
+          "أدوية إجهاض الحمل في الباحة",
+          "حبوب إجهاض الحمل في الباحة",
+          "حبوب سايتوتك في الباحة",
+          "ميزوبروستول في الباحة",
+          "Cytotec in Al Baha",
+          "Misoprostol in Al Baha"
+        ]
+      },
+      "sakaka": {
+        "country": "SA",
+        "name": "سكاكا",
+        "url": "/cytotec-sakaka",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في سكاكا",
+          "سايتوتيك في سكاكا",
+          "أدوية إجهاض الحمل في سكاكا",
+          "حبوب إجهاض الحمل في سكاكا",
+          "حبوب سايتوتك في سكاكا",
+          "ميزوبروستول في سكاكا",
+          "Cytotec in Sakaka",
+          "Misoprostol in Sakaka"
+        ]
+      },
+      "arar": {
+        "country": "SA",
+        "name": "عرعر",
+        "url": "/cytotec-arar",
+        "parentUrl": "/cytotec-saudi-arabia",
+        "keywords": [
+          "سايتوتك في عرعر",
+          "سايتوتيك في عرعر",
+          "أدوية إجهاض الحمل في عرعر",
+          "حبوب إجهاض الحمل في عرعر",
+          "حبوب سايتوتك في عرعر",
+          "ميزوبروستول في عرعر",
+          "Cytotec in Arar",
+          "Misoprostol in Arar"
+        ]
+      }
+    },
+    "country_rule": "لكل دولة خليجية صفحة وطنية مستقلة: السعودية، الإمارات، الكويت، قطر، البحرين، عُمان. المعلومات الصحية والتنظيمية محلية المصدر ولا تُنقل أحكام دولة إلى أخرى.",
+    "medical_content_policy": "تُلبّى الكلمات الحساسة في سياق التوعية الطبية والسلامة والتحقق من المصادر الرسمية فقط؛ لا تُستخدم لعرض البيع أو الأسعار أو المخزون أو التوصيل أو توجيه المستخدم إلى شراء دواء أو استخدامه ذاتيًا."
   },
   "keywords": [
     {
       "keyword": "سايتوتك في السعودية",
-      "searchIntent": "سايتوتك في السعودية",
-      "country": "SA",
+      "searchIntent": "محلي/معلوماتي وتجاري",
+      "country": "SAUDI",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "action": "صفحة الدولة"
     },
     {
       "keyword": "سايتوتك السعودية",
@@ -179,12 +515,12 @@
     },
     {
       "keyword": "Cytotec in Saudi Arabia",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "Cytotec Saudi Arabia",
@@ -197,12 +533,12 @@
     },
     {
       "keyword": "حبوب سايتوتك في السعودية",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
       "priority": "HIGH",
-      "action": "الصفحة المحورية السعودية"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب اجهاض سايتوتك",
@@ -224,21 +560,21 @@
     },
     {
       "keyword": "Misoprostol Saudi Arabia",
-      "searchIntent": "سايتوتك في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
       "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "MEDIUM",
-      "action": "الصفحة المحورية السعودية"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
-      "priority": "MEDIUM",
-      "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب الإجهاض في السعودية",
@@ -502,15 +838,6 @@
       "action": "محور ميسوبروستول"
     },
     {
-      "keyword": "سايتوتك في السعودية",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "SAUDI",
-      "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/cytotec-saudi-arabia",
-      "priority": "HIGH",
-      "action": "صفحة الدولة"
-    },
-    {
       "keyword": "سايتوتك الرياض",
       "searchIntent": "محلي/معلوماتي",
       "country": "SAUDI",
@@ -575,12 +902,12 @@
     },
     {
       "keyword": "سايتوتك في الإمارات",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك الإمارات",
@@ -593,21 +920,21 @@
     },
     {
       "keyword": "Cytotec in UAE",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "Misoprostol UAE",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك دبي",
@@ -629,12 +956,12 @@
     },
     {
       "keyword": "سايتوتك في الكويت",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك الكويت",
@@ -647,21 +974,21 @@
     },
     {
       "keyword": "Cytotec in Kuwait",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "Misoprostol Kuwait",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك الكويت صيدلية",
@@ -674,12 +1001,12 @@
     },
     {
       "keyword": "سايتوتك في البحرين",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك البحرين",
@@ -692,21 +1019,21 @@
     },
     {
       "keyword": "Cytotec in Bahrain",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "Misoprostol Bahrain",
-      "searchIntent": "محلي/معلوماتي وتجاري",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
       "priority": "HIGH",
-      "action": "صفحة الدولة"
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "سايتوتك المنامة",
@@ -764,102 +1091,102 @@
     },
     {
       "keyword": "حبوب إجهاض الحمل في السعودية",
-      "searchIntent": "معلومات طبية ونظامية عن حبوب الإجهاض في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-saudi-arabia",
-      "targetUrl": "/abortion-pills-saudi-arabia",
-      "priority": "MEDIUM",
-      "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في الإمارات",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الإمارات",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "UAE",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
       "currentUrl": "/cytotec-uae",
       "targetUrl": "/cytotec-uae",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في الكويت",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الكويت",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "KUWAIT",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
       "currentUrl": "/cytotec-kuwait",
       "targetUrl": "/cytotec-kuwait",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في البحرين",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في البحرين",
-      "searchIntent": "معلوماتي/صحي",
-      "country": "BAHRAIN",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
       "currentUrl": "/cytotec-bahrain",
       "targetUrl": "/cytotec-bahrain",
-      "priority": "MEDIUM",
-      "action": "تضمين العبارة في الصفحة التوعوية مع معلومات طبية موثوقة وتحذير من الاستخدام دون إشراف مختص؛ لا ادعاء بالتوافر أو البيع"
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في الرياض",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-riyadh",
       "targetUrl": "/cytotec-riyadh",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الرياض",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-riyadh",
       "targetUrl": "/cytotec-riyadh",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في جدة",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-jeddah",
       "targetUrl": "/cytotec-jeddah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في جدة",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-jeddah",
       "targetUrl": "/cytotec-jeddah",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في مكة",
@@ -899,147 +1226,147 @@
     },
     {
       "keyword": "حبوب إجهاض الحمل في الدمام",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-dammam",
       "targetUrl": "/cytotec-dammam",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الدمام",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-dammam",
       "targetUrl": "/cytotec-dammam",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في الخبر",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-khobar",
       "targetUrl": "/cytotec-khobar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الخبر",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-khobar",
       "targetUrl": "/cytotec-khobar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في تبوك",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-tabuk",
       "targetUrl": "/cytotec-tabuk",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في تبوك",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-tabuk",
       "targetUrl": "/cytotec-tabuk",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في حائل",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-hail",
       "targetUrl": "/cytotec-hail",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في حائل",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-hail",
       "targetUrl": "/cytotec-hail",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في نجران",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-najran",
       "targetUrl": "/cytotec-najran",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في نجران",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-najran",
       "targetUrl": "/cytotec-najran",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في الباحة",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-al-baha",
       "targetUrl": "/cytotec-al-baha",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في الباحة",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-al-baha",
       "targetUrl": "/cytotec-al-baha",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في سكاكا",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-sakaka",
       "targetUrl": "/cytotec-sakaka",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في سكاكا",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-sakaka",
       "targetUrl": "/cytotec-sakaka",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض الحمل في عرعر",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-arar",
       "targetUrl": "/cytotec-arar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "أدوية إجهاض الحمل في عرعر",
-      "searchIntent": "معلوماتي/صحي محلي",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
       "country": "SA",
       "currentUrl": "/cytotec-arar",
       "targetUrl": "/cytotec-arar",
-      "priority": "MEDIUM",
-      "action": "تغطية توعوية محلية فقط؛ تجنب ادعاءات التوافر أو البيع، وأضف مصادر صحية موثوقة"
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     },
     {
       "keyword": "حبوب إجهاض في السعودية",
@@ -1049,6 +1376,1437 @@
       "targetUrl": "/abortion-pills-saudi-arabia",
       "priority": "HIGH",
       "action": "الصفحة التوعوية الجديدة؛ مراجعة الأداء بعد الفهرسة"
+    },
+    {
+      "keyword": "سايتوتيك في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في السعودية",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-saudi-arabia",
+      "targetUrl": "/cytotec-saudi-arabia",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الإمارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الإمارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الإمارات",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "AE",
+      "currentUrl": "/cytotec-uae",
+      "targetUrl": "/cytotec-uae",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الكويت",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
+      "currentUrl": "/cytotec-kuwait",
+      "targetUrl": "/cytotec-kuwait",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الكويت",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
+      "currentUrl": "/cytotec-kuwait",
+      "targetUrl": "/cytotec-kuwait",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الكويت",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "KW",
+      "currentUrl": "/cytotec-kuwait",
+      "targetUrl": "/cytotec-kuwait",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في قطر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Qatar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol Qatar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "QA",
+      "currentUrl": "/cytotec-qatar",
+      "targetUrl": "/cytotec-qatar",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في البحرين",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
+      "currentUrl": "/cytotec-bahrain",
+      "targetUrl": "/cytotec-bahrain",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في البحرين",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
+      "currentUrl": "/cytotec-bahrain",
+      "targetUrl": "/cytotec-bahrain",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في البحرين",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "BH",
+      "currentUrl": "/cytotec-bahrain",
+      "targetUrl": "/cytotec-bahrain",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في عُمان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Oman",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol Oman",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "OM",
+      "currentUrl": "/cytotec-oman",
+      "targetUrl": "/cytotec-oman",
+      "priority": "HIGH",
+      "action": "صفحة الدولة المستقلة؛ محتوى توعوي محلي ومصادر رسمية، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الرياض",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الرياض",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الرياض",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الرياض",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Riyadh",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Riyadh",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-riyadh",
+      "targetUrl": "/cytotec-riyadh",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في جدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في جدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في جدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في جدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Jeddah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Jeddah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jeddah",
+      "targetUrl": "/cytotec-jeddah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في مكة المكرمة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Makkah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Makkah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-makkah",
+      "targetUrl": "/cytotec-makkah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في المدينة المنورة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Madinah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Madinah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-madinah",
+      "targetUrl": "/cytotec-madinah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الدمام",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الدمام",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الدمام",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الدمام",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Dammam",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Dammam",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-dammam",
+      "targetUrl": "/cytotec-dammam",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الخبر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الخبر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الخبر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الخبر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Khobar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Khobar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khobar",
+      "targetUrl": "/cytotec-khobar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الطائف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Taif",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Taif",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-taif",
+      "targetUrl": "/cytotec-taif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في تبوك",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في تبوك",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في تبوك",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في تبوك",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Tabuk",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Tabuk",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-tabuk",
+      "targetUrl": "/cytotec-tabuk",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في أبها",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Abha",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Abha",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-abha",
+      "targetUrl": "/cytotec-abha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في جازان",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Jazan",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Jazan",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-jazan",
+      "targetUrl": "/cytotec-jazan",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في بريدة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Buraydah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Buraydah",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-buraydah",
+      "targetUrl": "/cytotec-buraydah",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الأحساء",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Al Ahsa",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Al Ahsa",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-ahsa",
+      "targetUrl": "/cytotec-ahsa",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في خميس مشيط",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Khamis Mushait",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Khamis Mushait",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-khamis-mushait",
+      "targetUrl": "/cytotec-khamis-mushait",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "أدوية إجهاض الحمل في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب إجهاض الحمل في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في القطيف",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Qatif",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Qatif",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-qatif",
+      "targetUrl": "/cytotec-qatif",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في حائل",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في حائل",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في حائل",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في حائل",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Hail",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Hail",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-hail",
+      "targetUrl": "/cytotec-hail",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في نجران",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في نجران",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في نجران",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في نجران",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Najran",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Najran",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-najran",
+      "targetUrl": "/cytotec-najran",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في الباحة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في الباحة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في الباحة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في الباحة",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Al Baha",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Al Baha",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-al-baha",
+      "targetUrl": "/cytotec-al-baha",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في سكاكا",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في سكاكا",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في سكاكا",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في سكاكا",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Sakaka",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Sakaka",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-sakaka",
+      "targetUrl": "/cytotec-sakaka",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتك في عرعر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "سايتوتيك في عرعر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "حبوب سايتوتك في عرعر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "ميزوبروستول في عرعر",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Cytotec in Arar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
+    },
+    {
+      "keyword": "Misoprostol in Arar",
+      "searchIntent": "معلومات طبية وتوعوية محلية",
+      "country": "SA",
+      "currentUrl": "/cytotec-arar",
+      "targetUrl": "/cytotec-arar",
+      "priority": "HIGH",
+      "action": "صفحة المدينة المطابقة؛ معلومات صحية محلية موثقة، دون ادعاء التوفر أو البيع."
     }
   ]
 }
