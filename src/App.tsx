@@ -132,7 +132,7 @@ export function App() {
       <header className="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 text-white shadow-md">
         <div className="bg-gradient-to-r from-sky-900 via-teal-900 to-slate-900 text-slate-200 text-xs py-1.5 px-4 text-center border-b border-sky-800/40">
           <div className="max-w-7xl mx-auto flex items-center justify-between font-medium">
-            <div className="flex items-center gap-2"><span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /><span>سايتوتك في السعودية | دليل صحة المرأة الخليجية | معلومات الدواء والصرف النظامي</span></div>
+            <div className="flex items-center gap-2"><span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /><span>سايتوتك في السعودية | دليل صحة المرأة الخليجية | معلومات طبية ومصادر رسمية</span></div>
             <div className="hidden md:flex items-center gap-4 text-sky-200"><span className="flex items-center gap-1"><ShieldCheckIcon className="w-3.5 h-3.5 text-sky-400" />تثقيف واستشارات طبية متخصصة</span><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="text-amber-300 font-bold hover:underline ltr">{DOCTOR.phoneDisplay}</a></div>
           </div>
         </div>
@@ -232,7 +232,7 @@ export function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
             <div>
               <div className="flex items-center gap-3 mb-4"><img src="/%D8%AD%D8%A8%D9%88%D8%A8%20%D8%A5%D8%AC%D9%87%D8%A7%D8%B6%20%D8%A7%D9%84%D8%AD%D9%85%D9%84.png" alt="شعار موقع سايتوتك في السعودية" width={40} height={40} loading="lazy" decoding="async" className="w-10 h-10 rounded-lg shadow" /><div><span className="block text-lg font-bold text-white">سايتوتك في السعودية | دليل صحة المرأة الخليجية</span></div></div>
-              <p className="text-xs leading-relaxed text-slate-300 mb-4">منصة <strong>سايتوتك في السعودية | دليل صحة المرأة الخليجية</strong> للمعلومات الطبية حول سايتوتك والميزوبروستول، والتحقق من قنوات الصرف المرخصة وفق الأنظمة.</p>
+              <p className="text-xs leading-relaxed text-slate-300 mb-4">منصة <strong>سايتوتك في السعودية | دليل صحة المرأة الخليجية</strong> للمعلومات الطبية حول سايتوتك والميزوبروستول وصحة المرأة، مع الإحالة إلى المصادر الصحية والتنظيمية الرسمية.</p>
               <div className="space-y-2 text-xs text-slate-300"><p className="flex items-center gap-2"><PhoneIcon className="w-4 h-4 text-emerald-400 shrink-0" /><span className="dir-ltr font-bold text-emerald-300">{DOCTOR.phoneDisplay}</span></p><p className="flex items-center gap-2"><MapPinIcon className="w-4 h-4 text-sky-400 shrink-0" /><span>المملكة العربية السعودية (السوق الأساسي)</span></p><p className="flex items-center gap-2"><ShieldCheckIcon className="w-4 h-4 text-sky-400 shrink-0" /><span>تثقيف واستشارات طبية متخصصة</span></p></div>
             </div>
 
