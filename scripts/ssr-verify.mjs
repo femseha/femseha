@@ -102,6 +102,8 @@ const qatarPage = renderRoute('/cytotec-qatar');
 checks.push(['صفحة قطر تعرض عنوانها الوطني المستقل', qatarPage.includes('معلومات سايتوتك وميزوبروستول في قطر')]);
 const omanPage = renderRoute('/cytotec-oman');
 checks.push(['صفحة عُمان تعرض عنوانها الوطني المستقل', omanPage.includes('معلومات سايتوتك وميزوبروستول في عُمان')]);
+const riyadhPage = renderRoute('/cytotec-riyadh');
+checks.push(['صفحة المدينة تعرض H1 وH2 وH3 وH4', riyadhPage.includes('<h1') && riyadhPage.includes('<h2') && riyadhPage.includes('<h3') && riyadhPage.includes('<h4')]);
 
 const doctor = renderRoute('/doctor');
 checks.push(['صفحة الطبيب تعرض الاسم', doctor.includes('د. هيثم الخطيب')]);
