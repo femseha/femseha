@@ -4,7 +4,7 @@ export type GulfCoverageRegion = {
 };
 
 export type GulfCoverageCountry = {
-  key: 'saudi' | 'uae' | 'kuwait' | 'bahrain';
+  key: 'saudi' | 'uae' | 'kuwait' | 'qatar' | 'bahrain' | 'oman';
   label: string;
   intro: string;
   regions: GulfCoverageRegion[];
@@ -69,15 +69,33 @@ export const GULF_COVERAGE: GulfCoverageCountry[] = [
       { name: 'المحافظة الجنوبية', places: ['الرفاع', 'عوالي', 'الزلاق', 'الصخير', 'جو', 'عسكر'] }
     ]
   }
+  {
+    key: 'qatar',
+    label: 'دولة قطر',
+    intro: 'تغطي هذه الصفحة دولة قطر ومناطقها البلدية الرئيسية. تُراجع المعلومات الصحية والخدمات والطوارئ من وزارة الصحة العامة والجهات القطرية المختصة، ولا تُستنتج من أنظمة دولة خليجية أخرى.',
+    regions: [
+      { name: 'بلديات قطر', places: ['الدوحة', 'الريان', 'الوكرة', 'الخور والذخيرة', 'أم صلال', 'الضعاين', 'الشمال', 'الشحانية', 'مسيعيد'] }
+    ]
+  },
+  {
+    key: 'oman',
+    label: 'سلطنة عُمان',
+    intro: 'تغطي هذه الصفحة محافظات سلطنة عُمان، مع الإحالة إلى وزارة الصحة العُمانية والمركز الوطني لصحة المرأة والطفل. لا يعني ذكر محافظة أو مدينة وجود خدمة أو دواء بعينه.',
+    regions: [
+      { name: 'محافظات سلطنة عُمان', places: ['مسقط', 'ظفار', 'مسندم', 'البريمي', 'الداخلية', 'شمال الباطنة', 'جنوب الباطنة', 'شمال الشرقية', 'جنوب الشرقية', 'الوسطى', 'الظاهرة'] }
+    ]
+  },
 ];
 
 export function coverageForPath(path: string): GulfCoverageCountry | null {
-  if (path === '/cytotec-saudi-arabia' || path.startsWith('/cytotec-') && [
+  if (path === '/cytotec-saudi-arabia' || [
     'riyadh', 'jeddah', 'makkah', 'madinah', 'dammam', 'khobar', 'taif', 'tabuk',
-    'abha', 'jazan', 'buraydah', 'ahsa', 'khamis-mushait', 'qatif'
+    'abha', 'jazan', 'buraydah', 'ahsa', 'khamis-mushait', 'qatif', 'hail', 'najran', 'al-baha', 'sakaka', 'arar'
   ].some((slug) => path === `/cytotec-${slug}`)) return GULF_COVERAGE.find((x) => x.key === 'saudi') || null;
   if (path === '/cytotec-uae') return GULF_COVERAGE.find((x) => x.key === 'uae') || null;
   if (path === '/cytotec-kuwait') return GULF_COVERAGE.find((x) => x.key === 'kuwait') || null;
+  if (path === '/cytotec-qatar') return GULF_COVERAGE.find((x) => x.key === 'qatar') || null;
   if (path === '/cytotec-bahrain') return GULF_COVERAGE.find((x) => x.key === 'bahrain') || null;
+  if (path === '/cytotec-oman') return GULF_COVERAGE.find((x) => x.key === 'oman') || null;
   return null;
 }
