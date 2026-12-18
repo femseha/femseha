@@ -68,7 +68,7 @@ function cityPage(slug: string, name: string, spelling: string): ClusterPageData
     description: `دليل توعوي محلي عن سايتوتك وميزوبروستول في ${name}، يشرح المصطلحات الدوائية ومعلومات أدوية الإجهاض ومخاطرها ومصادر الرعاية الصحية الموثوقة.`,
     h1: `معلومات سايتوتك وميزوبروستول في ${name}`,
     intro: `مرجع توعوي للباحثات عن معلومات سايتوتك أو سايتوتيك أو ميزوبروستول في ${name}. يوضح الفرق بين الاسم التجاري والمادة الفعالة، وحدود المعلومات المحلية، وأهمية التقييم الطبي والمصادر الصحية الرسمية. لا يؤكد توافر دواء ولا يقدم وصفة أو تعليمات استخدام ذاتي.`,
-    keywords: [name, ...(cityKeywordAliases[slug] || [])].flatMap((localName) => [`سايتوتك في ${localName}`, `سايتوتيك في ${localName}`, `حبوب سايتوتك في ${localName}`, `أدوية إجهاض الحمل في ${localName}`, `حبوب إجهاض الحمل في ${localName}`, `ميزوبروستول في ${localName}`]).concat([`Cytotec in ${spelling}`, `Misoprostol in ${spelling}`]),
+    keywords: [name, ...(cityKeywordAliases[slug] || [])].flatMap((localName) => [`سايتوتك في ${localName}`, `سايتوتيك في ${localName}`, `سايتوتك ${localName}`, `سايتوتيك ${localName}`, `حبوب سايتوتك في ${localName}`, `أدوية إجهاض الحمل في ${localName}`, `حبوب إجهاض الحمل في ${localName}`, `ميزوبروستول في ${localName}`]).concat([`Cytotec in ${spelling}`, `Misoprostol in ${spelling}`]),
     breadcrumb: ['سايتوتك في السعودية', name],
     commercial: false,
     sections: [
