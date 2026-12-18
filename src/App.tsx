@@ -151,7 +151,7 @@ export function App() {
                 {topicsOpen && <div onMouseLeave={() => setTopicsOpen(false)} className="absolute top-full right-0 w-72 bg-slate-900 border border-slate-800 rounded-xl shadow-2xl py-3 px-2 grid grid-cols-1 gap-1 z-50 animate-in fade-in duration-200">{TOPIC_LINKS.map((item) => <Link key={item.href + item.name} to={item.href} onClick={closeMenus} className="px-3 py-2 text-xs font-semibold text-slate-200 hover:bg-sky-950 hover:text-sky-300 rounded-lg transition-colors flex items-center justify-between"><span>{item.name}</span><span className="text-slate-600 text-[10px]">←</span></Link>)}</div>}
               </div>
               <NavLink to="/cytotec-saudi-arabia" className="text-slate-200 hover:text-sky-400 transition-colors">دليل سايتوتك</NavLink>
-              <NavLink to="/pharmacies" className="text-slate-200 hover:text-sky-400 transition-colors">الصيدليات المرخصة</NavLink>
+              <NavLink to="/misoprostol" className="text-slate-200 hover:text-sky-400 transition-colors">معلومات الأدوية</NavLink>
               <NavLink to="/articles" className="text-slate-200 hover:text-sky-400 transition-colors">المقالات الطبية</NavLink>
               <NavLink to="/طريقة-حساب-عمر-الحمل" className="text-slate-200 hover:text-sky-400 transition-colors">حاسبة عمر الحمل</NavLink>
               <NavLink to="/consultation" className="text-slate-200 hover:text-sky-400 transition-colors">اتصل بنا</NavLink>
@@ -166,7 +166,7 @@ export function App() {
           <Link to="/" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">الرئيسية</Link>
           <Link to="/doctor" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">عن دكتور هيثم الخطيب</Link>
           <Link to="/cytotec-saudi-arabia" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">دليل سايتوتك في السعودية</Link>
-          <Link to="/pharmacies" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">الصيدليات المرخصة</Link>
+          <Link to="/misoprostol" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">معلومات الأدوية</Link>
           <Link to="/articles" onClick={closeMenus} className="block py-2 text-slate-200 hover:text-sky-400 font-semibold text-base">المقالات الطبية</Link>
           <Link to="/طريقة-حساب-عمر-الحمل" onClick={closeMenus} className="block py-2 text-sky-300 hover:text-sky-200 font-bold text-base">طريقة حساب عمر الحمل</Link>
           <div className="pt-2 pb-1 border-t border-slate-800"><p className="text-xs font-bold text-sky-400 mb-2">أقسام التوعية والصحة:</p><div className="grid grid-cols-2 gap-2 text-xs">{TOPIC_LINKS.map((item) => <Link key={item.href + item.name} to={item.href} onClick={closeMenus} className="p-2 bg-slate-900 rounded text-slate-300 hover:text-sky-300">{item.name}</Link>)}</div></div>
@@ -184,10 +184,10 @@ export function App() {
           <Route path="/cytotec-saudi-arabia" element={<ClusterPage />} />
           <Route path="/abortion-pills-saudi-arabia" element={<ClusterPage />} />
           <Route path="/misoprostol" element={<ClusterPage />} />
-          <Route path="/products" element={<ClusterPage />} />
-          <Route path="/order" element={<ClusterPage />} />
-          <Route path="/delivery" element={<ClusterPage />} />
-          <Route path="/pharmacies" element={<ClusterPage />} />
+          <Route path="/products" element={<Navigate replace to="/cytotec-saudi-arabia" />} />
+          <Route path="/order" element={<Navigate replace to="/cytotec-saudi-arabia" />} />
+          <Route path="/delivery" element={<Navigate replace to="/cytotec-saudi-arabia" />} />
+          <Route path="/pharmacies" element={<Navigate replace to="/cytotec-saudi-arabia" />} />
           <Route path="/cytotec-uae" element={<ClusterPage />} />
           <Route path="/cytotec-kuwait" element={<ClusterPage />} />
           <Route path="/cytotec-bahrain" element={<ClusterPage />} />
