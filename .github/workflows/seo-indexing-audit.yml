@@ -28,6 +28,8 @@ jobs:
         run: npm ci
 
       - name: Production dependency audit
+        id: dependency_audit
+        continue-on-error: true
         run: npm audit --omit=dev --audit-level=high
 
       - name: Typecheck
@@ -44,5 +46,13 @@ jobs:
 
       - name: Production build
         run: npm run build
+
+      - name: Enforce production dependency audit result
+        if: always()
+        run: |
+          if [ "${{ steps.dependency_audit.outcome }}" != "success" ]; then
+            echo "::error::Production dependency audit failed. Resolve the reported vulnerabilities before merging."
+            exit 1
+          fi
 
       # Rerun after dependency lock synchronization so npm ci uses the committed lockfile.
