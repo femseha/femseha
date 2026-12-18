@@ -98,6 +98,10 @@ checks.push(['صفحة السعودية المحورية تعرض العنوان
 checks.push(['الصفحة المحورية تعرض تنبيه السلامة الطبية', article.includes('المحتوى الطبي للتثقيف العام')]);
 checks.push(['الصفحة المحورية تعرض الاستشارات', article.includes('الاستشارات الطبية')]);
 checks.push(['الصفحة المحورية تعرض الروابط الداخلية', article.includes('استكشف المحاور المرتبطة')]);
+const qatarPage = renderRoute('/cytotec-qatar');
+checks.push(['صفحة قطر تعرض عنوانها الوطني المستقل', qatarPage.includes('معلومات سايتوتك وميزوبروستول في قطر')]);
+const omanPage = renderRoute('/cytotec-oman');
+checks.push(['صفحة عُمان تعرض عنوانها الوطني المستقل', omanPage.includes('معلومات سايتوتك وميزوبروستول في عُمان')]);
 
 const doctor = renderRoute('/doctor');
 checks.push(['صفحة الطبيب تعرض الاسم', doctor.includes('د. هيثم الخطيب')]);
