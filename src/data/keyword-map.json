@@ -1,10 +1,112 @@
 {
   "meta": {
-    "version": 7,
+    "version": 8,
     "updatedAt": "2026-12-18",
     "purpose": "خريطة ملكية الكلمات والروابط الأساسية لصفحات السعودية ودول الخليج والمدن السعودية. لا تُنسب أحجام بحث دون بيانات موثقة من Search Console أو أداة كلمات مفتاحية.",
     "rule": "لكل نية جغرافية رئيسية صفحة مالكة واحدة. المرادفات العربية والإنجليزية والتهجئات البديلة تُخدم داخل الصفحة نفسها. الصفحات معلوماتية وصحية؛ لا ادعاءات بيع أو توفر أو توصيل ولا تعليمات استخدام ذاتي.",
-    "changeNote": "توسيع صيغ البحث العربية بالهمزات وبدونها لكل دولة ومدينة، وإضافة جميع روابط الدول والمدن إلى الصفحة الرئيسية، مع استبعاد المسارات التجارية القديمة من الاستهداف والفهرسة."
+    "changeNote": "استبعاد 20 استعلامًا تجاريًا قديمًا من خريطة الاستهداف، وتوسيع الصيغ العربية للمدن والدول، وربط جميع الصفحات الجغرافية من الصفحة الرئيسية.",
+    "excludedLegacyCommercialQueries": [
+      {
+        "keyword": "منتجات سايتوتك",
+        "formerUrl": "/products",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "سايتوتك للبيع في السعودية",
+        "formerUrl": "/products",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "الاستفسار عن سايتوتك",
+        "formerUrl": "/products",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توافر سايتوتك",
+        "formerUrl": "/products",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "طلب سايتوتك",
+        "formerUrl": "/order",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "كيفية طلب سايتوتك",
+        "formerUrl": "/order",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "شراء سايتوتك في السعودية",
+        "formerUrl": "/order",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "سايتوتك واتساب",
+        "formerUrl": "/order",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "طلب ميسوبروستول",
+        "formerUrl": "/order",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل سايتوتك في السعودية",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل سايتوتك الرياض",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل سايتوتك جدة",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل سايتوتك مكة",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل سايتوتك الدمام",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "توصيل ميسوبروستول",
+        "formerUrl": "/delivery",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "صيدليات سايتوتك",
+        "formerUrl": "/pharmacies",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "سايتوتك من الصيدلية",
+        "formerUrl": "/pharmacies",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "سايتوتك النهدي",
+        "formerUrl": "/pharmacies",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "سايتوتك السعودية صيدلية",
+        "formerUrl": "/pharmacies",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      },
+      {
+        "keyword": "ميسوبروستول صيدلية السعودية",
+        "formerUrl": "/pharmacies",
+        "reason": "استعلام تجاري مستبعد؛ الموقع توعوي ولا يبيع أو يعلن التوفر أو التوصيل."
+      }
+    ]
   },
   "clusters": {
     "saudi_pillar": {
@@ -786,186 +888,6 @@
       "targetUrl": "/abortion-pills-saudi-arabia",
       "priority": "MEDIUM",
       "action": "الصفحة التوعوية الجديدة؛ currentUrl يحتفظ بالمسار السابق للمقارنة"
-    },
-    {
-      "keyword": "منتجات سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "سايتوتك للبيع في السعودية",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "الاستفسار عن سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "توافر سايتوتك",
-      "searchIntent": "تجاري/استفسار",
-      "country": "SA",
-      "currentUrl": "/products",
-      "targetUrl": "/products",
-      "priority": "HIGH",
-      "action": "صفحة المنتجات"
-    },
-    {
-      "keyword": "طلب سايتوتك",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "كيفية طلب سايتوتك",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "شراء سايتوتك في السعودية",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "سايتوتك واتساب",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "طلب ميسوبروستول",
-      "searchIntent": "تجاري/طلب",
-      "country": "SA",
-      "currentUrl": "/order",
-      "targetUrl": "/order",
-      "priority": "HIGH",
-      "action": "صفحة الطلب"
-    },
-    {
-      "keyword": "توصيل سايتوتك في السعودية",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك الرياض",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك جدة",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك مكة",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل سايتوتك الدمام",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "توصيل ميسوبروستول",
-      "searchIntent": "تجاري/توصيل",
-      "country": "SA",
-      "currentUrl": "/delivery",
-      "targetUrl": "/delivery",
-      "priority": "HIGH",
-      "action": "صفحة التوصيل"
-    },
-    {
-      "keyword": "صيدليات سايتوتك",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك من الصيدلية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك النهدي",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "سايتوتك السعودية صيدلية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
-    },
-    {
-      "keyword": "ميسوبروستول صيدلية السعودية",
-      "searchIntent": "تجاري/صيدليات",
-      "country": "SA",
-      "currentUrl": "/pharmacies",
-      "targetUrl": "/pharmacies",
-      "priority": "HIGH",
-      "action": "صفحة الصيدليات"
     },
     {
       "keyword": "ميسوبروستول",
