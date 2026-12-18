@@ -29,8 +29,16 @@ const CATEGORY_LINKS = {
 
 
 const CITIES = [
-  ['الرياض','/cytotec-riyadh'],['جدة','/cytotec-jeddah'],['مكة المكرمة','/cytotec-makkah'],['المدينة المنورة','/cytotec-madinah'],['الدمام','/cytotec-dammam'],['الخبر','/cytotec-khobar'],
-  ['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],['أبها','/cytotec-abha'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],['خميس مشيط','/cytotec-khamis-mushait'],
+  ['الرياض','/cytotec-riyadh'],['جدة','/cytotec-jeddah'],['مكة المكرمة','/cytotec-makkah'],['المدينة المنورة','/cytotec-madinah'],
+  ['الدمام','/cytotec-dammam'],['الخبر','/cytotec-khobar'],['الطائف','/cytotec-taif'],['تبوك','/cytotec-tabuk'],
+  ['أبها','/cytotec-abha'],['جازان','/cytotec-jazan'],['بريدة','/cytotec-buraydah'],['الأحساء','/cytotec-ahsa'],
+  ['خميس مشيط','/cytotec-khamis-mushait'],['القطيف','/cytotec-qatif'],['حائل','/cytotec-hail'],['نجران','/cytotec-najran'],
+  ['الباحة','/cytotec-al-baha'],['سكاكا','/cytotec-sakaka'],['عرعر','/cytotec-arar'],
+];
+
+const GULF_COUNTRIES = [
+  ['السعودية','/cytotec-saudi-arabia'],['الإمارات','/cytotec-uae'],['الكويت','/cytotec-kuwait'],
+  ['قطر','/cytotec-qatar'],['البحرين','/cytotec-bahrain'],['عُمان','/cytotec-oman'],
 ];
 
 const FAQS = [
@@ -56,7 +64,7 @@ export default function HomePage() {
   useSeo({
     title: 'سايتوتك في السعودية | دليل صحة المرأة الخليجية',
     description:
-      'سايتوتك (Cytotec) يحتوي على المادة الفعالة ميزوبروستول (Misoprostol)، وهي مادة اصطناعية مشابهة للبروستاغلاندين. استُخدم سايتوتك أساسًا لعلاج قرحة المعدة، ويُستخدم الميزوبروستول في بعض الحالات الطبية المتعلقة بإنهاء الحمل، أحيانًا مع الميفيبريستون، ويستلزم ذلك إشرافًا طبيًا لتقييم المخاطر وتجنب الاستخدام الذاتي.',
+      'دليل توعوي عن سايتوتك (Cytotec) وميزوبروستول (Misoprostol) وصحة المرأة في السعودية ودول الخليج: الإمارات والكويت وقطر والبحرين وعُمان، مع معلومات طبية ومصادر رسمية وتحذيرات السلامة.',
     canonicalPath: '/',
     jsonLd: [websiteJsonLd(), organizationJsonLd(), doctorJsonLd()]
   });
@@ -324,6 +332,18 @@ export default function HomePage() {
             <li className="flex items-start gap-2"><ExternalLinkIcon className="w-3.5 h-3.5 text-sky-400 shrink-0 mt-0.5" /><div><a href="https://www.sfda.gov.sa/" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">الهيئة العامة للغذاء والدواء</a><p className="text-slate-600 text-[11px] mt-0.5 leading-snug">مرجع تنظيمي وسلامة دوائية رسمي.</p></div></li>
             <li className="flex items-start gap-2"><ExternalLinkIcon className="w-3.5 h-3.5 text-sky-400 shrink-0 mt-0.5" /><div><a href="https://www.who.int/" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">منظمة الصحة العالمية</a><p className="text-slate-600 text-[11px] mt-0.5 leading-snug">إرشادات ومراجع دولية في الصحة الإنجابية والرعاية الصحية.</p></div></li>
           </ul>
+        </div>
+      </section>
+
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4" aria-labelledby="gulf-country-guides">
+        <div className="bg-white border border-sky-200 rounded-2xl p-7 shadow-sm">
+          <h2 id="gulf-country-guides" className="text-2xl font-black text-slate-900">أدلة صحة المرأة في دول الخليج</h2>
+          <p className="mt-2 text-sm leading-7 text-slate-600">اختاري الدولة لقراءة معلومات صحية ودوائية مرتبطة بمصادرها المحلية. لكل دولة صفحة مستقلة؛ ولا تُنقل الأنظمة أو الإرشادات من بلد إلى آخر.</p>
+          <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+            {GULF_COUNTRIES.map(([country, href]) => (
+              <Link key={href} to={href} className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-center font-bold text-sky-800 hover:border-sky-400 hover:bg-sky-50">{country}</Link>
+            ))}
+          </div>
         </div>
       </section>
 
