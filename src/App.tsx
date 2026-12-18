@@ -62,6 +62,11 @@ const TOPIC_LINKS = [
   { name: 'طريقة حساب عمر الحمل', href: '/طريقة-حساب-عمر-الحمل' },
   { name: 'تأخر وانقطاع الدورة', href: '/articles/delayed-period-causes-besides-pregnancy' },
   { name: 'سايتوتك في السعودية', href: '/cytotec-saudi-arabia' },
+  { name: 'سايتوتك في الإمارات', href: '/cytotec-uae' },
+  { name: 'سايتوتك في الكويت', href: '/cytotec-kuwait' },
+  { name: 'سايتوتك في قطر', href: '/cytotec-qatar' },
+  { name: 'سايتوتك في البحرين', href: '/cytotec-bahrain' },
+  { name: 'سايتوتك في عُمان', href: '/cytotec-oman' },
   { name: 'معلومات ميسوبروستول', href: '/misoprostol' },
   { name: 'سلامة الإجهاض الدوائي', href: '/articles/danger-signs-after-medical-abortion-saudi' },
   { name: 'الحمل خارج الرحم', href: '/articles/ectopic-pregnancy-abortion-medicines-saudi' },
@@ -89,6 +94,11 @@ const FOOTER_TOPIC_LINKS = [
   { label: 'الحمل خارج الرحم', href: '/articles/ectopic-pregnancy-abortion-medicines-saudi' },
   { label: 'دليل السلامة والطوارئ', href: '/articles/pregnancy-danger-signs-emergency' },
   { label: 'الأسئلة الشائعة', href: '/articles' },
+  { label: 'دليل الإمارات', href: '/cytotec-uae' },
+  { label: 'دليل الكويت', href: '/cytotec-kuwait' },
+  { label: 'دليل قطر', href: '/cytotec-qatar' },
+  { label: 'دليل البحرين', href: '/cytotec-bahrain' },
+  { label: 'دليل عُمان', href: '/cytotec-oman' },
   { label: 'اتصل بنا', href: '/consultation' },
   { label: 'إخلاء المسؤولية الطبية', href: '/medical-disclaimer' },
   { label: 'سياسة الخصوصية', href: '/privacy' },
@@ -181,6 +191,8 @@ export function App() {
           <Route path="/cytotec-uae" element={<ClusterPage />} />
           <Route path="/cytotec-kuwait" element={<ClusterPage />} />
           <Route path="/cytotec-bahrain" element={<ClusterPage />} />
+          <Route path="/cytotec-qatar" element={<ClusterPage />} />
+          <Route path="/cytotec-oman" element={<ClusterPage />} />
           <Route path="/cytotec-riyadh" element={<ClusterPage />} />
           <Route path="/cytotec-jeddah" element={<ClusterPage />} />
           <Route path="/cytotec-makkah" element={<ClusterPage />} />
