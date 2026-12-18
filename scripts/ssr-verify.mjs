@@ -34,6 +34,8 @@ const ROUTES = [
   '/cytotec-uae',
   '/cytotec-kuwait',
   '/cytotec-bahrain',
+  '/cytotec-qatar',
+  '/cytotec-oman',
   '/cytotec-riyadh',
   '/cytotec-jeddah',
   '/cytotec-makkah',
