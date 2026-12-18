@@ -104,6 +104,17 @@ const omanPage = renderRoute('/cytotec-oman');
 checks.push(['صفحة عُمان تعرض عنوانها الوطني المستقل', omanPage.includes('معلومات سايتوتك وميزوبروستول في عُمان')]);
 const riyadhPage = renderRoute('/cytotec-riyadh');
 checks.push(['صفحة المدينة تعرض H1 وH2 وH3 وH4', riyadhPage.includes('<h1') && riyadhPage.includes('<h2') && riyadhPage.includes('<h3') && riyadhPage.includes('<h4')]);
+for (const [countryPath, countryName] of [
+  ['/cytotec-saudi-arabia', 'السعودية'],
+  ['/cytotec-uae', 'الإمارات'],
+  ['/cytotec-kuwait', 'الكويت'],
+  ['/cytotec-qatar', 'قطر'],
+  ['/cytotec-bahrain', 'البحرين'],
+  ['/cytotec-oman', 'عُمان']
+]) {
+  const countryHtml = renderRoute(countryPath);
+  checks.push([`صفحة ${countryName} تحتوي H1 وH2 وH3 وH4`, ['<h1', '<h2', '<h3', '<h4'].every((tag) => countryHtml.includes(tag))]);
+}
 
 const doctor = renderRoute('/doctor');
 checks.push(['صفحة الطبيب تعرض الاسم', doctor.includes('د. هيثم الخطيب')]);
