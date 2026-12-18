@@ -1,4 +1,13 @@
 # FemSeha legacy indexed URLs -> current canonical destinations
+# Retired commercial-intent URLs now resolve to the non-commercial Saudi medical guide
+/products /cytotec-saudi-arabia 301
+/products/ /cytotec-saudi-arabia 301
+/order /cytotec-saudi-arabia 301
+/order/ /cytotec-saudi-arabia 301
+/delivery /cytotec-saudi-arabia 301
+/delivery/ /cytotec-saudi-arabia 301
+/pharmacies /cytotec-saudi-arabia 301
+/pharmacies/ /cytotec-saudi-arabia 301
 /contact /consultation 301
 /about /doctor 301
 /womens-health https://femseha.com/articles 301
