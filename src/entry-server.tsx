@@ -5,7 +5,7 @@ import App from './App';
 import { SITE, DOCTOR } from './data/site';
 import { CLUSTER_PAGES } from './data/cluster-pages';
 import { getArticleBySlug } from './data/articles';
-import { articleJsonLd, articleSeoImage, breadcrumbJsonLd, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
+import { articleJsonLd, articleSeoImage, breadcrumbJsonLd, canonicalPageUrl, doctorJsonLd, organizationJsonLd, websiteJsonLd } from './lib/seo';
 
 export type RenderResult = {
   html: string;
@@ -27,7 +27,7 @@ export function render(url: string): RenderResult {
 
   let title = SITE.title;
   let description = SITE.description;
-  let canonical = url === '/' ? SITE.url : `${SITE.url}${url.replace(/\/$/, '')}`;
+  let canonical = canonicalPageUrl(url);
   let type = 'website';
   let image: string | undefined;
   let jsonLd: object[] = [websiteJsonLd()];

@@ -17,6 +17,14 @@ export interface SeoProps {
 
 const cleanBrand = (value?: string) => value || "";
 
+export function canonicalPageUrl(path: string): string {
+  const base = new URL(SITE.url);
+  const parsed = new URL(path, base);
+  if (parsed.origin !== base.origin) throw new Error("Canonical URL must belong to the site origin.");
+  const pathname = parsed.pathname === "/" ? "/" : `${parsed.pathname.replace(/\/+$/, "")}/`;
+  return `${base.origin}${pathname}`;
+}
+
 function upsertMeta(attr: "name" | "property", key: string, content: string) {
   let el = document.querySelector(`meta[${attr}="${key}"]`) as HTMLMetaElement | null;
   if (!el) {
@@ -41,7 +49,7 @@ export function useSeo(props: SeoProps = {}) {
   const { title, description, canonicalPath, canonicalUrl, jsonLd, keywords, image, type, robots, noCanonical } = props;
 
   useEffect(() => {
-    const url = canonicalUrl || (canonicalPath ? `${SITE.url}${canonicalPath}` : SITE.url);
+    const url = canonicalUrl ? canonicalPageUrl(canonicalUrl) : canonicalPageUrl(canonicalPath || "/");
     const safeTitle = cleanBrand(title || SITE.title);
     const safeDescription = cleanBrand(description || SITE.description);
     const ogImage = image || `${SITE.url}/banner.webp`;
@@ -126,7 +134,7 @@ export function breadcrumbJsonLd(crumbs: { name: string; href: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      item: `${SITE.url}${c.href}`
+      item: canonicalPageUrl(c.href)
     }))
   };
 }
@@ -162,7 +170,7 @@ export function articleJsonLd(article?: {
 }) {
   if (!article) return {};
 
-  const articleUrl = `${SITE.url}/articles/${article.slug || ""}`;
+  const articleUrl = canonicalPageUrl(`/articles/${article.slug || ""}`);
   const keyword = cleanBrand(article.primaryKeyword);
   const image = articleSeoImage(article);
   const keywords = [article.primaryKeyword, ...(article.secondaryKeywords || [])].filter(Boolean).join(", ");

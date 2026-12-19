@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { useSeo, breadcrumbJsonLd } from '../lib/seo';
+import { useSeo, breadcrumbJsonLd, canonicalPageUrl } from '../lib/seo';
 import { DOCTOR, WHATSAPP_LINK, SITE } from '../data/site';
 import { CLUSTER_PAGES, type ClusterPageData } from '../data/cluster-pages';
 import { coverageForPath } from '../data/gulf-coverage';
@@ -36,8 +36,8 @@ export default function ClusterPage() {
       ...(page.image ? [{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        '@id': `${SITE.url}${page.path}#webpage`,
-        url: `${SITE.url}${page.path}`,
+        '@id': `${canonicalPageUrl(page.path)}#webpage`,
+        url: canonicalPageUrl(page.path),
         primaryImageOfPage: new URL(page.image, SITE.url).href
       }] : []),
       ...(page.path === '/abortion-pills-saudi-arabia' ? [{
@@ -46,7 +46,7 @@ export default function ClusterPage() {
         headline: page.h1,
         description: page.description,
         inLanguage: 'ar',
-        mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.url}${page.path}` },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalPageUrl(page.path) },
         author: { '@type': 'Organization', name: SITE.name },
         publisher: { '@type': 'Organization', name: SITE.name }
       }] : []),
