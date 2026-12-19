@@ -31,7 +31,7 @@ section("قواعد sitemap");
 const locs = [...committedXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 const locSet = new Set(locs);
 if (locs.length !== locSet.size) err("sitemap: URLs مكررة");
-const canonicalPath = (route) => route === "/" ? "/" : `${route.replace(/\\/+$/, "")}/`;
+const canonicalPath = (route) => route === "/" ? "/" : `${route.replace(/\/+$/, "")}/`;
 const expectedUrls = new Set(indexableRoutes.map((r) => `${SITE_URL}${canonicalPath(r)}`));
 for (const u of expectedUrls) if (!locSet.has(u)) err(`sitemap: URL مفقود: ${u}`);
 for (const u of locSet) if (!expectedUrls.has(u)) err(`sitemap: URL غير معروف: ${u}`);
