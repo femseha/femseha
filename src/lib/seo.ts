@@ -37,11 +37,17 @@ function upsertCanonical(url: string) {
   el.setAttribute("href", url);
 }
 
+function normalizeCanonicalPath(path: string) {
+  const withLeadingSlash = path.startsWith("/") ? path : `/${path}`;
+  if (withLeadingSlash === "/") return "/";
+  return `${withLeadingSlash.replace(/\/+$/, "")}/`;
+}
+
 export function useSeo(props: SeoProps = {}) {
   const { title, description, canonicalPath, canonicalUrl, jsonLd, keywords, image, type, robots, noCanonical } = props;
 
   useEffect(() => {
-    const url = canonicalUrl || (canonicalPath ? `${SITE.url}${canonicalPath}` : SITE.url);
+    const url = canonicalUrl || (canonicalPath ? `${SITE.url}${normalizeCanonicalPath(canonicalPath)}` : SITE.url);
     const safeTitle = cleanBrand(title || SITE.title);
     const safeDescription = cleanBrand(description || SITE.description);
     const ogImage = image || `${SITE.url}/banner.webp`;
