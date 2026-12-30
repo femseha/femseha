@@ -110,7 +110,12 @@ export function loadArticles() {
 
 function latestContentDate(articles) { return articles.reduce((max, a) => (a.modifiedDate || a.publishDate) > max ? (a.modifiedDate || a.publishDate) : max, articles[0] ? articles[0].publishDate : ""); }
 function articleLastmod(article) { return article.modifiedDate || article.publishDate; }
-function canonicalSitemapUrl(siteUrl, routePath) {\n  const normalizedPath = routePath === "/" ? "/" : `${routePath.replace(/\\/+$/, "")}/`;\n  return `${siteUrl}${normalizedPath}`;\n}\n\nfunction urlBlock({ loc, lastmod, changefreq, priority }) { return ["  <url>", `    <loc>${escapeXml(loc)}</loc>`, ...(lastmod ? [`    <lastmod>${escapeXml(lastmod)}</lastmod>`] : []), `    <changefreq>${changefreq}</changefreq>`, `    <priority>${priority}</priority>`, "  </url>"].join("\\n"); }
+function canonicalSitemapUrl(siteUrl, routePath) {
+  const normalizedPath = routePath === "/" ? "/" : `${routePath.replace(/\\/+$/, "")}/`;
+  return `${siteUrl}${normalizedPath}`;
+}
+
+function urlBlock({ loc, lastmod, changefreq, priority }) { return ["  <url>", `    <loc>${escapeXml(loc)}</loc>`, ...(lastmod ? [`    <lastmod>${escapeXml(lastmod)}</lastmod>`] : []), `    <changefreq>${changefreq}</changefreq>`, `    <priority>${priority}</priority>`, "  </url>"].join("\n"); }
 
 export function buildSitemapXml(articles, siteUrl = readSiteUrl()) {
   const contentDate = latestContentDate(articles);
