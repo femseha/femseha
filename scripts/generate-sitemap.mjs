@@ -111,7 +111,7 @@ export function loadArticles() {
 function latestContentDate(articles) { return articles.reduce((max, a) => (a.modifiedDate || a.publishDate) > max ? (a.modifiedDate || a.publishDate) : max, articles[0] ? articles[0].publishDate : ""); }
 function articleLastmod(article) { return article.modifiedDate || article.publishDate; }
 function canonicalSitemapUrl(siteUrl, routePath) {
-  const normalizedPath = routePath === "/" ? "/" : `${routePath.replace(/\\/+$/, "")}/`;
+  const normalizedPath = routePath === "/" ? "/" : `${routePath.replace(/\/+$/, "")}/`;
   return `${siteUrl}${normalizedPath}`;
 }
 
