@@ -27,7 +27,8 @@ export function render(url: string): RenderResult {
 
   let title = SITE.title;
   let description = SITE.description;
-  let canonical = url === '/' ? SITE.url : `${SITE.url}${url.replace(/\/$/, '')}`;
+  const canonicalPath = url === '/' ? '/' : `/${url.replace(/^\/+|\/+$/g, '')}/`;
+  let canonical = `${SITE.url}${canonicalPath}`;
   let type = 'website';
   let image: string | undefined;
   let jsonLd: object[] = [websiteJsonLd()];
@@ -65,7 +66,14 @@ export function render(url: string): RenderResult {
       websiteJsonLd(),
       breadcrumbJsonLd([
         { name: 'الرئيسية', href: '/' },
-        ...(clusterPage.breadcrumb || []).map((name) => ({ name, href: clusterPage.path }))
+        ...(clusterPage.breadcrumb || []).map((name, index) => ({
+          name,
+          href: clusterPage.path === '/abortion-pills-saudi-arabia' && name === 'الدليل الطبي'
+            ? '/articles'
+            : index === 0 && name === 'سايتوتك في السعودية' && clusterPage.path !== '/cytotec-saudi-arabia'
+              ? '/cytotec-saudi-arabia'
+              : clusterPage.path
+        }))
       ]),
       {
         '@context': 'https://schema.org',
