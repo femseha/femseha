@@ -54,9 +54,9 @@ const FAQS = [
 
 export default function HomePage() {
   useSeo({
-    title: 'سايتوتيك - السعودية',
+    title: 'سايتوتيك | دليل صحة المرأة والمعلومات الطبية',
     description:
-      'دليل طبي توعوي عن الميزوبروستول (Misoprostol)، استخداماته الطبية ومخاطره، مع التأكيد على ضرورة التقييم والإشراف الطبي وتجنب الاستخدام الذاتي.',
+      'معلومات تثقيفية عن صحة المرأة والصحة الإنجابية، وأدلة طبية مبسطة عن الحمل والأدوية والتحذيرات ومصادر التحقق الموثوقة.',
     canonicalPath: '/',
     jsonLd: [websiteJsonLd(), organizationJsonLd(), doctorJsonLd()]
   });
@@ -97,16 +97,16 @@ export default function HomePage() {
             <div className="lg:col-span-7 space-y-6 text-right">
               <div className="inline-flex items-center gap-2 bg-sky-100 border border-sky-200 text-sky-700 text-xs font-bold px-3 py-1.5 rounded-full shadow-inner">
                 <ShieldCheckIcon className="w-4 h-4 text-emerald-400" />
-                <span>سايتوتيك - السعودية | معلومات الدواء والصرف النظامي</span>
+                <span>سايتوتيك | دليل صحة المرأة والمعلومات الطبية</span>
               </div>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 leading-tight">
-                سايتوتيك - السعودية | معلومات سايتوتك وميزوبروستول
+                سايتوتيك | دليل صحة المرأة والمعلومات الطبية
               </h1>
               <p className="text-lg sm:text-xl text-slate-700 font-normal leading-relaxed">
-                سايتوتك في السعودية وCytotec وMisoprostol، مع معلومات طبية موثوقة، استشارات متخصصة، ومسار واضح للطلب والتوصيل عبر القنوات المرخصة.
+                معلومات طبية مبسطة عن صحة المرأة والحمل والصحة الإنجابية، مع توضيح المصطلحات الدوائية والتحذيرات ومصادر التحقق الرسمية.
               </p>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl">
-                معلومات طبية عن سايتوتك والميزوبروستول، مع توضيح الاستخدامات والمخاطر وكيفية التحقق من قنوات الصرف المرخصة في السعودية.
+                تعرّفي على الأدلة الطبية المتعلقة بالحمل واختباراته وصحة المرأة، واقرئي المعلومات الدوائية العامة من مصادر موثوقة.
               </p>
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
                 <a
@@ -162,7 +162,7 @@ export default function HomePage() {
                 </div>
                 <div className="space-y-3 text-xs leading-relaxed text-slate-600">
                   <p>
-                    يهدف موقع <strong>سايتوتيك - السعودية</strong> إلى تقديم معلومات دوائية واضحة عن سايتوتك والميزوبروستول، وإرشاد الزائر إلى التحقق من التسجيل والصرف والتوصيل عبر القنوات المرخصة وفق الأنظمة.
+                    يهدف موقع <strong>سايتوتيك</strong> إلى تقديم معلومات تثقيفية واضحة عن صحة المرأة والصحة الإنجابية، مع أدلة دوائية عامة تشرح المصطلحات والتحذيرات ومصادر التحقق الرسمية.
                   </p>
                 </div>
                 <a
@@ -184,13 +184,13 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
               <div className="inline-block text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200 px-3 py-1 rounded-full">
-                عن سايتوتيك - السعودية ودكتور هيثم الخطيب
+                عن سايتوتيك ودكتور هيثم الخطيب
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
                 رؤيتنا ورسالتنا في التوعية الصحية والاستشارات الطبية
               </h2>
               <p className="text-slate-600 text-sm leading-relaxed">
-                منصة <strong>سايتوتيك - السعودية</strong> بإشراف <strong>دكتور هيثم الخطيب</strong> هي منصة متخصصة في التثقيف الصحي والاستشارات المتعلقة بصحة المرأة والصحة الإنجابية بالمملكة العربية السعودية والخليج العربي.
+                منصة <strong>سايتوتيك</strong> بإشراف <strong>دكتور هيثم الخطيب</strong> هي منصة متخصصة في التثقيف الصحي والاستشارات المتعلقة بصحة المرأة والصحة الإنجابية بالمملكة العربية السعودية والخليج العربي.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-xs">
                 <div className="p-3 bg-slate-50 rounded-lg border border-slate-200">
